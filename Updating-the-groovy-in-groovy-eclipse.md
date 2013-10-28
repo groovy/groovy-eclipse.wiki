@@ -60,69 +60,69 @@ Merge notes:
 - Some greclipse changes have `old` and `new` blocks indicating what old stuff is being replace by what new stuff. Can be helpful in checking groovy hasn't change the `old` stuff and so the new stuff is still correct.
 
 Patched files, with some notes about the patches:
-AntlrParserPlugin - lots of changes to ensure the source positions for the tokens are absolutely right. Some changes to cope with recoverable parsing.
-EnumHelper - related changes to get right source positions.
-SourceBuffer - line ending collection and retrieval.
-UnicodeEscapingReader
-AnnotatedNode - better positional info
-AstNode - better positional info
-ClassCodeVisitorSupport - better error handling
-ClassHelper - 
-ClassNode - inconsistent hierarchy handling, 
-ClassCodeVisitorSupport - recoverable parser change
-CompileUnit - sorted module cache
-EmptyExpression - consistency
-GenericsType 
-GroovyCodeVisitor - consistency
-ImportNode - unresolvable support
-MethodNode
-ModuleNode - packageinfo awareness, import positioning
-VariableScope - helpful iterator
-AnnotationVisitor - working around groovy assuming class loading for types
-ByteCodeHelper - primitive check shortcuts
-CompileStack - recoverable parser change
-StaticTypesCallSiteWriter - not sure we patch this anymore, remove our file?
-StatementWriter - workaround groovy bug for incorrect bytecode linenumber table
-WriterController
-AsmClassGenerator - workaround whilst forgetInnerClass wasn't there
-ClassCompletionVerifier - better errors
-ExtendedVerifier - error handling
-Verifier - workaround for the fact that a 'verifier' actually modifies code
-CompilationUnit - more control possible from outside
-ErrorCollector
-LocatedMessage - make location accessible
-ParserPluginFactory - plugin recoverable parser
-ProcessingUnit
-ResolveVisitor - visibility changes enabling subtyping
-SourceUnit - stores comments
-StaticImportVisitor
-GroovyClass - knows more
-ASTTransformationCollectorCodeVisitor
-ASTTransformationVisitor - fix to not leave streams open, more robust transform handling
-DelegateASTTransformation
-ImmutableASTTransformation
-LogASTTransformation
-BinaryExpressionTransformer
-CompareIdentityExpression
-CompareToNullExpression
-ConstructorCallTransformer
-GroovyTypeCheckingExtensionSupport
-SignatureCodecVersion1
-StaticTypeCheckingSupport
-Java5
+- AntlrParserPlugin - lots of changes to ensure the source positions for the tokens are absolutely right. Some changes to cope with recoverable parsing.
+- EnumHelper - related changes to get right source positions.
+- SourceBuffer - line ending collection and retrieval.
+- UnicodeEscapingReader
+- AnnotatedNode - better positional info
+- AstNode - better positional info
+- ClassCodeVisitorSupport - better error handling
+- ClassHelper - 
+- ClassNode - inconsistent hierarchy handling, 
+- ClassCodeVisitorSupport - recoverable parser change
+- CompileUnit - sorted module cache
+- EmptyExpression - consistency
+- GenericsType 
+- GroovyCodeVisitor - consistency
+- ImportNode - unresolvable support
+- MethodNode
+- ModuleNode - packageinfo awareness, import positioning
+- VariableScope - helpful iterator
+- AnnotationVisitor - working around groovy assuming class loading for types
+- ByteCodeHelper - primitive check shortcuts
+- CompileStack - recoverable parser change
+- StaticTypesCallSiteWriter - not sure we patch this anymore, remove our file?
+- StatementWriter - workaround groovy bug for incorrect bytecode linenumber table
+- WriterController
+- AsmClassGenerator - workaround whilst forgetInnerClass wasn't there
+- ClassCompletionVerifier - better errors
+- ExtendedVerifier - error handling
+- Verifier - workaround for the fact that a 'verifier' actually modifies code
+- CompilationUnit - more control possible from outside
+- ErrorCollector
+- LocatedMessage - make location accessible
+- ParserPluginFactory - plugin recoverable parser
+- ProcessingUnit
+- ResolveVisitor - visibility changes enabling subtyping
+- SourceUnit - stores comments
+- StaticImportVisitor
+- GroovyClass - knows more
+- ASTTransformationCollectorCodeVisitor
+- ASTTransformationVisitor - fix to not leave streams open, more robust transform handling
+- DelegateASTTransformation
+- ImmutableASTTransformation
+- LogASTTransformation
+- BinaryExpressionTransformer
+- CompareIdentityExpression
+- CompareToNullExpression
+- ConstructorCallTransformer
+- GroovyTypeCheckingExtensionSupport
+- SignatureCodecVersion1
+- StaticTypeCheckingSupport
+- Java5
 
 Areas of the patch are becoming stale, these files in particular should be looked at:
-CompareIdentityExpression - no longer patched?
-CompareToNullExpression - no longer patched?
-StaticTypeCheckingSupport - determine if patching still required
-ConstructorCallTransformer - no longer patched?
-GroovyTypeCheckingExtensionSupport - looks like no longer patched?
-ImmutableASTTransformation - needs work, don't think if we take all the groovy changes it will work due to problems of it assuming a compiler works by class loading.
-ClassNode, AsmClassGenerator - switch to using forgetInnerClass now that it is there
-StaticTypesCallSiteWriter - not sure we patch this anymore, remove our file?
-StatementWriter - raise groovy bug and get this in
-ASTTransformationCollectorCodeVisitor - needs lots of work!
-BinaryExpressionTransformer - unmarked change, do we need it?
+- CompareIdentityExpression - no longer patched?
+- CompareToNullExpression - no longer patched?
+- StaticTypeCheckingSupport - determine if patching still required
+- ConstructorCallTransformer - no longer patched?
+- GroovyTypeCheckingExtensionSupport - looks like no longer patched?
+- ImmutableASTTransformation - needs work, don't think if we take all the groovy changes it will work due to problems of it assuming a compiler works by class loading.
+- ClassNode, AsmClassGenerator - switch to using forgetInnerClass now that it is there
+- StaticTypesCallSiteWriter - not sure we patch this anymore, remove our file?
+- StatementWriter - raise groovy bug and get this in
+- ASTTransformationCollectorCodeVisitor - needs lots of work!
+- BinaryExpressionTransformer - unmarked change, do we need it?
 
 Now everything should be compiling. If not then possible mistakes here could be overlooking an import where a change you have brought in needs a new type and the import didn't come across too.
 
