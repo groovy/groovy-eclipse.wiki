@@ -15,7 +15,7 @@ Import them both into eclipse, groovy-core will not build, that's ok. But groovy
 
     `./gradlew clean dist`
 
-    `./gradlew source`
+    `./gradlew sourceJar`
 
 Working with a prebuilt groovy is probably feasible.
 
@@ -23,7 +23,9 @@ Working with a prebuilt groovy is probably feasible.
 
 In the base folder for the groovy-eclipse there is a `base` folder, this contains plugins for each level of groovy, as we are merging groovy 2.1.8 here, we will be working with the org.codehaus.groovy21 bundle.
 
-- within the org.codehaus.groovy21 there is a lib subfolder. Within it are the jars for a particular version of groovy. If the more recent of groovy is using later versions of any of these jars, copy them into this folder. 
+- within the org.codehaus.groovy21 there is a lib subfolder. Within it are the jars for a particular version of groovy. Copy into here `groovy-core/target/libs/groovy-all-2.1.8.jar` and `groovy-2.1.8-sources.jar`
+
+- remove the older version of groovy from the org.codehaus.groovy lib subfolder.
 
 4) Update version references
 
@@ -31,9 +33,20 @@ In eclipse, search for the references to the previous version across all the gro
 
 5) Merge in grammar changes
 
-This can be the most painful step. 
+Start eclipse. Select the `groovy.g` files in:
+
+    `groovy-core/src/main/org/codehaus/groovy/antlr/groovy.g`
+
+and
+
+    `base/org.codehaus.groovy21/src/org/codehaus/groovy/antlr/groovy.g`
+
+Then `rightclick>CompareWith>EachOther`
 
 6) Merge in other changes
+
+Select the `src` folders in `groovy-core` and `groovy-eclipse/base/org.codehaus.groovy21` then right click `Compare with > each other`.
+
 
 Now everything should be compiling. If not then possible mistakes here could be overlooking an import where a change you have brought in needs a new type and the import didn't come across too.
 
