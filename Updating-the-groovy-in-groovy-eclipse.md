@@ -35,18 +35,94 @@ In eclipse, search for the references to the previous version across all the gro
 
 Start eclipse. Select the `groovy.g` files in:
 
-    `groovy-core/src/main/org/codehaus/groovy/antlr/groovy.g`
+    groovy-core/src/main/org/codehaus/groovy/antlr/groovy.g
 
 and
 
-    `base/org.codehaus.groovy21/src/org/codehaus/groovy/antlr/groovy.g`
+    base/org.codehaus.groovy21/src/org/codehaus/groovy/antlr/groovy.g
 
-Then `rightclick>CompareWith>EachOther`
+Then `rightclick>CompareWith>EachOther`. Right click in the diff view and select `Ignore white Space`.
+
+All the greclipse changes should be tagged. If you see differences that are not tagged then these are likely groovy enhancements that need merging into the groovy-eclipse parser. Usually there are none. But if there are you will need to perform step (5a) and regenerate the parser.
+
+5a) Regenerate the parser
+
+Only required if new changes were merged into `groovy.g` . Need more detailed instructions here... but until I get a chance to write those: basically edit build.gradle and find the grammar processing step, change the groovy.g reference to your new one in groovy-eclipse, change the target directory too for the output then run that gradle step. This will regenerate the few files into groovy-eclipse that include the new grammar changes plus the recovery changes groovy-eclipse introduces.
 
 6) Merge in other changes
 
-Select the `src` folders in `groovy-core` and `groovy-eclipse/base/org.codehaus.groovy21` then right click `Compare with > each other`.
+Select the `src/main` folder in `groovy-core` and `src` in `groovy-eclipse/base/org.codehaus.groovy21` then right click `Compare with > Each other`.  Right click on the diff and `Ignore white space`.
 
+Merge notes:
+- Many files are not patched. Only those that are patched are in the groovy-eclipse folder. This means you only have to look at files that exist in both trees and show they are different.
+- Lines patched by groovy-eclipse are marked GRECLIPSE
+- As we are using groovy-all that means dependencies have been 'morphed' in the groovy-eclipse files to refer to the jarjar'd package names. So you might see `import antlr.RecognitionException` in groovy-core but in groovy-eclipse it will be `import groovyjarjarantlr.RecognitionException`. This is OK, don't break the imports by merging in the non groovy all prefixes.
+- Some greclipse changes have `old` and `new` blocks indicating what old stuff is being replace by what new stuff. Can be helpful in checking groovy hasn't change the `old` stuff and so the new stuff is still correct.
+
+Patched files, with some notes about the patches:
+AntlrParserPlugin - lots of changes to ensure the source positions for the tokens are absolutely right. Some changes to cope with recoverable parsing.
+EnumHelper - related changes to get right source positions.
+SourceBuffer - line ending collection and retrieval.
+UnicodeEscapingReader
+AnnotatedNode - better positional info
+AstNode - better positional info
+ClassCodeVisitorSupport - better error handling
+ClassHelper - 
+ClassNode - inconsistent hierarchy handling, 
+ClassCodeVisitorSupport - recoverable parser change
+CompileUnit - sorted module cache
+EmptyExpression - consistency
+GenericsType 
+GroovyCodeVisitor - consistency
+ImportNode - unresolvable support
+MethodNode
+ModuleNode - packageinfo awareness, import positioning
+VariableScope - helpful iterator
+AnnotationVisitor - working around groovy assuming class loading for types
+ByteCodeHelper - primitive check shortcuts
+CompileStack - recoverable parser change
+StaticTypesCallSiteWriter - not sure we patch this anymore, remove our file?
+StatementWriter - workaround groovy bug for incorrect bytecode linenumber table
+WriterController
+AsmClassGenerator - workaround whilst forgetInnerClass wasn't there
+ClassCompletionVerifier - better errors
+ExtendedVerifier - error handling
+Verifier - workaround for the fact that a 'verifier' actually modifies code
+CompilationUnit - more control possible from outside
+ErrorCollector
+LocatedMessage - make location accessible
+ParserPluginFactory - plugin recoverable parser
+ProcessingUnit
+ResolveVisitor - visibility changes enabling subtyping
+SourceUnit - stores comments
+StaticImportVisitor
+GroovyClass - knows more
+ASTTransformationCollectorCodeVisitor
+ASTTransformationVisitor - fix to not leave streams open, more robust transform handling
+DelegateASTTransformation
+ImmutableASTTransformation
+LogASTTransformation
+BinaryExpressionTransformer
+CompareIdentityExpression
+CompareToNullExpression
+ConstructorCallTransformer
+GroovyTypeCheckingExtensionSupport
+SignatureCodecVersion1
+StaticTypeCheckingSupport
+Java5
+
+Areas of the patch are becoming stale, these files in particular should be looked at:
+CompareIdentityExpression - no longer patched?
+CompareToNullExpression - no longer patched?
+StaticTypeCheckingSupport - determine if patching still required
+ConstructorCallTransformer - no longer patched?
+GroovyTypeCheckingExtensionSupport - looks like no longer patched?
+ImmutableASTTransformation - needs work, don't think if we take all the groovy changes it will work due to problems of it assuming a compiler works by class loading.
+ClassNode, AsmClassGenerator - switch to using forgetInnerClass now that it is there
+StaticTypesCallSiteWriter - not sure we patch this anymore, remove our file?
+StatementWriter - raise groovy bug and get this in
+ASTTransformationCollectorCodeVisitor - needs lots of work!
+BinaryExpressionTransformer - unmarked change, do we need it?
 
 Now everything should be compiling. If not then possible mistakes here could be overlooking an import where a change you have brought in needs a new type and the import didn't come across too.
 
