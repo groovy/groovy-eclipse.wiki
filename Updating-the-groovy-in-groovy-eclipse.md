@@ -128,8 +128,8 @@ Now everything should be compiling. If not then possible mistakes here could be 
 
 7) Test the result
 
-- firstly run the basic compiler tests. Open `GroovySimpleTest` then `RunAs>JUnit Test`.
-- if that works, run the more substantial tests: Open `GroovyJDTTests` then `RunAs>JUnit Test`.
+- firstly run the basic compiler tests. Open `GroovySimpleTest` then `RunAs>JUnit Plugin Test`.
+- if that works, run the more substantial tests: Open `GroovyJDTTests` then `RunAs>JUnit Plugin Test`.
 
 
 
