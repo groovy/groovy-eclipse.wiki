@@ -33,6 +33,9 @@ In eclipse, search for the references to the previous version across all the gro
 
 5) Merge in grammar changes
 
+Note: A quicker way than the one outlined below to check whether there are any changes between previous 
+groovy version and current one is to use egit diff viewer: `Right Click>groovy-core/src/main/org/codehaus/groovy/antlr/groovy.g` and select `Compare with>Branch, Tag or Version` to compare with the previous Groovy version.
+
 Start eclipse. Select the `groovy.g` files in:
 
     groovy-core/src/main/org/codehaus/groovy/antlr/groovy.g
