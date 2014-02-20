@@ -56,6 +56,14 @@ Only required if new changes were merged into `groovy.g` . Need more detailed in
 
 Select the `src/main` folder in `groovy-core` and `src` in `groovy-eclipse/base/org.codehaus.groovy21` then right click `Compare with > Each other`.  Right click on the diff and `Ignore white space`.
 
+The following git diff commands can be used to quickly check for changes between Groovy versions:
+
+      git diff GROOVY_2_2_0 GROOVY_2_2_1 -- <filename>     # check changes in a specific file
+      git diff GROOVY_2_2_0 GROOVY_2_2_1 --stat            # list of changed files
+      git diff GROOVY_2_2_0 GROOVY_2_2_1                   # all changes between two versions
+
+The first command is the most useful because the other ones will also report changes you don't care about (in unpatched files).
+
 Merge notes:
 - Many files are not patched. Only those that are patched are in the groovy-eclipse folder. This means you only have to look at files that exist in both trees and show they are different.
 - Lines patched by groovy-eclipse are marked GRECLIPSE
