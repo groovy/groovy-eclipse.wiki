@@ -23,11 +23,11 @@ Groovy Eclipse is now compatible with Java 8. To use Java 8 and Groovy together 
 compiler on Eclipse 4.4. If you really must you can also use Eclipse 4.3 and install Groovy Eclipse from
 the 'e43-j8' update-site.
 
-### Support for @AnnotationCollector
+### Traits
 
 ...
 
-### Traits
+### Support for @AnnotationCollector
 
 ...
 
