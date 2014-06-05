@@ -1,7 +1,8 @@
 Groovy Eclipse 2.9.0 Release Notes
 ==================================
 
-Greclipse 2.9.0 is not yet releases. This document is a work in progress.
+Greclipse 2.9.0 is not yet released. This document is a work in progress. Anyhting you can currently download
+or install from here is not yet the final release.
 
 ##Highlights
 
@@ -14,13 +15,21 @@ This release of Groovy Eclipse supports the following versions of Groovy
   - Groovy 2.3.2 *New*
 
 The Groovy 2.3 and 2.1 compiler come installed by default. The
-Groovy 2.0 and 2.2 compiler can be installed from the release update site.
+Groovy 2.0 and 2.2 compiler can be installed separately from the release update site.
 
 ### Java 8 Support
 
 Groovy Eclipse is now compatible with Java 8. To use Java 8 and Groovy together you need to use the Groovy 2.3
 compiler on Eclipse 4.4. If you really must you can also use Eclipse 4.3 and install Groovy Eclipse from
 the 'e43-j8' update-site.
+
+### Support for @AnnotationCollector
+
+...
+
+### Traits
+
+...
 
 ## Release Update Sites
 
@@ -29,6 +38,10 @@ TODO: decide range of Eclipse versions / sites that will be offered
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3-j8 (Includes the [Java 8 Patch for Eclipse 4.3][1])
+   
+Zipped archives of the update sites are also available: TODO: update link(s) after final release build
+   
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4/org.codehaus.groovy-2.9.0.xx-201406042341-e44-RELEASE-updatesite.zip
 
 ### Resolved Issues
 
