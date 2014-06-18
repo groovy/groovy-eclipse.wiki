@@ -23,11 +23,11 @@ Groovy Eclipse is now compatible with Java 8. To use Java 8 and Groovy together 
 compiler on Eclipse 4.4. If you really must you can also use Eclipse 4.3 and install Groovy Eclipse from
 the 'e43-j8' update-site.
 
-### Support for @AnnotationCollector
+### Traits
 
 ...
 
-### Traits
+### Support for @AnnotationCollector
 
 Groovy Eclipse now supports Traits with the Groovy 2.3 compiler. Traits are a new object oriented way of composing behavior 
 in your classes. A trait is like an interface and can be implemented by your classes. However, Traits can also have fields 
