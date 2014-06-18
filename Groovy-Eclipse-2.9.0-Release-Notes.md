@@ -25,9 +25,9 @@ the 'e43-j8' update-site.
 
 ### Traits
 
-Groovy Eclipse now supports Traits with the Groovy 2.3 compiler. Traits are a new object oriented way of composing behavior 
-in your classes. A trait is like an interface and can be implemented by your classes. However, Traits can also have fields 
-and methods. Multiple Traits can be composed onto a class without using multiple inheritance and avoiding the "diamond problem".
+Groovy Eclipse now supports Traits with the Groovy 2.3 compiler. A trait is like an interface and can be 
+implemented by your classes. However, Traits can also have fields and methods. Multiple Traits can be 
+composed onto a class without using multiple inheritance and avoiding the "diamond problem".
 
 ![traits screenshot](images/traits.png)
 
