@@ -4,9 +4,7 @@ architecture.
 # High-level perspective
 
 The best place to get an overview of the conceptual architecture is in this
-Blog article.
-
-    https://spring.io/blog/2009/07/30/a-groovier-eclipse-experience
+[Blog article](https://spring.io/blog/2009/07/30/a-groovier-eclipse-experience).
 
 # Important 'Patcing' Bundles and their 'build structure'
 
