@@ -54,18 +54,21 @@ JDT compiler. We patch and replace it via a JDT feature patch.
 Making changes in this code is very sensitive because it effectively
 replaces the Eclipse JDT compiler with our patched version.
 
-It very important that any changes in this code preserve the ava language
+It very important that any changes in this code preserve the Java language
 semantics. Even when people are not using Groovy at all, the 
 patched compiler is still used!
 
+All changes we make in these files must be marked with special comments
+to identify them as 'our changes'.
+
 ### org.eclipse.jdt.groovy.core plugin
 
-This is a supporting companion to 'org.eclipse.jdt.core'. It contains code 
-that supports groovy compilation. All the code in here belongs to
-groovy eclipse, but it is a part of our JDT patch.
+This is a supporting companion to 'org.eclipse.jdt.core'. 
+All the code in here belongs to groovy eclipse, but is 
+still a part of our JDT patch.
 
 Since all code in this bundle is 'ours' it is not necessary to mark
-our changes with special comments here.
+changes with special comments here.
 
 ### Feature-org.codehaus.groovy.jdt.patch
 
@@ -76,9 +79,9 @@ patched version of 'org.eclipse.jdt.core' and its companion
 
 ## GroovyC Patch
 
-Besides patcing eclipse JDT we also patch GroovyC.
+Besides patching eclipse JDT we also patch GroovyC.
 
-### Plugin 'patch'
+### Plugins
 
 These numbered bundles patch different versions of Groovy:
 
@@ -95,7 +98,7 @@ The plugin version and project name reflects the version of groovyc
 they are patching. Only one of these bundles can be active at the
 same time at runtime. Though several of them can be installed
 at the same time in the same Eclipse instance. Switching compiler
-requires a restart of Eclipse.
+requires a restart of Eclipse to activate a different bundle.
  
 The 'patch' works via a classloader trick. The 'groovy-all jar' containing the original groovyc
 is on the classpath. The code that needs patching is copied into a source folder and
@@ -103,8 +106,8 @@ modified. The source folder's compiled code will be found by the classloader bef
 searching the jar so it replaces the original code at runtime.
 
 Changes in these plugins are sensitive because they could change the behavior 
-of groovyc. When making changes here the intention should be to preserve
-the language semantics, but make the compiler 'play nice' with eclipse.
+of groovyc. When making changes here the intention should generally be to preserve
+the Groovy language semantics, but make the compiler 'play nice' with eclipse.
 
 All changes in these files must be marked with special comments.
 For more details about the groovyc patching process and these comments refer 
