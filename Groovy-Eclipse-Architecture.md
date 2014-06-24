@@ -111,7 +111,7 @@ the Groovy language semantics, but make the compiler 'play nice' with eclipse.
 
 All changes in these files must be marked with special comments.
 For more details about the groovyc patching process and these comments refer 
-to [Updating the groovy in groovy eclipse]. 
+to [Updating the groovy in groovy eclipse](Updating the groovy in groovy eclipse). 
 
 ### Patch Features
 
