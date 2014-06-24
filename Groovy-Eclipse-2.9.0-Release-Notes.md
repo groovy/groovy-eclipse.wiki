@@ -36,7 +36,11 @@ More details about traits can be found in the
 
 ### Support for @AnnotationCollector
 
-...
+Greclipse now supports the use of 'AnnotationCollector' [GRECLIPSE-1719](https://jira.codehaus.org/browse/GRECLIPSE-1719)
+The AnnotationCollector tranfsform allows creating annotations that serve as aliases for a group of one or more
+other annotations.
+
+![AnnotationCollector screenshot](images/annotation-collector.png)
 
 ## Release Update Sites
 
