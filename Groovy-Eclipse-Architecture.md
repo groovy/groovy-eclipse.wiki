@@ -113,7 +113,7 @@ All changes in these files must be marked with special comments.
 For more details about the groovyc patching process and these comments refer 
 to [Updating the groovy in groovy eclipse](Updating the groovy in groovy eclipse). 
 
-### Patch Features
+### Features
 
 For each 'org.codehaus.groovyXX' plugin there is a corresponding eclipse Feature containing it:
 
