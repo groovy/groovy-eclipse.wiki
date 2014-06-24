@@ -51,18 +51,21 @@ The 'org.eclipse.jdt.core' plugin is a a copy of an eclipse bundle
 with the same name.  This bundle is the 'core' of the
 JDT compiler. We patch and replace it via a JDT feature patch.
 
-Make changes in this code is very sensitive because it effectively
+Making changes in this code is very sensitive because it effectively
 replaces the Eclipse JDT compiler with our patched version.
 
-It very mportant that any changes in this code do not alter 
-the behavior of the eclipse Java compiler. Even when people
-are not using Groovy at all, the patched compiler is still used!
+It very important that any changes in this code preserve the ava language
+semantics. Even when people are not using Groovy at all, the 
+patched compiler is still used!
 
 ### org.eclipse.jdt.groovy.core plugin
 
-This is a 'companion' to 'org.eclipse.jdt.core'. It contains code 
+This is a supporting companion to 'org.eclipse.jdt.core'. It contains code 
 that supports groovy compilation. All the code in here belongs to
-groovy eclipse, but it part of our JDT patch.
+groovy eclipse, but it is a part of our JDT patch.
+
+Since all code in this bundle is 'ours' it is not necessary to mark
+our changes with special comments here.
 
 ### Feature-org.codehaus.groovy.jdt.patch
 
@@ -72,6 +75,8 @@ patched version of 'org.eclipse.jdt.core' and its companion
 'org.eclipse.jdt.groovy.core'.
 
 ## GroovyC Patch
+
+Besides patcing eclipse JDT we also patch GroovyC.
 
 ### Plugin 'patch'
 
@@ -105,4 +110,11 @@ All changes in these files must be marked with special comments.
 For more details about the groovyc patching process and these comments refer 
 to [Updating the groovy in groovy eclipse]. 
 
+### Patch Features
+
+For each 'org.codehaus.groovyXX' plugin there is a corresponding eclipse Feature containing it:
+
+  - Feature-org.codehaus.groovy21.feature
+  - Feature-org.codehaus.groovy22.feature
+  - Feature-org.codehaus.groovy23.feature
 
