@@ -42,6 +42,14 @@ other annotations.
 
 ![AnnotationCollector screenshot](images/annotation-collector.png)
 
+### Content Assist
+
+Content assist is more accurate, it now considers method argument types rather than just the number of arguments 
+[GRECLIPSE-1573](https://jira.codehaus.org/browse/GRECLIPSE-1573).
+
+![Content Assist screenshot 1](images/content-assist-argument-types-1.png)
+![Content Assist screenshot 2](images/content-assist-argument-types-2.png)
+
 ## Release Update Sites
 
 TODO: decide range of Eclipse versions / sites that will be offered
