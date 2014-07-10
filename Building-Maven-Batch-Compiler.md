@@ -60,4 +60,12 @@ Import at lease these 3 projects as 'existing projects' into your workspace:
 Updating To a New Version of Groovy
 ===================================
 
-Prerequisite: first the Groovy Eclipse Compiler itself has to be update. The process for doing this is documented [here](Updating the groovy in groovy eclipse). 
+## Prerequisites:
+
+When a new Groovy version comes out, first the Groovy Eclipse Compiler itself has to be updated. The process for doing this is documented [here](Updating the groovy in groovy eclipse). We will assume now this has already been done.
+
+##Note on versioning: 
+
+> Historically, version numbers for both artifacts use a -01, -02, etc as a suffix. This is because groovy-eclipse-compiler versions track groovy-eclipse releases, but sometimes off-cycle releases are required.  Similarly, groovy-eclipse-batch follows Groovy compiler releases.
+
+
