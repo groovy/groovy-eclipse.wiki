@@ -51,6 +51,7 @@ Setting up an Eclipse Workspace
 The build process is a bit clunky. It relies on having a Eclipse workspace setup in which you successfully compiled Greclipse.
 The build will collect and jar-up compiled .class files from your workspace. See the project [README.md](https://github.com/groovy/groovy-eclipse/blob/master/README.md) for instructions on getting a workspace setup.
 
+When you have your Greclipse workspace setup. Import these additional projects from the `extras` folder.
 Import at lease these 3 projects as 'existing projects' into your workspace:
  
   - groovy-eclipse-compiler
@@ -63,21 +64,21 @@ You can install m2e, or ignore these errors since we will build `groovy-eclipse-
 Version Numbers
 ===============
 
-Historically, version numbers for both artifacts use a -01, -02, etc as a suffix. This is because groovy-eclipse-compiler versions track groovy-eclipse releases, but sometimes off-cycle releases are required.  Similarly, groovy-eclipse-batch follows Groovy compiler releases.
+Version numbers for both artifacts use a -01, -02, etc as a suffix. This is because groovy-eclipse-compiler versions track groovy-eclipse releases, but sometimes off-cycle releases are required.  Similarly, groovy-eclipse-batch follows Groovy compiler releases.
 
 ## New Groovy Version
 
-When a new Groovy version comes out, first the Groovy Eclipse Compiler itself has to be updated. The process for doing this is documented [here](Updating the groovy in groovy eclipse). We will assume now this has already been done.
+When a new Groovy version comes out, first the Groovy Eclipse Compiler itself has to be updated. The process for doing this is documented [here](Updating the groovy in groovy eclipse). We assume this has already been done.
 
-To change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 2.3.3) and replace them with the new one (e.g. 2.3.4). Do this manually rather than with replace all and take care not to replace accidental matches.
+Now, to change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 2.3.3) and replace them with the new one (e.g. 2.3.4).
 
 These places need changing:
 
   - groovy-eclipse-batch-creation/build.properties (1 reference)
   - groovy-eclipse-compiler-test: (2 references)
 
-Building and Test with Maven Local
-==================================
+Building, Testing and Deploying
+===============================
 
 ## Preparation
 
@@ -85,10 +86,9 @@ Open `groovy-eclipse-batch-builder/build.properties' follow the comments and cha
 
 Double check Groovy Eclipse workspace. Perform a clean build. Should be no errors.
 
-Check `groovy-eclipse-batch-creation/build.xml`. It has two references to `jdt-patch/eXX`. Make sure the eXX matches your version of eclipse as well as the `org.eclipse.jdt.core` plugin you have imported into your workspace. Make sure you will
-be packaging the bundle you actually compiled!
+Check `groovy-eclipse-batch-creation/build.xml`. It has two references to `jdt-patch/eXX`. Make sure the eXX matches your version of eclipse as well as the `org.eclipse.jdt.core` plugin you have imported into your workspace. This is *crucial*, to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
 
-Check version mumbers for groovy-eclipse-compiler and groovy-eclipse-batch. Make sure they are SNAPSHOT versions or release versions as appropriate for your intended build.
+Check version numbers for groovy-eclipse-compiler and groovy-eclipse-batch. Make sure they are SNAPSHOT versions or RELEASE versions as appropriate for your intended build.
 
 ## Build and test Locally
  
@@ -101,6 +101,6 @@ fact running the tests with the intended new version of groovy.
 
 Now run the `extras/deploy.sh` script. It performs similar steps to the local test, but this time artifacts will be deployed and the deployed artifacts are used for testing.
 
-If this is a SNAPSHOT build then you are done. The aritfacts are now available for people to use from the codehaus snapshots repo.
+If this is a SNAPSHOT build then you are done. The artifacts are now available for people to use from the codehaus snapshots repo.
 
-If this is a RELEASE then you need to ... (to be continued).
+If this is a RELEASE then the artifacts are in the codehaus staging area, follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to close and release the staging repo to release them to maven central.
