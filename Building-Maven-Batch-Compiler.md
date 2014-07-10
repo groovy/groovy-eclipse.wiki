@@ -48,7 +48,7 @@ need write access to the maven repos on codehaus. Guillaume should be able to he
 Setting up an Eclipse Workspace
 ===============================
 
-The build process is a bit clunky. It relies on having a Eclipse workspace setup in which you successfully compiled Greclipse.
+The build process relies on having a Eclipse workspace setup in which you successfully compiled Greclipse.
 The build will collect and jar-up compiled .class files from your workspace. See the project [README.md](https://github.com/groovy/groovy-eclipse/blob/master/README.md) for instructions on getting a workspace setup.
 
 When you have your Greclipse workspace setup. Import these additional projects from the `extras` folder.
@@ -82,11 +82,12 @@ Building, Testing and Deploying
 
 ## Preparation
 
-Open `groovy-eclipse-batch-builder/build.properties' follow the comments and change any values as needed. It is a good idea to also make sure to use the latest version of eclipse.
+Open `groovy-eclipse-batch-builder/build.properties' follow the comments and change any values as needed.
+Make sure to point to the same fresh copy of Eclipse that is the same version as the one you used to setup your workspace. This is not strictly necessary, but is safer.
 
-Double check Groovy Eclipse workspace. Perform a clean build. Should be no errors.
+Double check your Groovy Eclipse workspace. Perform a clean build. There should be no errors.
 
-Check `groovy-eclipse-batch-creation/build.xml`. It has two references to `jdt-patch/eXX`. Make sure the eXX matches your version of eclipse as well as the `org.eclipse.jdt.core` plugin you have imported into your workspace. This is *crucial*, to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
+Check `groovy-eclipse-batch-creation/build.xml`. It has two references to `jdt-patch/eXX` folder. Make sure the eXX matches your version of Eclipse and that it is the folder containing the `org.eclipse.jdt.core` project you have imported into your workspace. This is *crucial* to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
 
 Check version numbers for groovy-eclipse-compiler and groovy-eclipse-batch. Make sure they are SNAPSHOT versions or RELEASE versions as appropriate for your intended build.
 
