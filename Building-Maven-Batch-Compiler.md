@@ -1,5 +1,4 @@
-This page details how to build and deploy the groovy-eclipse maven batch compiler. The old version of this information is here:
-http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+Maven+integration+developer+resources
+This page details how to build and deploy the groovy-eclipse maven batch compiler. The old version of this information is [here](http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+Maven+integration+developer+resources)
 
 The Artifacts
 =============
@@ -58,4 +57,4 @@ Once you have that setup, you the interesting components are in the 'extras' fol
 Updating To a New Version of Groovy
 ===================================
 
-Prerequisite: first the Groovy Eclipse Compiler itself has to be update. The process for doing this is documented (here)[Updating the groovy in groovy eclipse]. 
+Prerequisite: first the Groovy Eclipse Compiler itself has to be update. The process for doing this is documented [here](Updating the groovy in groovy eclipse). 
