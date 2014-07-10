@@ -42,7 +42,7 @@ Setting up an Eclipse Workspace
 ===============================
 
 The build process is a bit clunky. It relies on having a Eclipse workspace setup in which you successfully compiled Greclipse.
-The build will collect and jar-up compiled .class files from your workspace. See the project (README.md)[https://github.com/groovy/groovy-eclipse/blob/master/README.md] for instructions on getting a workspace setup.
+The build will collect and jar-up compiled .class files from your workspace. See the project [README.md](https://github.com/groovy/groovy-eclipse/blob/master/README.md) for instructions on getting a workspace setup.
 
 Once you have that setup, you the interesting components are in the 'extras' folder. You may want to import them into your workspace as well at this point.
 
