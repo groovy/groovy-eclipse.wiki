@@ -52,7 +52,7 @@ The build process relies on having a Eclipse workspace setup in which you succes
 The build will collect and jar-up compiled .class files from your workspace. See the project [README.md](https://github.com/groovy/groovy-eclipse/blob/master/README.md) for instructions on getting a workspace setup.
 
 When you have your Greclipse workspace setup. Import these additional projects from the `extras` folder.
-Import at lease these 3 projects as 'existing projects' into your workspace:
+Import at least these 3 projects as 'existing projects' into your workspace:
  
   - groovy-eclipse-compiler
   - groovy-eclipse-batch-builder
@@ -82,8 +82,8 @@ Building, Testing and Deploying
 
 ## Preparation
 
-Open `groovy-eclipse-batch-builder/build.properties' follow the comments and change any values as needed.
-Make sure to point to the same fresh copy of Eclipse that is the same version as the one you used to setup your workspace. This is not strictly necessary, but is safer.
+Open `groovy-eclipse-batch-builder/build.properties` follow the comments and change any values as needed.
+Make sure to point to a fresh copy of Eclipse that is the same version as the one you used to setup your workspace. This is not strictly necessary, but is safer.
 
 Double check your Groovy Eclipse workspace. Perform a clean build. There should be no errors.
 
