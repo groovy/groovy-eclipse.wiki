@@ -13,7 +13,7 @@ The build must be manually triggered. They have been setup to run a maven comman
 
 The variable ${bamboo.release} is set by default to "-Pmilestone". This will result in a milestone build being created and uploaded to the milstone update site. To select a release variable must be set to "-Prelease".
 
-Some builds run tests, some builds do not (i.e. -Dmaven.test.skip). Those builds that run tests will only the release update site if the tests are passing. This is an extra precaution. Generally the build(s) we care most about (i.e. latest Eclipse release(s) will run tests. For the other builds we skip this to save time.
+Some builds run tests, some builds do not (i.e. -Dmaven.test.skip). Those builds that run tests will only upload their update site if the tests are passing. This is an extra precaution. Generally only the build(s) we care most about (i.e. latest Eclipse release(s) will run tests. For the other builds we skip tests to save time.
 
 ## Preparation
 
