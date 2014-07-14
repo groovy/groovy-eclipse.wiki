@@ -12,12 +12,13 @@ Groovy-Eclipse is the set of Eclipse plugins that provide Eclipse support for Gr
 
 The latest Groovy-Eclipse release is available from the following Eclipse update sites. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
 
-| Eclipse Level | Release Update Site |
-|---------------|---------------------|
+| Eclipse Level | Release Update Site | Comment |
+|---------------|---------------------|---------|
 | 4.4 (Luna)    | http://dist.springsource.org/release/GRECLIPSE/e4.4/ |
-| 4.3 (Kepler)  | http://dist.springsource.org/release/GRECLIPSE/e4.3/ |
+| 4.3 (Kepler)  | http://dist.springsource.org/release/GRECLIPSE/e4.3/ | When 2.9.0 is released
+| 4.3-8 (Kepler with Java 8)  | http://dist.springsource.org/release/GRECLIPSE/e4.3-j8/ | When 2.9.0 is released
 | 4.2 and 3.8 (Juno) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ |
-| 3.7 (Indigo) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ |
+| 3.7 (Indigo) | http://dist.springsource.org/release/GRECLIPSE/e3.7/ |
 
 Or, you can choose to install a development build, see below for more update sites.  In general, our development builds are quite stable.
 
