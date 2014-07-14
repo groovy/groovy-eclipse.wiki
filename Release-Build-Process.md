@@ -1,19 +1,19 @@
 The Groovy Eclipse CI and Release Builds are hosted on [build.spring.io](https://build.spring.io/browse/GRECLIPSE).
-The interesting builds all have names starting with "R01.", "R02." etc.
+The interesting release builds all have names starting with "R01.", "R02." etc.
 
 ## About the Builds
 
-The build must be manually triggered. They have been setup to run a maven command like this:
+The builds must be manually triggered. Each has been setup to run a maven command similar to this:
 
       mvn -Pe44 clean deploy ${bamboo.release} 
 
-... or like this
+or this:
 
       mvn -Pe37 clean deploy -Dmaven.test.skip ${bamboo.release}
 
-The variable ${bamboo.release} is set by default to "-Pmilestone". This will result in a milestone build being created and uploaded to the milstone update site. To select a release variable must be set to "-Prelease".
+The variable ${bamboo.release} is set by default to "-Pmilestone". This will result in a milestone build being created and uploaded to the milstone update site. For a release build, the variable must be set to "-Prelease".
 
-Some builds run tests, some builds do not (i.e. -Dmaven.test.skip). Those builds that run tests will only upload their update site if the tests are passing. This is an extra precaution. Generally only the build(s) we care most about (i.e. latest Eclipse release(s) will run tests. For the other builds we skip tests to save time.
+Some builds run tests, some builds do not (`-Dmaven.test.skip`). Builds that run tests will only upload their update site if the tests are passing. Generally only the build(s) we care most about (i.e. targetting the latest Eclipse release(s) will run tests. For the other builds we skip tests to save time.
 
 ## Preparation
 
@@ -41,7 +41,7 @@ you will be promoting to a release. E.g
 
 ## Running the builds
 
-You have to repeat this process for each one of the R01, R02, etc builds.
+You have to repeat the following process for each one of the R01, R02, etc builds.
 
   1. Open https://build.spring.io/browse/GRECLIPSE
   2. Click the build you want to run.
