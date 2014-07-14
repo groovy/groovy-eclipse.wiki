@@ -14,7 +14,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level | Release Update Site |
 |---------------|---------------------|
-| 4.4 (Luna)    | http://dist.springsource.org/release/GRECLIPSE/e4.4/ \|
+| 4.4 (Luna)    | http://dist.springsource.org/release/GRECLIPSE/e4.4/ |
 | 4.3 (Kepler)  | http://dist.springsource.org/release/GRECLIPSE/e4.3/ |
 | 4.2 and 3.8 (Juno) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ |
 | 3.7 (Indigo) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ |
@@ -23,4 +23,14 @@ Or, you can choose to install a development build, see below for more update sit
 
 [[ The install directory must be writable by the current user.]] Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like C:\Program Files. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
 
-## Development Snapshot Builds
+## Snapshot Builds
+
+Use one of these update sites to install the latest and greatest Groovy-Eclipse.  Development builds tend to be quite stable (they are not released unless all tests pass). To install, paste the appropriate update site below into your Eclipse update manager, select the artifacts to install and follow the instructions.
+
+| Eclipse Level | Snapshot Update Site |
+|---------------|----------------------|
+| 4.4 (Luna)    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.4/ |
+| 4.3-j8 (Kepler with Java 8 patch) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3-j8/ |
+| 4.3 (Kepler)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3/ |
+| 4.2 and 3.8 (Juno) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
+| 3.7 (Indigo) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
