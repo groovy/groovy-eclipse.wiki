@@ -14,11 +14,13 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level | Release Update Site | Comments  |
 |---------------|---------------------|-----------|
-| 4.4 (Luna)    | snapshots available (see below), release imminent  |
+| 4.4 (Luna)    | http://dist.springsource.org/release/GRECLIPSE/e4.4/ | 2.9.0 snapshots available (see below), release imminent  |
 | 4.3 (Kepler)  | http://dist.springsource.org/release/GRECLIPSE/e4.3/ |
-| 4.2 and 3.8 (Juno) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ | Only Greclipse 2.8.0 |
-| 3.7 (Indigo) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ | Only Greclipse <= 2.8.0 |
+| 4.2 and 3.8 (Juno) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ |
+| 3.7 (Indigo) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ |
 
 Or, you can choose to install a development build, see below for more update sites.  In general, our development builds are quite stable.
 
 [[ The install directory must be writable by the current user.]] Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like C:\Program Files. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
+
+## Development Snapshot Builds
