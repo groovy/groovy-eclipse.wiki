@@ -50,3 +50,9 @@ You have to repeat this process for each one of the R01, R02, etc builds.
   5. Click _Override a variable_
   6. _Set "release" to "-Prelease"_
   7. Click "Run"
+
+## Build Maven Batch Compiler
+
+After building and releasing the update sites you also have to build and release the maven batch compiler.
+Currently this is a manual process which is documented [[here|Building Maven Batch Compiler]].
+ 
