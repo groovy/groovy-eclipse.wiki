@@ -55,7 +55,6 @@ Once you have a compatible Eclipse installed, then follow these directions to in
 Developer Resources
 
   - Source code hosted on [GitHub](https://github.com/groovy/groovy-eclipse)  
-  - [[Getting Started with Groovy-Eclipse Source Code]]
   - The [Bamboo CI Server for Groovy-Eclipse](https://build.springsource.org/browse/GRECLIPSE).
   - Submit bugs on the [Codehaus Jira Issue Tracker](https://jira.codehaus.org/browse/GRECLIPSE).
  
