@@ -37,4 +37,17 @@ Use one of these update sites to install the latest and greatest Groovy-Eclipse.
 
 ## How to Install
 
-Start with a compatible version of Eclipse (available from http://eclipse.org/downloads. Since Groovy-Eclipse relies on Eclipse's Java tooling (the JDT), almost any flavor of Eclipse that includes the JDT will be compatible. This includes the Java IDE, Classic, RCP, JavaEE, etc. Flavors such as Eclipse for PHP developers are not compatible because it does not include the JDT> If you are interested in Grails tooling, then you must install the [Groovy/Grails Tool Suite](http://spring.io/tools).
+Start with a compatible version of Eclipse (available from http://eclipse.org/downloads). Since Groovy-Eclipse relies on Eclipse's Java tooling (the JDT), almost any flavor of Eclipse that includes the JDT will be compatible. This includes the Java IDE, Classic, RCP, JavaEE, etc. Flavors such as Eclipse for PHP developers are not compatible because it does not include the JDT> If you are interested in Grails tooling, then you must install the [Groovy/Grails Tool Suite](http://spring.io/tools).
+
+Once you have a compatible Eclipse installed, then follow these directions to install Groovy-Eclipse:
+
+  - Go to: _Help -> Software Updates_.
+  - Change to the _Available Software_ tab.
+  - Click on _Add Site_.
+  - Paste the update site URL appropriate for your version of Eclipse and click _OK_.
+    You should see a "Groovy Update Site" entry in the list of update sites. Expand and select the Groovy-Eclipse Plugin 
+    feature. Optionally, you can choose to include the sources..
+  - Click _Install_ and follow the prompts.
+  - Restart when asked
+  - Rejoice!  You installed the Groovy-Eclipse Plugin.
+
