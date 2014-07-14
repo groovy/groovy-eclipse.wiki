@@ -18,9 +18,22 @@ Some builds run tests, some builds do not (i.e. -Dmaven.test.skip). Those builds
 ## Preparation
 
 _Check the root pom.xml release profile_. Ensure that the version number and update site location are set as intended. 
-Ensure any changes you make are committed. 
+For example:
 
-Ideally you are able to get all CI builds running "green" at this point. If so, tag this 'good' commit as the one 
+		<profile>
+			<id>release</id>
+			<properties>
+				<dist.type>release</dist.type>
+				<dist.version>2.9.0</dist.version>
+				<dist.qualifier>-RELEASE</dist.qualifier>
+				<dist.path>${dist.type}/${dist.key}/${dist.version}/${dist.target}</dist.path>
+                                <!--example: release/GRECLIPSE/2.9.0/e4.4 -->
+			</properties>
+		</profile>
+
+Ensure your changes are committed and pushed.
+
+Ideally you are then able to get all CI builds running "green" at this point. If so, tag this 'good' commit as the one 
 you will be promoting to a release. E.g
       
      git tag v2.9.0
@@ -32,8 +45,8 @@ You have to repeat this process for each one of the R01, R02, etc builds.
 
   1. Open https://build.spring.io/browse/GRECLIPSE
   2. Click the build you want to run.
-  3. Click the _Run_ pull down and select _Run Customized_.
-  4. Set _Revision_ to your tag. E.g _v.2.9.0_
+  3. Click the "Run" pull down and select "Run Customized".
+  4. _Set "Revision" to a release tag. E.g "v.2.9.0"_
   5. Click _Override a variable_
-  6. Set _release_ to _-Prelease_
-  7. Click _Run_
+  6. _Set "release" to "-Prelease"_
+  7. Click "Run"
