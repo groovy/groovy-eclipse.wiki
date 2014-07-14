@@ -27,7 +27,7 @@ For example:
 				<dist.version>2.9.0</dist.version>
 				<dist.qualifier>-RELEASE</dist.qualifier>
 				<dist.path>${dist.type}/${dist.key}/${dist.version}/${dist.target}</dist.path>
-                                <!--example: release/GRECLIPSE/2.9.0/e4.4 -->
+				<!--example: release/GRECLIPSE/2.9.0/e4.4 -->
 			</properties>
 		</profile>
 
