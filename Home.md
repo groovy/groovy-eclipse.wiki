@@ -8,7 +8,7 @@ Groovy-Eclipse is the set of Eclipse plugins that provide Eclipse support for Gr
 |------|------|
 | July 9, 2013 | _Groovy Eclipse 2.8.0 Released_. This release includes significant memory and performance improvements, as well as Editor templates and almost 100 bugs fixed. Read more at the [Groovy-Eclipse 2.8.0 New and Noteworthy](http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+2.8.0+New+and+Noteworthy). |
 
-## Installation
+## Releases
 
 The latest Groovy-Eclipse release is available from the following Eclipse update sites. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
 
@@ -34,3 +34,7 @@ Use one of these update sites to install the latest and greatest Groovy-Eclipse.
 | 4.3 (Kepler)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3/ |
 | 4.2 and 3.8 (Juno) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
 | 3.7 (Indigo) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
+
+## How to Install
+
+Start with a compatible version of Eclipse (available from http://eclipse.org/downloads. Since Groovy-Eclipse relies on Eclipse's Java tooling (the JDT), almost any flavor of Eclipse that includes the JDT will be compatible. This includes the Java IDE, Classic, RCP, JavaEE, etc. Flavors such as Eclipse for PHP developers are not compatible because it does not include the JDT> If you are interested in Grails tooling, then you must install the [Groovy/Grails Tool Suite](http://spring.io/tools).
