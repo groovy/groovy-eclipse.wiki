@@ -4,7 +4,7 @@ Groovy-Eclipse is the set of Eclipse plugins that provide Eclipse support for Gr
 
 ## News
 
-[[ This is yellow alert. ]]
+
 
 ## Installation
 
@@ -18,3 +18,5 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 | 3.7 (Indigo) | http://dist.springsource.org/release/GRECLIPSE/e4.2/ | Only Greclipse <= 2.8.0 |
 
 Or, you can choose to install a development build, see below for more update sites.  In general, our development builds are quite stable.
+
+[[ The install directory must be writable by the current user. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like C:\Program Files. For more information (Eclipse Bug 395516)[https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516]. ]]
