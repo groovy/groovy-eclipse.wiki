@@ -10,7 +10,7 @@ Groovy-Eclipse is the set of Eclipse plugins that provide Eclipse support for Gr
 
 ## Installation
 
-The latest Groovy-Eclipse release is available from the following Eclipse update sites. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version or drag and drop the marketplace icon into your Eclipse installation.
+The latest Groovy-Eclipse release is available from the following Eclipse update sites. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
 
 | Eclipse Level | Release Update Site | Comments  |
 |---------------|---------------------|-----------|
