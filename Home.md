@@ -61,6 +61,6 @@ Once you have a compatible Eclipse installed, then follow these directions to in
 How do I... ?
   - [[Update Greclipse to a New Groovy Compiler Version|Updating the groovy in groovy eclipse]]
   - Learn about the [[Groovy Eclipse Architecture]]
-  - [[Build the Maven Batch Compiler|Building the Maven Batch Compiler]]
+  - [[Build the Maven Batch Compiler|Building Maven Batch Compiler]]
   - Do a [[Release Build|Release Build Process]]
  
