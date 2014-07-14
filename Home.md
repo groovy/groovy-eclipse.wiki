@@ -22,7 +22,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 Or, you can choose to install a development build, see below for more update sites.  In general, our development builds are quite stable.
 
-[[ The install directory must be writable by the current user.]] Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like C:\Program Files. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
+_The install directory must be writable by the current user_. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like C:\Program Files. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
 
 ## Snapshot Builds
 
@@ -55,7 +55,7 @@ Once you have a compatible Eclipse installed, then follow these directions to in
 Developer Resources
 
   - Source code hosted on [GitHub](https://github.com/groovy/groovy-eclipse)  
-  - [Getting Started with Groovy-Eclipse Source Code]
+  - [[Getting Started with Groovy-Eclipse Source Code]]
   - The [Bamboo CI Server for Groovy-Eclipse](https://build.springsource.org/browse/GRECLIPSE).
   - Submit bugs on the [Codehaus Jira Issue Tracker](https://jira.codehaus.org/browse/GRECLIPSE).
  
