@@ -117,18 +117,17 @@ The artifacts at this point are staged in the codehaus staging area. First we wi
   - login here: https://nexus.codehaus.org
   - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to **close** the staging repo(s).
 
-Once the staging repos are closed, their artifacts will become available from a this repo `https://nexus.codehaus.org/content/groups/staging/`. You can now run the `deploy.sh` script again:
+Once the staging repos are closed, their artifacts will become available from this repo `https://nexus.codehaus.org/content/groups/staging/`.
 
-  - comment out the first steps of the `deploy.sh` script to skip building and deploying and just run the tests only. 
+  - comment out the first steps of the `deploy.sh` script so it skips building and deploying and just runs the tests.
+  - run `deploy.sh` again.
 
 The tests should now pass.
 
-Before releasing to maven central (this is irreversible!) it may be a good idea to let some
-community members test the staged artefacts first. Ask on the groovy-eclipse mailing list or the corresponding Jira
-ticket (e.g [[GRECLIPSE-1733|https://jira.codehaus.org/browse/GRECLIPSE-1733]]) if someone wants to volunteer.
+Releasing to maven central is irreversible. Try to get some community members to test the staged artefacts first. 
+Ask on the groovy-eclipse mailing list or the corresponding Jira ticket (e.g [[GRECLIPSE-1733|https://jira.codehaus.org/browse/GRECLIPSE-1733]]) if someone wants to volunteer.
 
 If you are ready to release:
  
   - login here: https://nexus.codehaus.org
   - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to **release** the staging repo(s).
-
