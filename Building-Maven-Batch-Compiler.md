@@ -74,7 +74,7 @@ Now, to change the Groovy version in the batch compiler artifact, the easiest wa
 
 These places need changing:
 
-  - groovy-eclipse-batch-creation/build.properties (1 reference)
+  - groovy-eclipse-batch-builder/build.properties (1 reference)
   - groovy-eclipse-compiler-test: (2 references)
 
 Building, Testing and Deploying
@@ -87,7 +87,7 @@ Make sure to point to a fresh copy of Eclipse that is the same version as the on
 
 Double check your Groovy Eclipse workspace. Perform a clean build. There should be no errors.
 
-Check `groovy-eclipse-batch-creation/build.xml`. It has two references to `jdt-patch/eXX` folder. Make sure the eXX matches your version of Eclipse and that it is the folder containing the `org.eclipse.jdt.core` project you have imported into your workspace. This is *crucial* to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
+Check `groovy-eclipse-batch-builder/build.xml`. It has two references to `jdt-patch/eXX` folder. Make sure the eXX matches your version of Eclipse and that it is the folder containing the `org.eclipse.jdt.core` project you have imported into your workspace. This is *crucial* to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
 
 Check version numbers for groovy-eclipse-compiler and groovy-eclipse-batch. Make sure they are SNAPSHOT versions or RELEASE versions as appropriate for your intended build.
 
