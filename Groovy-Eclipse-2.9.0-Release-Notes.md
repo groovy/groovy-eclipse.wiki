@@ -12,7 +12,7 @@ This release of Groovy Eclipse supports the following versions of Groovy
   - Groovy 2.0.7
   - Groovy 2.1.8
   - Groovy 2.2.2 *New*
-  - Groovy 2.3.2 *New*
+  - Groovy 2.3.4 *New*
 
 The Groovy 2.3 and 2.1 compiler come installed by default. The
 Groovy 2.0 and 2.2 compiler can be installed separately from the release update site.
