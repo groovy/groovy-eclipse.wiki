@@ -57,10 +57,8 @@ Once you have a compatible Eclipse installed, then follow these directions to in
   - Source code hosted on [GitHub](https://github.com/groovy/groovy-eclipse)  
   - The [Bamboo CI Server for Groovy-Eclipse](https://build.springsource.org/browse/GRECLIPSE).
   - Submit bugs on the [Codehaus Jira Issue Tracker](https://jira.codehaus.org/browse/GRECLIPSE).
-
-How do I... ?
-  - [[Update Greclipse to a New Groovy Compiler Version|Updating the groovy in groovy eclipse]]
-  - Learn about the [[Groovy Eclipse Architecture]]
-  - [[Build the Maven Batch Compiler|Building Maven Batch Compiler]]
-  - Do a [[Release Build|Release Build Process]]
+  - How to [[Update Greclipse to a New Groovy Compiler Version|Updating the groovy in groovy eclipse]]
+  - Overview of [[Groovy Eclipse Architecture]]
+  - How to [[Build the Maven Batch Compiler|Building Maven Batch Compiler]]
+  - [[Release Build Process]]
  
