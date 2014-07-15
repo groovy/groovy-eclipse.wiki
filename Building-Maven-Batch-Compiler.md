@@ -104,4 +104,7 @@ Now run the `extras/deploy.sh` script. It performs similar steps to the local te
 
 If this is a SNAPSHOT build then you are done. The artifacts are now available for people to use from the codehaus snapshots repo.
 
-If this is a RELEASE then the artifacts are in the codehaus staging area, follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to close and release the staging repo to release them to maven central.
+If this is a RELEASE then the artifacts are only in the codehaus staging area, you have to close and release the staging repository to propagate them to maven central.
+
+  - login here: https://nexus.codehaus.org
+  - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to close and release the staging repo
