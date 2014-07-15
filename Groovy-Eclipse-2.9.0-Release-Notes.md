@@ -1,8 +1,8 @@
 Groovy Eclipse 2.9.0 Release Notes
 ==================================
 
-<span style="color:red">Greclipse 2.9.0 is not yet released. This document is a work in progress. Anything you 
-can currently download or install from here is not yet the final release.</span>
+_Greclipse 2.9.0 is not yet released. This document is a work in progress. Anything you 
+can currently download or install from here is not yet the final release._
 
 ##Highlights
 
