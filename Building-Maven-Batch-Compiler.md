@@ -102,9 +102,33 @@ fact running the tests with the intended new version of groovy.
 
 Now run the `extras/deploy.sh` script. It performs similar steps to the local test, but this time artifacts will be deployed and the deployed artifacts are used for testing.
 
+### Snapshot Deploy
+
 If this is a SNAPSHOT build then you are done. The artifacts are now available for people to use from the codehaus snapshots repo.
 
-If this is a RELEASE then the artifacts are only in the codehaus staging area, you have to close and release the staging repository to propagate them to maven central.
+### Release Deploy
+
+If this is a RELEASE then the test will initially fail. This is *good*, it confirms you are in fact trying to use 
+the correct deployed artifacts rather than some locally cached copies or older version. The tests *should* fail 
+because the deployed artefacts can not be found (yet). 
+
+The artifacts at this point are staged in the codehaus staging area. First we will publish them to codehaus staging repo:
 
   - login here: https://nexus.codehaus.org
-  - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to close and release the staging repo
+  - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to **close** the staging repo(s).
+
+Once the staging repos are closed, their artifacts will become available from a this repo `https://nexus.codehaus.org/content/groups/staging/`. You can now run the `deploy.sh` script again:
+
+  - comment out the first steps of the `deploy.sh` script to skip building and deploying and just run the tests only. 
+
+The tests should now pass.
+
+Before releasing to maven central (this is irreversible!) it may be a good idea to let some
+community members test the staged artefacts first. Ask on the groovy-eclipse mailing list or the corresponding Jira
+ticket (e.g [[GRECLIPSE-1733|https://jira.codehaus.org/browse/GRECLIPSE-1733]]) if someone wants to volunteer.
+
+If you are ready to release:
+ 
+  - login here: https://nexus.codehaus.org
+  - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to **release** the staging repo(s).
+
