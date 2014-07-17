@@ -49,6 +49,7 @@ Content assist is more accurate, it now considers method argument types rather t
 
 Was:
 ![Content Assist screenshot 2](images/content-assist-arg-types-2.png)
+
 Now:
 ![Content Assist screenshot 1](images/content-assist-arg-types-1.png)
 
