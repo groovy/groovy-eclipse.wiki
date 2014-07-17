@@ -3,6 +3,11 @@ Groovy Eclipse 2.9.0 Release Notes
 
 Greclipse 2.9.0 was released on Thursday, July 17th, 2014.
 
+### Resolved Issues
+
+The full list of issues resolved for this release:
+  - [Resolved for 2.9.0](https://jira.codehaus.org/issues/?jql=project%3DGRECLIPSE%20AND%20fixVersion%3D%222.9.0.Release%22%20AND%20NOT%20%28resolution%3DUnresolved%29)
+
 ##Highlights
 
 ### Support for New Versions of the Groovy Compiler
@@ -71,10 +76,5 @@ Zipped archives of these update sites are also available:
    - [org.codehaus.groovy-2.9.0.xx-201407142051-e43-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3/org.codehaus.groovy-2.9.0.xx-201407142051-e43-RELEASE-updatesite.zip)
    - [org.codehaus.groovy-2.9.0.xx-201407142131-e42-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.2/org.codehaus.groovy-2.9.0.xx-201407142131-e42-RELEASE-updatesite.zip)
    - [org.codehaus.groovy-2.9.0.xx-201407151439-e37-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.0/e3.7/org.codehaus.groovy-2.9.0.xx-201407151439-e37-RELEASE-updatesite.zip)
-
-### Resolved Issues
-
-The full list of issues resolved for this release:
-  - [Resolved for 2.9.0](https://jira.codehaus.org/issues/?jql=project%3DGRECLIPSE%20AND%20fixVersion%3D%222.9.0.Release%22%20AND%20NOT%20%28resolution%3DUnresolved%29)
   
 [1]: https://www.eclipse.org/downloads/index-java8.php
