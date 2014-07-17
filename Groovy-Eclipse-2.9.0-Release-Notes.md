@@ -62,10 +62,16 @@ TODO: decide range of Eclipse versions / sites that will be offered
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3-j8 (Includes the [Java 8 Patch for Eclipse 4.3][1])
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.2
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e3.7 (untested, provided 'as is')
    
-Zipped archives of the update sites are also available: TODO: update link(s) after final release build
-   
-   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4/org.codehaus.groovy-2.9.0.xx-201406042341-e44-RELEASE-updatesite.zip
+Zipped archives of the update sites are also available: 
+
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4/org.codehaus.groovy-2.9.0.xx-201407142235-e44-RELEASE-updatesite.zip
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3-j8/org.codehaus.groovy-2.9.0.xx-201407142111-e43j8-RELEASE-updatesite.zip
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3/org.codehaus.groovy-2.9.0.xx-201407142051-e43-RELEASE-updatesite.zip
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.2/org.codehaus.groovy-2.9.0.xx-201407142131-e42-RELEASE-updatesite.zip
+   - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e3.7/org.codehaus.groovy-2.9.0.xx-201407151439-e37-RELEASE-updatesite.zip
 
 ### Resolved Issues
 
