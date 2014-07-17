@@ -57,7 +57,7 @@ Now:
 
 ## Release Update Sites
 
-This release can be installed from the following update sites:
+Use one of the following update sites depending on your version of Eclipse:
 
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3
@@ -65,7 +65,7 @@ This release can be installed from the following update sites:
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.2
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e3.7 (untested, provided 'as is')
    
-Zipped archives of the update sites are also available: 
+Zipped archives of these update sites are also available: 
 
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4/org.codehaus.groovy-2.9.0.xx-201407142235-e44-RELEASE-updatesite.zip
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3-j8/org.codehaus.groovy-2.9.0.xx-201407142111-e43j8-RELEASE-updatesite.zip
