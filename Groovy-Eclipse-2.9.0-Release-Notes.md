@@ -57,7 +57,7 @@ Now:
 
 ## Release Update Sites
 
-TODO: decide range of Eclipse versions / sites that will be offered
+This release can be installed from the following update sites:
 
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
    - http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3
