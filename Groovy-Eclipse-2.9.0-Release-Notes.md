@@ -47,8 +47,10 @@ other annotations.
 Content assist is more accurate, it now considers method argument types rather than just the number of arguments 
 [GRECLIPSE-1573](https://jira.codehaus.org/browse/GRECLIPSE-1573).
 
-![Content Assist screenshot 1](images/content-assist-arg-types-1.png)
+Was:
 ![Content Assist screenshot 2](images/content-assist-arg-types-2.png)
+Now:
+![Content Assist screenshot 1](images/content-assist-arg-types-1.png)
 
 ## Release Update Sites
 
