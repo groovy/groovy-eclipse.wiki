@@ -58,20 +58,24 @@ Currently this is a manual process which is documented [[here|Building Maven Bat
  
 ## Releasing the Release
 
-Since the 2.9.0 Release we are building the release to a set of version-specific update sites. (See the release notes for their URLs). This allows us to stage release candidates there and test them. When we 
-are satisfied with a candidate it is published by creating a composite update sites that point to the
-release site. The release site from that point on should no longer be changed in any way and remains 'archived'.
+Since the 2.9.0 Release we are staging the release to a set of version-specific update sites.
+For example: http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
 
-To build and upload the composite sites use the project in 'releng/composite-sites'.
+Once officially released, the latest release is made available from a series of composite update site 
+that point to the latest officially released version. For example:
+http://dist.springsource.org/release/GRECLIPSE/e4.4 points to http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
 
-This contains a pom that builds the composite sites and uploads them to s3.
+These composite sites are created and uploaded to s3 by building the project in 'releng/composite-sites'.
+Before building this project, open it's pom and make sure version numbers and eclipse targets 
+are all properly defined for the version you are about to release. 
 
-Before running the pom, open it and make sure version numbers and eclipse targets are properly defined. 
-
-Commands to run this pom:
+Then run:
 
      mvn clean package  # Build the composite sites locally. The sites appear in target/site/eX.X
-     mvn clean deploy   # Build and deploy the sites to S3.
 
-If you need s3 credentials to run the deploy build, you can get them from Trevor. Alternatively, you can setup a bamboo build and use credentials provided by bamboo.
- 
+Verify the locally builds sites work properly. Then you can run:
+
+     mvn clean deploy   # Build and deploy the composite sites to S3.
+
+If you need s3 credentials to run the deploy build, you can get them from Trevor Marshall. Alternatively, 
+you can setup a bamboo build and use credentials provided by bamboo.
