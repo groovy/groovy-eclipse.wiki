@@ -56,3 +56,22 @@ You have to repeat the following process for each one of the R01, R02, etc build
 After building and releasing the update sites you also have to build and release the maven batch compiler.
 Currently this is a manual process which is documented [[here|Building Maven Batch Compiler]].
  
+## Releasing the Release
+
+Since the 2.9.0 Release we are building the release to a set of version-specific update sites. (See the release notes for their URLs). This allows us to stage release candidates there and test them. When we 
+are satisfied with a candidate it is published by creating a composite update sites that point to the
+release site. The release site from that point on should no longer be changed in any way and remains 'archived'.
+
+To build and upload the composite sites use the project in 'releng/composite-sites'.
+
+This contains a pom that builds the composite sites and uploads them to s3.
+
+Before running the pom, open it and make sure version numbers and eclipse targets are properly defined. 
+
+Commands to run this pom:
+
+     mvn clean package  # Build the composite sites locally. The sites appear in target/site/eX.X
+     mvn clean deploy   # Build and deploy the sites to S3.
+
+If you need s3 credentials to run the deploy build, you can get them from Trevor. Alternatively, you can setup a bamboo build and use credentials provided by bamboo.
+ 
