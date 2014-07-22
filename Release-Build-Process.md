@@ -79,3 +79,14 @@ Verify the locally builds sites work properly. Then you can run:
 
 If you need s3 credentials to run the deploy build, you can get them from Trevor Marshall. Alternatively, 
 you can setup a bamboo build and use credentials provided by bamboo.
+
+## Announcing the Release
+
+Send a short message to the groovy-users and groovy-eclipse-users mailing list.
+
+## Bumping Version Numbers
+
+After the release is done, all the version numbers in the git repo should be bumped to the next version.
+The easiest way to do this is import the 'ROOT' project as a general project into your workspace (to avoid missing some projects you have not imported), close all other project and use text search to find and
+replace all the version numbers in the root project. There are unfortunately a lot of references. Take 
+care not to replace accidental matches.
