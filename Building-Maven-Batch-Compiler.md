@@ -91,6 +91,12 @@ Check `groovy-eclipse-batch-builder/build.xml`. It has two references to `jdt-pa
 
 Check version numbers for groovy-eclipse-compiler and groovy-eclipse-batch. Make sure they are SNAPSHOT versions or RELEASE versions as appropriate for your intended build.
 
+### PGP Signature
+
+Build process involves artefacts signing with GPG utility. You need to create a key and submit that public key to key server.
+To do that you can export your public key to ASCII file, copy its content and paste it into https://pgp.mit.edu/.
+The passphrase can be set in `groovy-eclipse/extras/groovy-eclipse-batch-builder/maven/build.maven.xml`.
+
 ## Build and test Locally
  
 You can use the `extras/build-all.sh` script. It will build both the `groovy-eclipse-compiler` and `groovy-eclipse-batch`, install both to maven local repo and then run a few tests using the locally deployed artifacts. 
@@ -115,7 +121,7 @@ because the deployed artefacts can not be found (yet).
 The artifacts at this point are staged in the codehaus staging area. First we will publish them to codehaus staging repo:
 
   - login here: https://nexus.codehaus.org
-  - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to **close** the staging repo(s).
+  - follow [these instructions](http://books.sonatype.com/nexus-book/reference/staging-sect-managing-staging.html) to **close** the staging repo(s).
 
 Once the staging repos are closed, their artifacts will become available from this repo `https://nexus.codehaus.org/content/groups/staging/`.
 
@@ -130,4 +136,4 @@ Ask on the groovy-eclipse mailing list or the corresponding Jira ticket (e.g [[G
 If you are ready to release:
  
   - login here: https://nexus.codehaus.org
-  - follow [these instructions](https://docs.sonatype.org/display/Repository/Closing+a+Staging+Repository) to **release** the staging repo(s).
+  - follow [these instructions](http://books.sonatype.com/nexus-book/reference/staging-sect-managing-staging.html) to **release** the staging repo(s).
