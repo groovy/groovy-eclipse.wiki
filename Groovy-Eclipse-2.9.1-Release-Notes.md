@@ -91,7 +91,7 @@ Zipped archives of these update sites are also available:
 
    - [org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip](https://build.spring.io/browse/GRECLIPSE-E44P-43/artifact/JOB1/Zipped-Update-Site/org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip)
    - [org.codehaus.groovy-2.9.1.xx-201411061342-e43j8-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.3-j8/org.codehaus.groovy-2.9.1.xx-201411061342-e43j8-RELEASE-updatesite.zip)
-   - [org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip](https://build.spring.io/browse/GRECLIPSE-E43P-23/artifact/JOB1/Zipped-Update-Site/org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip)
+   - [org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.3/org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip)
    - [org.codehaus.groovy-2.9.1.xx-201411061336-e42-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.2/org.codehaus.groovy-2.9.1.xx-201411061336-e42-RELEASE-updatesite.zip)
    - [org.codehaus.groovy-2.9.1.xx-201411061404-e37-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.1/e3.7/org.codehaus.groovy-2.9.1.xx-201411061404-e37-RELEASE-updatesite.zip)
   
