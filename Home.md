@@ -1,11 +1,12 @@
 # Groovy Eclipse Wiki
 
-Groovy-Eclipse is the set of Eclipse plugins that provide Eclipse support for Groovy projects.
+Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groovy projects.
 
 ## News
 
 | Date | News |
 |------|------|
+| November 18, 2014 | _Groovy Eclipse 2.9.1 Released_. This release includes support for the latest Groovy 2.3.7, improved to QuickFixes, type inference and other bug fixes. Read more in the [[Groovy Eclipse 2.9.1 Release Notes]]
 | July 17, 2014| _Groovy Eclipse 2.9.0 Released_. This release includes support for the latest Groovy 2.3.4 compiler with features such as Traits. Read more in the [[Groovy Eclipse 2.9.0 Release Notes]]
 | July 9, 2013 | _Groovy Eclipse 2.8.0 Released_. This release includes significant memory and performance improvements, as well as Editor templates and almost 100 bugs fixed. Read more at the [Groovy-Eclipse 2.8.0 New and Noteworthy](http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+2.8.0+New+and+Noteworthy). |
 
