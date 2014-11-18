@@ -1,7 +1,7 @@
 Groovy Eclipse 2.9.1 Release Notes
 ==================================
 
-Greclipse 2.9.1 was released on (TBD, not yet released).
+Greclipse 2.9.1 was released on November 18th 2014.
 
 ### Resolved Issues
 
