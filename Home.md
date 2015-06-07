@@ -34,6 +34,7 @@ Use one of these update sites to install the latest and greatest Groovy-Eclipse.
 
 | Eclipse Level | Snapshot Update Site |
 |---------------|----------------------|
+| 4.4 (Mars)    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/ |
 | 4.4 (Luna)    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.4/ |
 | 4.3-j8 (Kepler with Java 8 patch) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3-j8/ |
 | 4.3 (Kepler)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3/ |
