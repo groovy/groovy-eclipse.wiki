@@ -241,7 +241,7 @@ Although this next example is quite long, it is fairly straight forward. We are 
 Finally, here is the script that defines editing support for DSLDs themselves. A few comments:
 
 * Notice the use of wormhole to store the declaration of binding names so that they can appear in content assist later.
-* We are accessing the org.codehaus.groovy.eclipse.dsl.script.PointcutFactory, which is a class defined inside of Groovy-Eclipse where all of the pointcuts are registered. Doing this ensures that the list of pointcuts available for content assist is always synchronized with what is available in Groovy-Eclipse.
+* We are accessing the `org.codehaus.groovy.eclipse.dsl.script.PointcutFactory`, which is a class defined inside of Groovy-Eclipse where all of the pointcuts are registered. Doing this ensures that the list of pointcuts available for content assist is always synchronized with what is available in Groovy-Eclipse.
 * There is a mock interface IPointcut that is defined. It is based on an internal interface of the same name, but in a different package. IPointcut only exists in the script so that the accept method will not be underlined.
 * This script is long and complicated, but it shows many of the features available in the DSLD language.
 
