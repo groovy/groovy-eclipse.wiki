@@ -203,12 +203,16 @@ standard configuration that the Javac compiler plugin uses. This makes
 it simpler to introduce Groovy into an existing Maven project. All you
 need to do is change the compiler plugin that the pom references.
 
-There are still some reasons to use GMaven:
+There are still some reasons to use GMaven or GMavenPlus:
 
 1.  GroovyDoc tool is not supported because the compiler plugin does not
 produce stubs.
 1.  Groovy Mojos are not supported.
 1.  Groovy scripts cannot be executed in your poms.
+1.  InvokeDynamic is not supported
+1.  Groovy Android is not supported
+1.  Configuration script is not supported
+1.  Interactive shell / console is not supported
 
 Whether or not the Groovy-Eclipse compiler plugin for Maven is
 appropriate for your project will depend on your requirements.
