@@ -211,7 +211,7 @@ produce stubs.
 1.  Groovy scripts cannot be executed in your poms.
 1.  InvokeDynamic is not supported
 1.  Groovy Android is not supported
-1.  Configuration script is not supported
+1.  Configuration scripts are not supported
 1.  Interactive shell / console is not supported
 
 Whether or not the Groovy-Eclipse compiler plugin for Maven is
