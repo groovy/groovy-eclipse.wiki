@@ -10,7 +10,7 @@ The interesting components are in the `/extras` folder. There are several projec
   - groovy-eclipse-maven-tests : a sample project that uses the compiler plugin (an m2eclipse project).
   - groovy-eclipse-compiler-tests : integration tests for the groovy-eclipse-compiler
   - groovy-eclipse-quickstart : Archetype project for groovy-eclipse-compiler. Not maintained.
-    org.codehaus.groovy.m2eclipse : an Eclipse plugin that provides integration between Groovy-Eclipse and m2eclipse (the Maven tooling for Eclipse).
+  - org.codehaus.groovy.m2eclipse : an Eclipse plugin that provides integration between Groovy-Eclipse and m2eclipse (the Maven tooling for Eclipse).
   - Feature-org.codehaus.groovy.m2eclipse : an Eclipse feature that is required for building and releasing the 
       org.codehaus.groovy.m2eclipse plugin.
 
