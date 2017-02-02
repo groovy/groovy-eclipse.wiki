@@ -37,13 +37,14 @@ Use one of these update sites to install the latest and greatest Groovy-Eclipse.
 
 | Eclipse Level | Snapshot Update Site |
 |---------------|----------------------|
+| 7.7 (Oxygen)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.7/ |
 | 4.6 (Neon)    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.6/ |
 | 4.5 (Mars)    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/ |
 | 4.4 (Luna)    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.4/ |
 | 4.3-j8 (Kepler with Java 8 patch) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3-j8/ |
 | 4.3 (Kepler)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3/ |
 | 4.2 and 3.8 (Juno) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
-| 3.7 (Indigo) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
+| 3.7 (Indigo)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
 
 ## How to Install
 
