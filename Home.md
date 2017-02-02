@@ -6,9 +6,11 @@ Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groo
 
 | Date | News |
 |------|------|
+| Jan 27, 2017 | Groovy Eclipse snapshot builds for Eclipse 4.7 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.7/ *NOTE:* Oxygen M5 or better is highly recommended. |
+| Jan 13, 2017 | [Groovy 2.4.8](http://groovy-lang.org/changelogs/changelog-2.4.8.html) support is available in the latest snapshot builds! |
 | Mar 4, 2016 | Groovy Eclipse snapshot builds for Eclipse 4.6 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.6/ |
 | Jun 6, 2015 | Groovy Eclipse 2.9.2 snapshot builds for Eclipse 4.5 are available, update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/ |
-| Jan 24, 2015 | Groovy Eclipse 2.9.2 snapshot builds for Eclipse 4.4 now include Groovy 2.4.0, update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.4/ *NOTE* installing this will downgrade your Eclipse JDT because it does not include the latest version. This may introduce problems that have since been fixed in JDT. If you see any JDT issues try uninstalling this first to confirm whether it is really Eclipse that is to blame or the patched compiler in here |
+| Jan 24, 2015 | Groovy Eclipse 2.9.2 snapshot builds for Eclipse 4.4 now include Groovy 2.4.0, update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.4/ |
 | November 18, 2014 | _Groovy Eclipse 2.9.1 Released_. This release includes support for the latest Groovy 2.3.7, improved to QuickFixes, type inference and other bug fixes. Read more in the [[Groovy Eclipse 2.9.1 Release Notes]]
 | July 17, 2014| _Groovy Eclipse 2.9.0 Released_. This release includes support for the latest Groovy 2.3.4 compiler with features such as Traits. Read more in the [[Groovy Eclipse 2.9.0 Release Notes]]
 | July 9, 2013 | _Groovy Eclipse 2.8.0 Released_. This release includes significant memory and performance improvements, as well as Editor templates and almost 100 bugs fixed. Read more at the [Groovy-Eclipse 2.8.0 New and Noteworthy](http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+2.8.0+New+and+Noteworthy). |
@@ -63,7 +65,6 @@ Once you have a compatible Eclipse installed, then follow these directions to in
 
   - Source code hosted on [GitHub](https://github.com/groovy/groovy-eclipse)  
   - The [Bamboo CI Server for Groovy-Eclipse](https://build.springsource.org/browse/GRECLIPSE).
-  - Submit bugs on the [Codehaus Jira Issue Tracker](https://jira.codehaus.org/browse/GRECLIPSE).
   - How to [[Update Greclipse to a New Groovy Compiler Version|Updating the groovy in groovy eclipse]]
   - Overview of [[Groovy Eclipse Architecture]]
   - How to [[Build the Maven Batch Compiler|Building Maven Batch Compiler]]
