@@ -47,7 +47,7 @@ Use one of these update sites to install the latest and greatest Groovy-Eclipse.
 | 4.3-j8 (Kepler with Java 8 patch) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3-j8/ |
 | 4.3 (Kepler)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3/ |
 | 4.2 and 3.8 (Juno) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
-| 3.7 (Indigo)  | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2/ |
+| 3.7 (Indigo)  | http://dist.springsource.org/snapshot/GRECLIPSE/e3.7/ |
 
 ## How to Install
 
