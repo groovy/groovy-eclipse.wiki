@@ -241,7 +241,8 @@ maven-compiler-plugin configuration:
   <compilerId>groovy-eclipse-compiler</compilerId>
   <verbose>true</verbose>
   <compilerArguments>
-    <javaAgentClass>lombok.core.Agent</javaAgentClass>
+    <!-- consult Lombok docs to confirm agent class name for your version -->
+    <javaAgentClass>lombok.launch.Agent</javaAgentClass>
   </compilerArguments>
   <fork>true</fork>
 </configuration>
