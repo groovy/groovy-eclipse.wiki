@@ -6,6 +6,7 @@ Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groo
 
 | Date | News |
 |------|------|
+| Apr 28, 2017 | [Groovy 2.4.11](http://groovy-lang.org/changelogs/changelog-2.4.11.html) support is available in the latest snapshot builds |
 | Apr 2, 2017 | [Groovy 2.5.0-alpha-1](https://issues.apache.org/jira/secure/ReleaseNote.jspa?projectId=12318123&version=12338913) support is available in the latest snapshot builds |
 | Mar 20, 2017 | [Groovy 2.4.10](http://groovy-lang.org/changelogs/changelog-2.4.10.html) support is available in the latest snapshot builds |
 | Feb 27, 2017 | [Groovy 2.4.9](http://groovy-lang.org/changelogs/changelog-2.4.9.html) support is available in the latest snapshot builds |
