@@ -1,3 +1,1 @@
-_TODO:_ We should provide up-to-date instructions here.
-
-The old instructions are [here](http://groovy.codehaus.org/Getting+Started+With+Groovy-Eclipse+Source+Code) but they are outdated. 
+Instructions for setting up a development environment for Groovy-Eclipse are available [here](https://github.com/groovy/groovy-eclipse/blob/master/docs/Getting-Started-with-Groovy-Eclipse-Source-Code.md)
