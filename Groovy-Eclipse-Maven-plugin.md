@@ -112,7 +112,7 @@ referencing the groovy-eclipse-compiler mojo. Just add this to the
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>2.9.1-01</version>
+    <version>2.9.2-01</version>
     <extensions>true</extensions>
   </plugin>
   ...
