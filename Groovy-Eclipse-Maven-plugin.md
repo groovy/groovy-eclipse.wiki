@@ -3,7 +3,7 @@ plugin, it is possible to compile your maven projects using the
 Groovy-Eclipse compiler.
 
 The most recent version of the Groovy-Eclipse-Compiler plugin for maven
-is 2.9.1-01. The most recent version of the groovy-eclipse-batch artifact is 2.3.7-01.
+is 2.9.2-01. The most recent version of the groovy-eclipse-batch artifact is 2.4.3-01.
 They are both available from maven central.
 
 ## How to use the compiler plugin—Setting up the POM
@@ -30,13 +30,13 @@ delegates the compilation to a different artifact (in our case, the
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>2.9.1-01</version>
+            <version>2.9.2-01</version>
           </dependency>
           <!-- for 2.8.0-01 and later you must have an explicit dependency on groovy-eclipse-batch -->
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>2.3.7-01</version>
+            <version>2.4.3-01</version>
           </dependency>
         </dependencies>
       </plugin>
