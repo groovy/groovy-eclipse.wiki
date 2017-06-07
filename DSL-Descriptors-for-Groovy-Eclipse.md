@@ -102,7 +102,7 @@ Lastly, when doing DSLD work, it is recommended that you open up both the Groovy
 
 # Reminder
 
-When doing DSLD work, it is recommended that you place your DSLDs in a source folder. Also, you will benefit by opening up both the Groovy Event Trace console and the Eclipse Error Log view.
+When doing DSLD work, it is recommended that you place your DSLDs in a source folder. Also, you will benefit by opening up both the Groovy Event Trace console and the Eclipse Error Log view. You may note that these .dsld files will be decorated with a small slashed circle. This comes from the *Groovy Script Folders* setting in *Window->Preferences->Groovy Compiler* and is perfectly fine.
 
 However, when consuming existing DSLDs, they do not need to be in a source folder. They can be in any folder in the project. Alternatively, DSLDs can live in jars or class folders in the /dsld package. If this jar or class folder is on the classpath project, then these DSLDs will be used by the project (but only if they are in the /dsld package.
 
