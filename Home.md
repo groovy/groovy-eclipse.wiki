@@ -6,13 +6,13 @@ Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groo
 
 | Date | News |
 |------|------|
+| Jun 24, 2017 | [Groovy 2.4.12](http://groovy-lang.org/changelogs/changelog-2.4.12.html) support is available in the latest snapshot builds |
 | Jun 6, 2017 | [Groovy 2.5.0-beta-1](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-1.html) support is available in the latest snapshot builds |
 | Apr 28, 2017 | [Groovy 2.4.11](http://groovy-lang.org/changelogs/changelog-2.4.11.html) support is available in the latest snapshot builds |
 | Apr 2, 2017 | [Groovy 2.5.0-alpha-1](http://groovy-lang.org/changelogs/changelog-2.5.0-alpha-1.html) support is available in the latest snapshot builds |
 | Mar 20, 2017 | [Groovy 2.4.10](http://groovy-lang.org/changelogs/changelog-2.4.10.html) support is available in the latest snapshot builds |
 | Feb 27, 2017 | [Groovy 2.4.9](http://groovy-lang.org/changelogs/changelog-2.4.9.html) support is available in the latest snapshot builds |
 | Jan 27, 2017 | Groovy Eclipse snapshot builds for Eclipse 4.7 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.7/ *NOTE:* Oxygen M5 or better is highly recommended. |
-| Jan 13, 2017 | [Groovy 2.4.8](http://groovy-lang.org/changelogs/changelog-2.4.8.html) support is available in the latest snapshot builds |
 | Mar 4, 2016 | Groovy Eclipse snapshot builds for Eclipse 4.6 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.6/ |
 | Jun 6, 2015 | Groovy Eclipse 2.9.2 snapshot builds for Eclipse 4.5 are available, update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/ |
 | Jan 24, 2015 | Groovy Eclipse 2.9.2 snapshot builds for Eclipse 4.4 now include Groovy 2.4.0, update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.4/ |
