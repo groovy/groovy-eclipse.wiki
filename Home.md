@@ -4,20 +4,20 @@ Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groo
 
 ## News
 
-| Date | News |
-|------|------|
-| Jun 24, 2017 | [Groovy 2.4.12](http://groovy-lang.org/changelogs/changelog-2.4.12.html) support is available in the latest snapshot builds |
-| Jun 6, 2017 | [Groovy 2.5.0-beta-1](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-1.html) support is available in the latest snapshot builds |
-| Apr 28, 2017 | [Groovy 2.4.11](http://groovy-lang.org/changelogs/changelog-2.4.11.html) support is available in the latest snapshot builds |
-| Apr 2, 2017 | [Groovy 2.5.0-alpha-1](http://groovy-lang.org/changelogs/changelog-2.5.0-alpha-1.html) support is available in the latest snapshot builds |
-| Mar 20, 2017 | [Groovy 2.4.10](http://groovy-lang.org/changelogs/changelog-2.4.10.html) support is available in the latest snapshot builds |
-| Feb 27, 2017 | [Groovy 2.4.9](http://groovy-lang.org/changelogs/changelog-2.4.9.html) support is available in the latest snapshot builds |
-| Jan 27, 2017 | Groovy Eclipse snapshot builds for Eclipse 4.7 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.7/ *NOTE:* Oxygen M5 or better is highly recommended. |
-| Mar 4, 2016 | Groovy Eclipse snapshot builds for Eclipse 4.6 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.6/ |
-| Jun 6, 2015 | Groovy Eclipse 2.9.2 snapshot builds for Eclipse 4.5 are available, update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/ |
-| Nov 18, 2014 | _Groovy Eclipse 2.9.1 Released_. This release includes support for the latest Groovy 2.3.7, improved to QuickFixes, type inference and other bug fixes. Read more in the [[Groovy Eclipse 2.9.1 Release Notes]]
-| Jul 17, 2014 | _Groovy Eclipse 2.9.0 Released_. This release includes support for the latest Groovy 2.3.4 compiler with features such as Traits. Read more in the [[Groovy Eclipse 2.9.0 Release Notes]]
-| Jul 9, 2013 | _Groovy Eclipse 2.8.0 Released_. This release includes significant memory and performance improvements, as well as Editor templates and almost 100 bugs fixed. Read more at the [Groovy-Eclipse 2.8.0 New and Noteworthy](http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+2.8.0+New+and+Noteworthy). |
+| Date       | News |
+|------------|------|
+| 2017-06-24 | [Groovy 2.4.12](http://groovy-lang.org/changelogs/changelog-2.4.12.html) support is available in the latest snapshot builds |
+| 2017-06-06 | [Groovy 2.5.0-beta-1](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-1.html) support is available in the latest snapshot builds |
+| 2017-04-28 | [Groovy 2.4.11](http://groovy-lang.org/changelogs/changelog-2.4.11.html) support is available in the latest snapshot builds |
+| 2017-04-02 | [Groovy 2.5.0-alpha-1](http://groovy-lang.org/changelogs/changelog-2.5.0-alpha-1.html) support is available in the latest snapshot builds |
+| 2017-03-20 | [Groovy 2.4.10](http://groovy-lang.org/changelogs/changelog-2.4.10.html) support is available in the latest snapshot builds |
+| 2017-02-27 | [Groovy 2.4.9](http://groovy-lang.org/changelogs/changelog-2.4.9.html) support is available in the latest snapshot builds |
+| 2017-01-27 | Groovy Eclipse snapshot builds for Eclipse 4.7 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.7/ *NOTE:* Oxygen M5 or better is highly recommended. |
+| 2016-03-04 | Groovy Eclipse snapshot builds for Eclipse 4.6 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.6/ |
+| 2015-06-06 | Groovy Eclipse 2.9.2 snapshot builds for Eclipse 4.5 are available, update site http://dist.springsource.org/snapshot/GRECLIPSE/e4.5/ |
+| 2014-11-18 | _Groovy Eclipse 2.9.1 Released_. This release includes support for the latest Groovy 2.3.7, improved to QuickFixes, type inference and other bug fixes. Read more in the [[Groovy Eclipse 2.9.1 Release Notes]]
+| 2014-07-17 | _Groovy Eclipse 2.9.0 Released_. This release includes support for the latest Groovy 2.3.4 compiler with features such as Traits. Read more in the [[Groovy Eclipse 2.9.0 Release Notes]]
+| 2013-07-09 | _Groovy Eclipse 2.8.0 Released_. This release includes significant memory and performance improvements, as well as Editor templates and almost 100 bugs fixed. Read more at the [Groovy-Eclipse 2.8.0 New and Noteworthy](http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+2.8.0+New+and+Noteworthy). |
 
 ## Releases
 
