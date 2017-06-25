@@ -36,7 +36,15 @@ Support for JDT's classpath features has been improved.  Java Type Filters (*Win
 
 ### Improvements to type inferencing and semantic highlighting
 
-The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
+The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  Support for @TypeChecked and @CompileStatic transformations has been improved.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
+
+The improvements to inferencing/visitation have a trickle down effect on many related features, including Semantic Highlighting, Content Assist, Quick Assist, Refactoring and more.  Specifically for highlighting, support for a number of syntax elements has been added, fixed or improved:
+- number literals
+- string literals
+- map constructors
+- anonymous inner classes
+- parameters and variables
+- static methods (incl. in static imports)
 
 ### Annotations fully included in JDT model
 
