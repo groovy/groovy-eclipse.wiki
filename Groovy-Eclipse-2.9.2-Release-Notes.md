@@ -40,11 +40,17 @@ The type inferencing/code visitation engine has received a number of upgrades.  
 
 The improvements to inferencing/visitation have a trickle down effect on many related features, including Semantic Highlighting, Content Assist, Quick Assist, Refactoring and more.  Specifically for highlighting, support for a number of syntax elements has been added, fixed or improved:
 - number literals
-- string literals
 - map constructors
+- annotation attributes
 - anonymous inner classes
 - parameters and variables
-- static methods (incl. in static imports)
+- category (aka Groovy) methods
+- overloaded and @Memoized methods
+- @Lazy and script @Field fields, incl. initializers
+
+![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
+
+This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the "year" and "month" properties as deprecated and the "day" property as unknown.  And in the same block, "use" and "daylightSavingsOffset" are indicated as category methods, not just plain methods.
 
 ### Annotations fully included in JDT model
 
