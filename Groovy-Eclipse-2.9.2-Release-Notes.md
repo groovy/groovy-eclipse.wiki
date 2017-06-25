@@ -24,7 +24,15 @@ Test cases can be run individually.  Set up and tear down chains are easy to und
 
 ### UI plug-in tests migrated to Groovy
 
-Colosures.  List and map literals.  Milti-line strings for inline Groovy/Java sources.  And all the other benefits of Groovy.
+Closures.  List and map literals.  Multi-line strings for inline Groovy/Java sources.  And all the other benefits of Groovy.
+
+### Organize Imports clean-up action improved
+
+Organize Imports (Ctrl-Shift-O) has been stabilized and now works for types appearing in many more places in a source file, incl. casts, coercions, generics, annotations, throws clauses, catch parameters, for-each parameters, etc.  Also, support for static imports has been added.  Organize Imports can viably be enabled as a Save Action for a project now.
+
+### Support for Type Filters, Content Assist Favorites and Build Access Rules
+
+Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites) are also supported for content assist of variable expressions.  Lastly, Build Access Rules (Project Prefs > Build Path) inclusions and exclusions are supported when resolving types.
 
 ## Resolved Issues
 - [314](https://github.com/groovy/groovy-eclipse/issues/314): unable to install in Neon 3
