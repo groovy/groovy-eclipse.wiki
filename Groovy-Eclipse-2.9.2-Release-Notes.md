@@ -57,11 +57,35 @@ All other supported versions were patched up to the most recent state of their r
 - [268](https://github.com/groovy/groovy-eclipse/issues/268): BigDecimal is not Visible
 - [178](https://github.com/groovy/groovy-eclipse/issues/178): ast transformation doesn't work in groovy-java project
 - [264](https://github.com/groovy/groovy-eclipse/issues/264): Blank edit control on neon.1
-- [262](https://github.com/groovy/groovy-eclipse/issues/262: Unable to compile a maven project since groovy-eclipse feature update
+- [262](https://github.com/groovy/groovy-eclipse/issues/262): Unable to compile a maven project since groovy-eclipse feature update
 - [261](https://github.com/groovy/groovy-eclipse/issues/261): Cannot complete the install because one or more required items could not be found
 - [176](https://github.com/groovy/groovy-eclipse/issues/176): compiler lies about indirectly referenced type can not be resolved
 - [166](https://github.com/groovy/groovy-eclipse/issues/166): Compiler does not respect Build Path Access Rules
 - [136](https://github.com/groovy/groovy-eclipse/issues/136): Compiler fails on using Constants within annotations
+-[158](https://github.com/groovy/groovy-eclipse/issues/158): No way to enable static type checking on the compiler in maven
+-[116](https://github.com/groovy/groovy-eclipse/issues/116): Lost many key bindings and quick-outline doesn't present dialog
+-[125](https://github.com/groovy/groovy-eclipse/issues/125): Cannot use eclipse annotation-based null analysis
+-[115](https://github.com/groovy/groovy-eclipse/issues/115): Double-clicking Spock def name in JUnit results view fails to recognize the method name
+-[134](https://github.com/groovy/groovy-eclipse/issues/134): $NON-NLS$ in lambda statement used as argument does not work
+-[143](https://github.com/groovy/groovy-eclipse/issues/143): groovy-eclipse does not work on Mars SR1
+-[157](https://github.com/groovy/groovy-eclipse/issues/157): On windows, Extract Local variable completely mess the Groovy editor content
+-[139](https://github.com/groovy/groovy-eclipse/issues/139): Braces not correctly matched in Groovy due to closures
+-[146](https://github.com/groovy/groovy-eclipse/issues/146): Grails 3.1.0.M2 and Eclipse Mars: Groovy:Could not find class for Transformation Processor org.grails.compiler.injection.test.TestForTransformation declared by grails.test.mixin.TestFor
+-[179](https://github.com/groovy/groovy-eclipse/issues/179): Internal groovy compiler error: !== unexpected NullpointerException in Traits.decomposeSuperCallName
+-[185](https://github.com/groovy/groovy-eclipse/issues/185): Failure executing groovy-eclipse compiler
+-[260](https://github.com/groovy/groovy-eclipse/issues/260): Aliases can not be used in annotations
+-[259](https://github.com/groovy/groovy-eclipse/issues/259): Field is ambiguous in annotation but fine in class or script body
+-[256](https://github.com/groovy/groovy-eclipse/issues/256): Static class literal in annotation value shows false compilation error
+-[258](https://github.com/groovy/groovy-eclipse/issues/258): Internal groovy compiler error
+-[250](https://github.com/groovy/groovy-eclipse/issues/250): GroovyEditor.updateOccurenceAnnotation blocks Eclipse UI thread for no reason
+-[249](https://github.com/groovy/groovy-eclipse/issues/249): org.codehaus.groovy.eclipse.refactoring fails to start
+-[254](https://github.com/groovy/groovy-eclipse/issues/254): -Werror flag not recognized by groovy-eclipse-compiler
+-[255](https://github.com/groovy/groovy-eclipse/issues/255): Run as Groovy Script stopped working after installing newest snapshot plugin
+-[209](https://github.com/groovy/groovy-eclipse/issues/209): IntelliSense not working properly in build.gradle: computeCompletionProposals() took too long
+-[180](https://github.com/groovy/groovy-eclipse/issues/180): Eclipse-neon new parentheses formatter support doesn't work after installing groovy-eclipse
+-[251](https://github.com/groovy/groovy-eclipse/issues/251): Building project with multiple grabs in different files takes an extremely long time to build (sometimes 3-5 min and sometimes eclipse just gets stuck at buildingWorkspace)
+-[252](https://github.com/groovy/groovy-eclipse/issues/252): AST nodes for an empty script contains incorrect line & column numbers in Eclipse
+-[234](https://github.com/groovy/groovy-eclipse/issues/234): Eclipse 4.6.1 hangs during content assitent on static methods on not yet imported classes
 
 ## Update Sites
 
