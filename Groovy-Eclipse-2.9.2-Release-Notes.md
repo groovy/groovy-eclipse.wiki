@@ -34,9 +34,13 @@ Organize Imports (Ctrl-Shift-O) has been stabilized and now works for types appe
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
 
+### Improvements to type inferencing and semantic highlighting
+
+The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
+
 ### Annotations fully included in JDT model
 
-Prior versions of Greclipse had a few special case checks to support @Test and @RunWith for JUnit/Spock.  But most annotations on Groovy types, fields, and methods were not visible to the JDT tooling.  In this release, all annotations are represented fully in the JDT model.  This allows full support for errors/warnings against annotations, as well as suppressions using @SuppressWarnings.  And things like null safety checks (@NonNull, @Nullable, etc.) work properly.
+Prior versions of Greclipse had a few special-case checks to support @Test and @RunWith for JUnit/Spock.  But most annotations on Groovy types, fields, and methods were not visible to the JDT tooling.  In this release, all annotations are represented fully in the JDT model.  This allows full support for errors/warnings against annotations, as well as suppressions using @SuppressWarnings.  And things like null safety checks (@NonNull, @Nullable, etc.) work properly.
 
 ## Resolved Issues
 - [314](https://github.com/groovy/groovy-eclipse/issues/314): unable to install in Neon 3
