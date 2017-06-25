@@ -20,7 +20,7 @@ All other supported versions were patched up to the most recent state of their r
 
 ### All plug-in tests migrated to JUnit 4
 
-Test cases can be run individually.  Set up and tear down chains are easy to understand.  @Ignore, @NotYetImplemented, and @Parameterized are supported for tests.  And all the other benefits of JUnit 4 over JUnit 3.8 are available.
+Test cases can be run individually.  Set up and tear down chains are easy to understand.  @Ignore, @NotYetImplemented and @Parameterized are supported for tests.  And all the other benefits of JUnit 4 over JUnit 3.8 are available.
 
 ### UI plug-in tests migrated to Groovy
 
@@ -134,6 +134,20 @@ Colosures.  List and map literals.  Milti-line strings for inline Groovy/Java so
 - [194](https://github.com/groovy/groovy-eclipse/issues/194): Parameter type is ambiguous in Java5.java
 - [177](https://github.com/groovy/groovy-eclipse/issues/177): Static imports are overwritten when using content assist
 - [205](https://github.com/groovy/groovy-eclipse/issues/205): NoopCleanUpsAction causes memory leak
+- [224](https://github.com/groovy/groovy-eclipse/issues/224): Issue with @AnnotationCollector
+- [204](https://github.com/groovy/groovy-eclipse/issues/204): Groovy: Arbitrary code execution Version < 2.4.5
+- [206](https://github.com/groovy/groovy-eclipse/issues/206): java.lang.NoClassDefFoundError: org/codehaus/jdt/groovy/integration/LanguageSupportFactory
+- [195](https://github.com/groovy/groovy-eclipse/issues/195): Plugin causes issues on indentation when generating methods
+- [141](https://github.com/groovy/groovy-eclipse/issues/141): Incorrect call hierarchy
+- [186](https://github.com/groovy/groovy-eclipse/issues/186): Missing source folders are added to classpath
+- [188](https://github.com/groovy/groovy-eclipse/issues/188): Compiler error when compiling against JRE 8
+- [172](https://github.com/groovy/groovy-eclipse/issues/172): eclipse 4.5.2 SubMonitor error
+- [121](https://github.com/groovy/groovy-eclipse/issues/121): Support Groovy 2.4.x
+- [112](https://github.com/groovy/groovy-eclipse/issues/112): Switching to Groovy compiler 2.4.1.xx-201502281941-e44 does not work
+- [106](https://github.com/groovy/groovy-eclipse/issues/106): Missing Javadoc for Groovy in the Eclipse IDE
+- [21](https://github.com/groovy/groovy-eclipse/issues/21): Fix compatibility with 4.3.2 Java 8
+- [19](https://github.com/groovy/groovy-eclipse/issues/19): NPE when code completing Groovy in Eclipse
+- [4](https://github.com/groovy/groovy-eclipse/issues/4): Groovy 2.1.2 appears to fix a critical issue in generics
 
 ## Update Sites
 
