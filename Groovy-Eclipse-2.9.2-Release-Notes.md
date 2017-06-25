@@ -18,6 +18,14 @@ Greclipse 2.9.2 was released on ___ 2017.
 
 All other supported versions were patched up to the most recent state of their respective maintenance branches.
 
+### All plug-in tests migrated to JUnit 4
+
+Test cases can be run individually.  Set up and tear down chains are easy to understand.  @Ignore, @NotYetImplemented, and @Parameterized are supported for tests.  And all the other benefits of JUnit 4 over JUnit 3.8 are available.
+
+### UI plug-in tests migrated to Groovy
+
+Colosures.  List and map literals.  Milti-line strings for inline Groovy/Java sources.  And all the other benefits of Groovy.
+
 ## Resolved Issues
 - [314](https://github.com/groovy/groovy-eclipse/issues/314): unable to install in Neon 3
 - [306](https://github.com/groovy/groovy-eclipse/issues/306): Groovy-Eclipse Type Inferencing: Error visiting method run in class xxx
@@ -106,6 +114,26 @@ All other supported versions were patched up to the most recent state of their r
 - [124](https://github.com/groovy/groovy-eclipse/issues/124): @Grab Annotations in eclipse not working
 - [126](https://github.com/groovy/groovy-eclipse/issues/126): GGTS freezing on opening any Groovy file
 - [132](https://github.com/groovy/groovy-eclipse/issues/132): Modification exception in ImmutableClassNode.enableWriteProtection(...)
+- [135](https://github.com/groovy/groovy-eclipse/issues/135): Groovy-Eclipse breaks "Call Hierarchy" and "Find Method References" functions in Eclipse
+- [149](https://github.com/groovy/groovy-eclipse/issues/149): Plug-in 'org.codehaus.groovy.eclipse.ui' contributed an invalid Menu Extension (Path: 'org.eclipse.ui.projectConfigure' is invalid): org.codehaus.groovy.eclipse.addnature.action
+- [150](https://github.com/groovy/groovy-eclipse/issues/150): AST transformations can't add nodes with AnnotationCollectors
+- [144](https://github.com/groovy/groovy-eclipse/issues/144): Issue with Generic Method
+- [142](https://github.com/groovy/groovy-eclipse/issues/142): Update formatter to bring in line with Eclipse Mars SR1
+- [154](https://github.com/groovy/groovy-eclipse/issues/154): Code assist internal error caused by NullPointerException in TypeInferencingVisitorWithRequestor.visitBinaryExpression()
+- [148](https://github.com/groovy/groovy-eclipse/issues/148): Groovy Eclipse throwing StackOverflowError: null at org.codehaus.groovy.control.GenericsVisitor.getPrintName
+- [168](https://github.com/groovy/groovy-eclipse/issues/168): Greclipse prevent the use of the new Mars.2 (or even Mars.1) JDT code
+- [184](https://github.com/groovy/groovy-eclipse/issues/184): Eclipse Neon dark theme issues
+- [231](https://github.com/groovy/groovy-eclipse/issues/231): "Correct Indentation" results in ClassCastException in log
+- [233](https://github.com/groovy/groovy-eclipse/issues/233): Compilation error on annotation parameters
+- [239](https://github.com/groovy/groovy-eclipse/issues/239): wrong indentation of single statement ifs/etc
+- [232](https://github.com/groovy/groovy-eclipse/issues/232): NullPointerException in AnnotationBinding.java
+- [237](https://github.com/groovy/groovy-eclipse/issues/237): weird compile error for groovy script
+- [223](https://github.com/groovy/groovy-eclipse/issues/223): Eclipse 4.6.1 hangs sometimes during code proposal
+- [162](https://github.com/groovy/groovy-eclipse/issues/162): Dependent Projects with multiple source and output folders not handled (on Mars SR 1)
+- [193](https://github.com/groovy/groovy-eclipse/issues/193): java.lang.NoClassDefFoundError: org/eclipse/jdt/groovy/search/TypeInferencingVisitorWithRequestor$1Helper
+- [194](https://github.com/groovy/groovy-eclipse/issues/194): Parameter type is ambiguous in Java5.java
+- [177](https://github.com/groovy/groovy-eclipse/issues/177): Static imports are overwritten when using content assist
+- [205](https://github.com/groovy/groovy-eclipse/issues/205): NoopCleanUpsAction causes memory leak
 
 ## Update Sites
 
