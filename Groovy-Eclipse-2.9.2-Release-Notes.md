@@ -2,7 +2,7 @@ Greclipse 2.9.2 was released on ___ 2017.
 
 ## New and Noteworthy
 
-### Support for new versions of the Groovy Compiler/Runtime
+### Support for new versions of Groovy
 - Groovy 2.5.0 *new*
 - Groovy 2.4.12 *new*
 - Groovy 2.3.11
@@ -86,6 +86,26 @@ All other supported versions were patched up to the most recent state of their r
 - [251](https://github.com/groovy/groovy-eclipse/issues/251): Building project with multiple grabs in different files takes an extremely long time to build (sometimes 3-5 min and sometimes eclipse just gets stuck at buildingWorkspace)
 - [252](https://github.com/groovy/groovy-eclipse/issues/252): AST nodes for an empty script contains incorrect line & column numbers in Eclipse
 - [234](https://github.com/groovy/groovy-eclipse/issues/234): Eclipse 4.6.1 hangs during content assitent on static methods on not yet imported classes
+- [253](https://github.com/groovy/groovy-eclipse/issues/253): Groovy-Eclipse breaks java refactoring (extract to local var)
+- [248](https://github.com/groovy/groovy-eclipse/issues/248): Code formatting requires selection of code to be formatted
+- [240](https://github.com/groovy/groovy-eclipse/issues/240): Creation of element failed - Groovy Class
+- [245](https://github.com/groovy/groovy-eclipse/issues/245): Statically imported fields causing compile error in annotation arrays values
+- [213](https://github.com/groovy/groovy-eclipse/issues/213): NPE throw with Neon.1a Release (4.6.1) Type Parameter formatting preferences
+- [182](https://github.com/groovy/groovy-eclipse/issues/182): Internal compiler error: java.lang.ArrayIndexOutOfBoundsException: -1 at org.eclipse.jdt.internal.compiler.codegen.StackMapFrame.addStackItem(StackMapFrame.java:92)
+- [147](https://github.com/groovy/groovy-eclipse/issues/147): Autocomplete doesn't work on Java Annotations
+- [159](https://github.com/groovy/groovy-eclipse/issues/159): Compiler settings "See here" opens Codehaus termination page
+- [229](https://github.com/groovy/groovy-eclipse/issues/229): Compilation error when using Eclipse Neon with Plugin Development and with Enabled Null Anotations
+- [244](https://github.com/groovy/groovy-eclipse/issues/244): Change of Bundle-ClassPath in Manifest.MF of org.codehaus.groovy.eclipse.ant breaks headless build with ANT
+- [235](https://github.com/groovy/groovy-eclipse/issues/235): Type mismatch for java files
+- [201](https://github.com/groovy/groovy-eclipse/issues/201): Groovy Eclipse is incompatible with Eclipse Full(Eierlegende Wollmilchsau) Installations
+- [181](https://github.com/groovy/groovy-eclipse/issues/181): JDT code status of Groovy (integration of fixes)
+- [153](https://github.com/groovy/groovy-eclipse/issues/153): Plugin settings UI points to the codehaus docs
+- [128](https://github.com/groovy/groovy-eclipse/issues/128): Save actions fails with ClassNotFound error
+- [114](https://github.com/groovy/groovy-eclipse/issues/114): e44: JDT watch won't apply when building a custom product
+- [120](https://github.com/groovy/groovy-eclipse/issues/120): Source code of Groovy-all is not available by default for 2.1.8, 2.2.2 and 2.3.3
+- [124](https://github.com/groovy/groovy-eclipse/issues/124): @Grab Annotations in eclipse not working
+- [126](https://github.com/groovy/groovy-eclipse/issues/126): GGTS freezing on opening any Groovy file
+- [132](https://github.com/groovy/groovy-eclipse/issues/132): Modification exception in ImmutableClassNode.enableWriteProtection(...)
 
 ## Update Sites
 
