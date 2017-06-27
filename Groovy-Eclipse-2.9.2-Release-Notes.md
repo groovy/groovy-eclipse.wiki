@@ -57,6 +57,7 @@ This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are diff
 Prior versions of Greclipse had a few special-case checks to support @Test and @RunWith for JUnit/Spock.  But most annotations on Groovy types, fields, and methods were not visible to the JDT tooling.  In this release, all annotations are represented fully in the JDT model.  This allows full support for errors/warnings against annotations, as well as suppressions using @SuppressWarnings.  And things like null safety checks (@NonNull, @Nullable, etc.) work properly.
 
 ## Resolved Issues
+- [315](https://github.com/groovy/groovy-eclipse/issues/315): Auto Complete Error
 - [314](https://github.com/groovy/groovy-eclipse/issues/314): unable to install in Neon 3
 - [306](https://github.com/groovy/groovy-eclipse/issues/306): Groovy-Eclipse Type Inferencing: Error visiting method run in class xxx
 - [313](https://github.com/groovy/groovy-eclipse/issues/313): Misspelling in message displayed
