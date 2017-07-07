@@ -30,7 +30,31 @@ Closures.  List and map literals.  Multi-line strings for inline Groovy/Java sou
 
 Organize Imports (Ctrl-Shift-O) has been stabilized and now works for types appearing in many more places in a source file, incl. casts, coercions, generics, annotations, throws clauses, catch parameters, for-each parameters, etc.  Also, support for static imports has been added.  Organize Imports can viably be enabled as a Save Action for a project now.
 
-### Support for Type Filters, Content Assist Favorites and Build Access Rules
+### Convert accessor to property editor action and quick assist added
+
+Replace method call with property expression (Ctrl-Shift-,) has been added to the Groovy Editor > Source context menu as well as the quick assist menu.  This action converts "foo.getBar()" to "foo.bar" and "foo.setBar(X)" to "foo.bar = X".
+
+### Convert to multi-line string enhanced to support concatenation sequences
+
+Quick assist for converting single-line string literals has been enhanced to convert a string concatenation sequence to a multi-line string as well.  Simple select the sequence (or place the caret adjacent to the last + operator) and choose "Convert to multi-line string" from the Quick Assist (Ctrl-1) menu.  If the selected expression includes any non-string expressions, they will be inlined into a multi-line GString expression and embedded newline characters will cause the multi-line string to start a new line.
+
+So, for example:
+
+        'one\n' +
+        'two\n' +
+        System.currentTimeMillis()
+
+becomes:
+
+       """one
+       two
+       ${System.currentTimeMillis()}"""
+
+### Previews added to all quick assists
+
+Groovy Editor quick assists (Ctrl-1) show a preview of the proposed change to prevent you from being surprised.  The preview pane is the same as the Java Editor provides for many of its quick assists.  Insertions are indicated with boldface.
+
+### Support for Type Filters, Content Assist Favorites, and Build Access Rules
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
 
@@ -56,7 +80,13 @@ This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are diff
 
 Prior versions of Greclipse had a few special-case checks to support @Test and @RunWith for JUnit/Spock.  But most annotations on Groovy types, fields, and methods were not visible to the JDT tooling.  In this release, all annotations are represented fully in the JDT model.  This allows full support for errors/warnings against annotations, as well as suppressions using @SuppressWarnings.  And things like null safety checks (@NonNull, @Nullable, etc.) work properly.
 
+### Content assist for annotations
+
+Annotation types can be completed starting from just an '@' on its own line.  Also attributes can be completed within an annotation's parenthesis.
+
 ## Resolved Issues
+- [157](https://github.com/groovy/groovy-eclipse/issues/157): On windows, Extract Local variable completely mess the Groovy editor content
+- [316](https://github.com/groovy/groovy-eclipse/issues/316): The 'Groovy Code Completions' proposal computer from the 'org.codehaus.groovy.eclipse.codeassist.completion' plug-in did not complete normally
 - [315](https://github.com/groovy/groovy-eclipse/issues/315): Auto Complete Error
 - [314](https://github.com/groovy/groovy-eclipse/issues/314): unable to install in Neon 3
 - [306](https://github.com/groovy/groovy-eclipse/issues/306): Groovy-Eclipse Type Inferencing: Error visiting method run in class xxx
@@ -107,7 +137,6 @@ Prior versions of Greclipse had a few special-case checks to support @Test and @
 - [115](https://github.com/groovy/groovy-eclipse/issues/115): Double-clicking Spock def name in JUnit results view fails to recognize the method name
 - [134](https://github.com/groovy/groovy-eclipse/issues/134): $NON-NLS$ in lambda statement used as argument does not work
 - [143](https://github.com/groovy/groovy-eclipse/issues/143): groovy-eclipse does not work on Mars SR1
-- [157](https://github.com/groovy/groovy-eclipse/issues/157): On windows, Extract Local variable completely mess the Groovy editor content
 - [139](https://github.com/groovy/groovy-eclipse/issues/139): Braces not correctly matched in Groovy due to closures
 - [146](https://github.com/groovy/groovy-eclipse/issues/146): Grails 3.1.0.M2 and Eclipse Mars: Groovy:Could not find class for Transformation Processor org.grails.compiler.injection.test.TestForTransformation declared by grails.test.mixin.TestFor
 - [179](https://github.com/groovy/groovy-eclipse/issues/179): Internal groovy compiler error: !== unexpected NullpointerException in Traits.decomposeSuperCallName
