@@ -54,6 +54,8 @@ becomes:
 
 Groovy Editor quick assists (Ctrl-1) show a preview of the proposed change to prevent you from being surprised.  The preview pane is the same as the Java Editor provides for many of its quick assists.  Insertions are indicated with boldface.
 
+![Quick Assist Preview for Extract to local variable](images/2.9.2/quick-assist-preview.png)
+
 ### Support for Type Filters, Content Assist Favorites, and Build Access Rules
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
@@ -76,13 +78,27 @@ The improvements to inferencing/visitation have a trickle down effect on many re
 
 This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the "year" and "month" properties as deprecated and the "day" property as unknown.  And in the same block, "use" and "daylightSavingsOffset" are indicated as category methods, not just plain methods.
 
+### Improvements to DSLDs for built-in AST transforms
+
+![DSLD suggestions for Category AST transform](images/2.9.2/dsld-for-category.png)
+
+![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify1.png)
+
+![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify2.png)
+
+![DSLD suggestions for Sortable AST transform](images/2.9.2/dsld-for-sortable.png)
+
 ### Annotations fully included in JDT model
 
 Prior versions of Greclipse had a few special-case checks to support @Test and @RunWith for JUnit/Spock.  But most annotations on Groovy types, fields, and methods were not visible to the JDT tooling.  In this release, all annotations are represented fully in the JDT model.  This allows full support for errors/warnings against annotations, as well as suppressions using @SuppressWarnings.  And things like null safety checks (@NonNull, @Nullable, etc.) work properly.
 
 ### Content assist for annotations
 
-Annotation types can be completed starting from just an '@' on its own line.  Also attributes can be completed within an annotation's parenthesis.
+Annotation types can be completed starting from just an '@' on its own line.  Attributes can be completed within an annotation's parenthesis.  And annotation collector annotations are recognized as annotations for content assist and type inferencing -- once compiled they are actually plain classes in the type system.
+
+![Content assist for annotations](images/2.9.2/annotation-content-assist.png)
+
+Previously, CompileDynamic would not be listed in content assist for an annotation context and it would have shown with a C icon in content assist for a type.
 
 ## Resolved Issues
 - [157](https://github.com/groovy/groovy-eclipse/issues/157): On windows, Extract Local variable completely mess the Groovy editor content
