@@ -11,6 +11,8 @@ Greclipse 2.9.2 was released on ___ 2017.
 - Groovy 2.0.8
 - Groovy 1.8.9
 
+Groovy runtime bundles are now packaged as jars instead of dirs.  Package exports in bundle manifests have been corrected.  Several past fixes have been backported to all supported runtimes.  Source jars for embedded BSF and Ivy jars have been added where missing and the linkages are made properly so Eclipse sees them.
+
 ### Support for new versions of Eclipse
 - Eclipse Oxygen (4.7)
 - Eclipse Neon (4.6)
@@ -28,21 +30,25 @@ Closures.  List and map literals.  Multi-line strings for inline Groovy/Java sou
 
 ### Preferences layout and persistence
 
-Many of the Groovy preference nodes have been moved under Editor.  Individual content assist preferences have been moved from Groovy to Content Assist and have been reworded for improved clarity of purpose.
+Many of the Groovy preference nodes have been moved under Editor.  Individual content assist preferences have been moved from Groovy to Content Assist and have been reworded for improved clarity of purpose.  JUnit monospace font preference has been restored to working condition.
 
-  ![Workspace preferences changes](images/2.9.2/preferences-content-assist.png)
+![Workspace preferences changes](images/2.9.2/preferences-content-assist.png)
 
 Persistence of the global Groovy Classpath Container preference has been fixed.  Restore Defaults on the project's Groovy Compiler page works properly for any permutation of preference values.
 
 ### Organize Imports clean-up action
 
-Organize Imports (Ctrl-Shift-O) has been stabilized and now works for types appearing in many more places in a source file, incl. casts, coercions, generics, annotations, throws clauses, catch parameters, for-each parameters, etc.  Also, support for static imports has been added.  Organize Imports can viably be enabled as a Save Action for a project now.
+Organize Imports (Ctrl-Shift-O) has been stabilized and now works for types appearing in many more places in a source file, incl. casts, coercions, generics, annotations, throws clauses, catch parameters, for-each parameters, etc.  Also, support for static imports has been added.  Organize Imports can viably be enabled as a Save Action for a project now.  It will not run if the source unit has a syntax error.
 
 ### Previews for all quick assists
 
 Groovy Editor quick assists (Ctrl-1) show a preview of the proposed change to prevent you from being surprised.  The preview pane is the same as the Java Editor provides for many of its quick assists.  Insertions are indicated with boldface.
 
-  ![Quick Assist Preview for Extract to local variable](images/2.9.2/quick-assist-preview.png)
+![Quick Assist Preview for Extract to local variable](images/2.9.2/quick-assist-preview.png)
+
+### Add Import for selection editor action
+
+Add Import (Ctrl-Shift-M) has been fully realized.  This action converts a fully-qualified expression like "java.util.regex.Pattern.compile('123')" to "import static java.util.regex.Pattern.compile" and "compile('123')".  And it can be used to look up unresolved types and present a choice dialog in the case of multiple matches.  Add Import now respects your import order and semicolon preferences as well.
 
 ### Convert accessor to property editor action and quick assist
 
@@ -50,9 +56,9 @@ Replace method call with property expression (Ctrl-Shift-,) has been added to th
 
 ### Convert def to inferred type quick assist
 
-Replace dynamic type (aka def keyword) with inferred type has been added to the quick assist menu.  This new action leverages the power of the type inferencing engine.  The declared type may be many steps removed from your local variable, so it may be far quicker to type def and then use the quick assist.
+Replace dynamic type (aka def keyword) with inferred type has been added to the quick assist menu.  This new action leverages the power of the type inferencing engine.  The declared type may be many steps removed from your local variable, so it may be quicker to type def and then use the quick assist.
 
-  ![Quick Assist for Replace with inferred type](images/2.9.2/inferred-type-quick-assist.png)
+![Quick Assist for Replace with inferred type](images/2.9.2/inferred-type-quick-assist.png)
 
 ### Convert to multi-line string support for concatenation sequences
 
@@ -79,30 +85,38 @@ Support for JDT's classpath features has been improved.  Java Type Filters (*Win
 The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  Support for @TypeChecked and @CompileStatic transformations has been improved.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
 
 The improvements to inferencing/visitation have a trickle down effect on many related features, including Semantic Highlighting, Content Assist, Quick Assist, Refactoring and more.  Specifically for highlighting, support for a number of syntax elements has been added, fixed or improved:
+- class literals
 - number literals
 - map constructors
+- arrays and varargs
 - annotation attributes
 - parameters and variables
+- generics and type parameters
 - category (aka Groovy) methods
+- methods accessed as properties
 - overloaded and @Memoized methods
 - @Lazy and script @Field fields, incl. initializers
+- @CompileStatic and @TypeChecked classes and methods
+- qualified types like Map.Entry or java.util.regex.Pattern
 - traits, interfaces, abstract classes, and anonymous inner classes
 
-  ![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
+![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
 
 This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the "year" and "month" properties as deprecated and the "day" property as unknown.  And in the same block, "use" and "daylightSavingsOffset" are indicated as category methods, not just plain methods.
 
 ### Improvements to DSLDs for built-in AST transforms
 
-  ![DSLD suggestions for Category AST transform](images/2.9.2/dsld-for-category.png)
+![DSLD suggestions for Category AST transform](images/2.9.2/dsld-for-category.png)
 
-  ![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify1.png)
+![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify1.png)
 
-  ![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify2.png)
+![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify2.png)
 
-  ![DSLD suggestions for Sortable AST transform](images/2.9.2/dsld-for-sortable.png)
+![DSLD suggestions for Sortable AST transform](images/2.9.2/dsld-for-sortable.png)
 
-  ![DSLD suggestions for Singleton AST transform](images/2.9.2/dsld-for-singleton.png)
+![DSLD suggestions for Singleton AST transform](images/2.9.2/dsld-for-singleton.png)
+
+Concurrent modification exceptions in the DSLD subsystem have been corrected with proper synchronization of data structures.
 
 ### Annotations fully included in JDT model
 
@@ -112,19 +126,19 @@ Prior versions of Greclipse had a few special-case checks to support @Test and @
 
 Annotation types can be completed starting from just an '@' on its own line.  Attributes can be completed within an annotation's parenthesis.  And annotation collector annotations are recognized as annotations for content assist and type inferencing -- once compiled they are actually plain classes in the type system.
 
-  ![Content assist for annotations](images/2.9.2/annotation-content-assist.png)
+![Content assist for annotations](images/2.9.2/annotation-content-assist.png)
 
 Previously, CompileDynamic would not be listed in content assist for an annotation context and it would have shown with a C icon in content assist for a type.
 
 ### Content assist for method pointers
 
-Content assist for method pointers (.& operator) and direct field access (.@ operator) has been added.
+Content assist for method pointers (.& operator) has been added and direct field access (.@ operator) has been improved.
 
-  ![Content assist for method pointers](images/2.9.2/method-pointer-content-assist.png)
+![Content assist for method pointers](images/2.9.2/method-pointer-content-assist.png)
 
 ### Content assist templates
 
-Built-in templates for use blocks, JUnit 4, and GContracts have been added.
+Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
 - [157](https://github.com/groovy/groovy-eclipse/issues/157): On windows, Extract Local variable completely mess the Groovy editor content
