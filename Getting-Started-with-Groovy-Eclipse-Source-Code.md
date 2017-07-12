@@ -1,1 +1,0 @@
-Instructions for setting up a development environment for Groovy-Eclipse are available [here](https://github.com/groovy/groovy-eclipse/blob/master/docs/Getting-Started-with-Groovy-Eclipse-Source-Code.md)
