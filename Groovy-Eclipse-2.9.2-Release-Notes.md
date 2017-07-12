@@ -28,13 +28,17 @@ Test cases can be run individually.  Set up and tear down chains are easy to und
 
 Closures.  List and map literals.  Multi-line strings for inline Groovy/Java sources.  And all the other benefits of Groovy.
 
+### Icons for files, views, wizards, features, and the editor tab
+
+![Icon comparisons](images/2.9.2/icons-and-overlays.png)
+
 ### Preferences layout and persistence
 
-Many of the Groovy preference nodes have been moved under Editor.  Individual content assist preferences have been moved from Groovy to Content Assist and have been reworded for improved clarity of purpose.  JUnit monospace font preference has been restored to working condition.
+Many of the Groovy preference nodes have been moved under Editor.  Individual content assist preferences have been moved from Groovy to Content Assist and have been reworded for improved clarity of purpose.
 
 ![Workspace preferences changes](images/2.9.2/preferences-content-assist.png)
 
-Persistence of the global Groovy Classpath Container preference has been fixed.  Restore Defaults on the project's Groovy Compiler page works properly for any permutation of preference values.
+Persistence of the global Groovy Classpath Container preference has been fixed.  Restore Defaults on the project's Groovy Compiler page works properly for any permutation of preference values.  JUnit monospace font preference has been restored to working condition.
 
 ### Organize Imports clean-up action
 
@@ -59,6 +63,10 @@ Replace method call with property expression (Ctrl-Shift-,) has been added to th
 Replace dynamic type (aka def keyword) with inferred type has been added to the quick assist menu.  This new action leverages the power of the type inferencing engine.  The declared type may be many steps removed from your local variable, so it may be quicker to type def and then use the quick assist.
 
 ![Quick Assist for Replace with inferred type](images/2.9.2/inferred-type-quick-assist.png)
+
+### Convert local variable to field support for scriprs
+
+Quick assist for converting local variable declarations to field declarations has been enhanced to convert locals to fields in scripts using the @Field transform.
 
 ### Convert to multi-line string support for concatenation sequences
 
