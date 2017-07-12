@@ -26,15 +26,35 @@ Test cases can be run individually.  Set up and tear down chains are easy to und
 
 Closures.  List and map literals.  Multi-line strings for inline Groovy/Java sources.  And all the other benefits of Groovy.
 
-### Organize Imports clean-up action improved
+### Preferences layout and persistence
+
+Many of the Groovy preference nodes have been moved under Editor.  Individual content assist preferences have been moved from Groovy to Content Assist and have been reworded for improved clarity of purpose.
+
+  ![Workspace preferences changes](images/2.9.2/preferences-content-assist.png)
+
+Persistence of the global Groovy Classpath Container preference has been fixed.  Restore Defaults on the project's Groovy Compiler page works properly for any permutation of preference values.
+
+### Organize Imports clean-up action
 
 Organize Imports (Ctrl-Shift-O) has been stabilized and now works for types appearing in many more places in a source file, incl. casts, coercions, generics, annotations, throws clauses, catch parameters, for-each parameters, etc.  Also, support for static imports has been added.  Organize Imports can viably be enabled as a Save Action for a project now.
 
-### Convert accessor to property editor action and quick assist added
+### Previews for all quick assists
+
+Groovy Editor quick assists (Ctrl-1) show a preview of the proposed change to prevent you from being surprised.  The preview pane is the same as the Java Editor provides for many of its quick assists.  Insertions are indicated with boldface.
+
+  ![Quick Assist Preview for Extract to local variable](images/2.9.2/quick-assist-preview.png)
+
+### Convert accessor to property editor action and quick assist
 
 Replace method call with property expression (Ctrl-Shift-,) has been added to the Groovy Editor > Source context menu as well as the quick assist menu.  This action converts "foo.getBar()" to "foo.bar" and "foo.setBar(X)" to "foo.bar = X".
 
-### Convert to multi-line string enhanced to support concatenation sequences
+### Convert def to inferred type quick assist
+
+Replace dynamic type (aka def keyword) with inferred type has been added to the quick assist menu.  This new action leverages the power of the type inferencing engine.  The declared type may be many steps removed from your local variable, so it may be far quicker to type def and then use the quick assist.
+
+  ![Quick Assist for Replace with inferred type](images/2.9.2/inferred-type-quick-assist.png)
+
+### Convert to multi-line string support for concatenation sequences
 
 Quick assist for converting single-line string literals has been enhanced to convert a string concatenation sequence to a multi-line string as well.  Simple select the sequence (or place the caret adjacent to the last + operator) and choose "Convert to multi-line string" from the Quick Assist (Ctrl-1) menu.  If the selected expression includes any non-string expressions, they will be inlined into a multi-line GString expression and embedded newline characters will cause the multi-line string to start a new line.
 
@@ -50,12 +70,6 @@ becomes:
        two
        ${System.currentTimeMillis()}"""
 
-### Previews added to all quick assists
-
-Groovy Editor quick assists (Ctrl-1) show a preview of the proposed change to prevent you from being surprised.  The preview pane is the same as the Java Editor provides for many of its quick assists.  Insertions are indicated with boldface.
-
-![Quick Assist Preview for Extract to local variable](images/2.9.2/quick-assist-preview.png)
-
 ### Support for Type Filters, Content Assist Favorites, and Build Access Rules
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
@@ -68,25 +82,27 @@ The improvements to inferencing/visitation have a trickle down effect on many re
 - number literals
 - map constructors
 - annotation attributes
-- anonymous inner classes
 - parameters and variables
 - category (aka Groovy) methods
 - overloaded and @Memoized methods
 - @Lazy and script @Field fields, incl. initializers
+- traits, interfaces, abstract classes, and anonymous inner classes
 
-![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
+  ![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
 
 This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the "year" and "month" properties as deprecated and the "day" property as unknown.  And in the same block, "use" and "daylightSavingsOffset" are indicated as category methods, not just plain methods.
 
 ### Improvements to DSLDs for built-in AST transforms
 
-![DSLD suggestions for Category AST transform](images/2.9.2/dsld-for-category.png)
+  ![DSLD suggestions for Category AST transform](images/2.9.2/dsld-for-category.png)
 
-![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify1.png)
+  ![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify1.png)
 
-![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify2.png)
+  ![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify2.png)
 
-![DSLD suggestions for Sortable AST transform](images/2.9.2/dsld-for-sortable.png)
+  ![DSLD suggestions for Sortable AST transform](images/2.9.2/dsld-for-sortable.png)
+
+  ![DSLD suggestions for Singleton AST transform](images/2.9.2/dsld-for-singleton.png)
 
 ### Annotations fully included in JDT model
 
@@ -96,9 +112,19 @@ Prior versions of Greclipse had a few special-case checks to support @Test and @
 
 Annotation types can be completed starting from just an '@' on its own line.  Attributes can be completed within an annotation's parenthesis.  And annotation collector annotations are recognized as annotations for content assist and type inferencing -- once compiled they are actually plain classes in the type system.
 
-![Content assist for annotations](images/2.9.2/annotation-content-assist.png)
+  ![Content assist for annotations](images/2.9.2/annotation-content-assist.png)
 
 Previously, CompileDynamic would not be listed in content assist for an annotation context and it would have shown with a C icon in content assist for a type.
+
+### Content assist for method pointers
+
+Content assist for method pointers (.& operator) and direct field access (.@ operator) has been added.
+
+  ![Content assist for method pointers](images/2.9.2/method-pointer-content-assist.png)
+
+### Content assist templates
+
+Built-in templates for use blocks, JUnit 4, and GContracts have been added.
 
 ## Resolved Issues
 - [157](https://github.com/groovy/groovy-eclipse/issues/157): On windows, Extract Local variable completely mess the Groovy editor content
