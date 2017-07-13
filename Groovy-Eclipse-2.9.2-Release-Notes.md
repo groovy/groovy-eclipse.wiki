@@ -32,6 +32,8 @@ Closures.  List and map literals.  Multi-line strings for inline Groovy/Java sou
 
 ![Icon comparisons](images/2.9.2/icons-and-overlays.png)
 
+JDT overlay icons are used on source file icons to provide a familiar look and feel.  Overlays are applied to the lower-left corner to leave room for other decorations like class type (upper-right corner -- abstract, interface, etc.) and source control status (lower-right corner).
+
 ### Preferences layout and persistence
 
 Many of the Groovy preference nodes have been moved under Editor.  Individual content assist preferences have been moved from Groovy to Content Assist and have been reworded for improved clarity of purpose.
@@ -119,6 +121,8 @@ This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are diff
 ![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify1.png)
 
 ![DSLD suggestions for Newify AST transform](images/2.9.2/dsld-for-newify2.png)
+
+![DSLD suggestions for SelfType AST transform](images/2.9.2/dsld-for-selftype.png)
 
 ![DSLD suggestions for Sortable AST transform](images/2.9.2/dsld-for-sortable.png)
 
