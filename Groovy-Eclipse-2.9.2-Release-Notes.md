@@ -11,7 +11,7 @@ Greclipse 2.9.2 was released on ___ 2017.
 - Groovy 2.0.8
 - Groovy 1.8.9
 
-Groovy runtime bundles are now packaged as jars instead of dirs.  Package exports in bundle manifests have been corrected.  Several past fixes have been backported to all supported runtimes.  Source jars for embedded BSF and Ivy jars have been added where missing and the linkages are made properly so Eclipse sees them.
+Package exports in bundle manifests have been corrected.  Several past fixes have been backported to all supported runtimes.  Source jars for embedded BSF and Ivy jars have been added where missing and the linkages are made properly so Eclipse sees them.
 
 ### Support for new versions of Eclipse
 - Eclipse Oxygen (4.7)
@@ -90,25 +90,30 @@ becomes:
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
 
+### Improvements to source folding
+
+Rules for source folding have been fixed or enhanced to support folding of static initializers, multi-line closures, and multi-line comments within scripts.
+
+![Folding of closures and initializers](images/2.9.2/folding-example1.png)
+
+![Folding of script comments and members](images/2.9.2/folding-example2.png)
+
 ### Improvements to type inferencing and semantic highlighting
 
 The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  Support for @TypeChecked and @CompileStatic transformations has been improved.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
 
 The improvements to inferencing/visitation have a trickle down effect on many related features, including Semantic Highlighting, Content Assist, Quick Assist, Refactoring and more.  Specifically for highlighting, support for a number of syntax elements has been added, fixed or improved:
-- class literals
+- traits
 - number literals
 - map constructors
-- arrays and varargs
+- anon. inner classes
 - annotation attributes
 - parameters and variables
-- generics and type parameters
 - category (aka Groovy) methods
 - methods accessed as properties
 - overloaded and @Memoized methods
 - @Lazy and script @Field fields, incl. initializers
 - @CompileStatic and @TypeChecked classes and methods
-- qualified types like Map.Entry or java.util.regex.Pattern
-- traits, interfaces, abstract classes, and anonymous inner classes
 
 ![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
 
@@ -153,7 +158,17 @@ Content assist for method pointers (.& operator) has been added and direct field
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
-- [157](https://github.com/groovy/groovy-eclipse/issues/157): On windows, Extract Local variable completely mess the Groovy editor content
+- [267](https://github.com/groovy/groovy-eclipse/issues/267): Assignment pointcut access inside DSLD
+- [323](https://github.com/groovy/groovy-eclipse/issues/323): NullPointerException at JDTAnnotationNode.java:176 with Eclipse Neon
+- [308](https://github.com/groovy/groovy-eclipse/issues/308): Compiler error for function with static return type
+- [322](https://github.com/groovy/groovy-eclipse/issues/322): Refresh dependencies failed
+- [192](https://github.com/groovy/groovy-eclipse/issues/192): src/test/groovy disappearing from the classpath when updating maven project
+- [191](https://github.com/groovy/groovy-eclipse/issues/191): Groovy main/test folders not added as source folders
+- [130](https://github.com/groovy/groovy-eclipse/issues/130): Import maven project in workspace: 'configure->convert to groovy project' not available
+- [321](https://github.com/groovy/groovy-eclipse/issues/321): Unable to resolve groovy source in test files
+- [320](https://github.com/groovy/groovy-eclipse/issues/320): Cannot switch groovy compiler level
+- [317](https://github.com/groovy/groovy-eclipse/issues/317): "org.eclipse.core.runtime.InvalidRegistryObjectException: Invalid registry object" in Eclipse 4.7
+- [319](https://github.com/groovy/groovy-eclipse/issues/319): Could not find jline in class path when Run As Groovy Shell
 - [316](https://github.com/groovy/groovy-eclipse/issues/316): The 'Groovy Code Completions' proposal computer from the 'org.codehaus.groovy.eclipse.codeassist.completion' plug-in did not complete normally
 - [315](https://github.com/groovy/groovy-eclipse/issues/315): Auto Complete Error
 - [314](https://github.com/groovy/groovy-eclipse/issues/314): unable to install in Neon 3
