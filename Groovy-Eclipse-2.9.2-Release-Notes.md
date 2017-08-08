@@ -98,6 +98,12 @@ Rules for source folding have been fixed or enhanced to support folding of stati
 
 ![Folding of script comments and members](images/2.9.2/folding-example2.png)
 
+### Improvements to script outline
+
+Grapes can be seen in the Outline view.  Toolbar filters have been enabled to match the Java view.  Script members are more accurately represented.
+
+![Outline view of script grapes and members](images/2.9.2/outline-grapes.png)
+
 ### Improvements to type inferencing and semantic highlighting
 
 The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  Support for @TypeChecked and @CompileStatic transformations has been improved.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
