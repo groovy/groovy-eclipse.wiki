@@ -66,7 +66,7 @@ Replace dynamic type (aka def keyword) with inferred type has been added to the 
 
 ![Quick Assist for Replace with inferred type](images/2.9.2/inferred-type-quick-assist.png)
 
-### Convert local variable to field support for scriprs
+### Convert local variable to field support for scripts
 
 Quick assist for converting local variable declarations to field declarations has been enhanced to convert locals to fields in scripts using the @Field transform.
 
@@ -164,6 +164,11 @@ Content assist for method pointers (.& operator) has been added and direct field
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
+- [332](https://github.com/groovy/groovy-eclipse/issues/332): No suggestion for map-style constructor invocation by code assist when the class being constructed is written in Java
+- [330](https://github.com/groovy/groovy-eclipse/issues/330): Missing property suggestion in map-style constructor invocation code assist when such property is defined just by its setter
+- [329](https://github.com/groovy/groovy-eclipse/issues/329): Missing Groovy references in Call Hierarchy and Search for References when method invoked through an interface
+- [312](https://github.com/groovy/groovy-eclipse/issues/312): Step over continues to next breakpoint
+- [325](https://github.com/groovy/groovy-eclipse/issues/325): Internal compiler error: java.lang.IllegalArgumentException building mixed Java 8 and Groovy 2.4
 - [267](https://github.com/groovy/groovy-eclipse/issues/267): Assignment pointcut access inside DSLD
 - [323](https://github.com/groovy/groovy-eclipse/issues/323): NullPointerException at JDTAnnotationNode.java:176 with Eclipse Neon
 - [308](https://github.com/groovy/groovy-eclipse/issues/308): Compiler error for function with static return type
