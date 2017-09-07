@@ -164,6 +164,7 @@ Content assist for method pointers (.& operator) has been added and direct field
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
+- [138](https://github.com/groovy/groovy-eclipse/issues/138): Does not support annotationProcessors (in Maven POM)
 - [332](https://github.com/groovy/groovy-eclipse/issues/332): No suggestion for map-style constructor invocation by code assist when the class being constructed is written in Java
 - [330](https://github.com/groovy/groovy-eclipse/issues/330): Missing property suggestion in map-style constructor invocation code assist when such property is defined just by its setter
 - [329](https://github.com/groovy/groovy-eclipse/issues/329): Missing Groovy references in Call Hierarchy and Search for References when method invoked through an interface
