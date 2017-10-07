@@ -1,11 +1,32 @@
 Groovy-Eclipse provides a compiler plugin for Maven. Using the compiler plugin, it is possible to compile your maven projects using the Groovy-Eclipse compiler.
 
-The most recent version of the Groovy-Eclipse-Compiler plugin for maven is 2.9.2-01. The most recent version of the groovy-eclipse-batch artifact is 2.4.3-01. They are both available from Maven Central.
+The most recent version of the Groovy-Eclipse-Compiler plugin for maven is [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion). The most recent version of the groovy-eclipse-batch artifact is  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion).
 
 
-## How to use the compiler plugin—Setting up the POM
+## How to use the compiler plugin - Setting up the POM
 
-In the plugin section, change the compiler used by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/). Like the [javac ant task](http://ant.apache.org/manual/Tasks/javac.html), the maven-compiler-plugin does not actually compile, but rather delegates the compilation to a different artifact (in our case, the `groovy-eclipse-batch` artifact):
+Complete POM examples can be found in the [groovy-eclipse-compiler-tests](https://github.com/groovy/groovy-eclipse/tree/master/extras/groovy-eclipse-compiler-tests/src/it) project.
+
+Many versions of the compiler plugins are available from Maven Central. To enable retrieval of the newest batch compiler and compiler artifacts, add a plugin repository for Groovy's Maven Bintray:
+
+```xml
+  <pluginRepositories>
+    <pluginRepository>
+      <id>bintray</id>
+      <name>Groovy Bintray</name>
+      <url>https://dl.bintray.com/groovy/maven</url>
+      <releases>
+        <updatePolicy>never</updatePolicy>
+      </releases>
+      <snapshots>
+        <enabled>false</enabled>
+      </snapshots>
+    </pluginRepository>
+    ...
+  </pluginRepositories>
+```
+
+In the build plugin section, change the compiler used by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/). Like the [javac ant task](http://ant.apache.org/manual/Tasks/javac.html), the `maven-compiler-plugin` does not actually compile, but rather delegates the compilation to a different artifact (in our case, the `groovy-eclipse-batch` artifact):
 
 ```xml
 <build>
@@ -13,31 +34,30 @@ In the plugin section, change the compiler used by the [maven-compiler-plugin](h
     <plugins>
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
-        <!-- 2.8.0-01 and later require maven-compiler-plugin 3.1 or higher -->
-        <version>3.6.1</version>
+        <version>3.6.1</version><!-- 3.1 is the minimum -->
         <configuration>
           <compilerId>groovy-eclipse-compiler</compilerId>
+          <compilerArgument>indy</compilerArgument><!-- optional; supported by batch 2.4.12-04+ -->
         </configuration>
         <dependencies>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>2.9.2-01</version>
+            <version>2.9.2-03</version>
           </dependency>
-          <!-- for 2.8.0-01 and later you must have an explicit dependency on groovy-eclipse-batch -->
-          <dependency>
+          <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>2.4.3-01</version>
+            <version>2.4.12-04</version>
           </dependency>
-        </dependencies>
+        </dependencies>
       </plugin>
     </plugins>
     ...
 </build>
 ```
 
-This will allow Groovy files to be compiled. The groovy-eclipse-compiler recognizes all settings supported by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/).
+This will allow Groovy files to be compiled. The `groovy-eclipse-compiler` recognizes all settings supported by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/).
 
 Remember that you still need to specify a groovy artifact as a build dependency in addition to the `maven-compiler-plugin` dependency. The groovy dependency version should match the compiler version. Something like this:
 
@@ -47,13 +67,12 @@ Remember that you still need to specify a groovy artifact as a build dependency 
   <dependency>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-all</artifactId>
-    <version>2.4.3</version>
+    <classifier>indy</classifier>
+    <version>2.4.12</version>
   </dependency>
   ...
 </dependencies>
 ```
-
-Note that the groovy-eclipse-compiler and groovy-eclipse-batch artifacts are available in Maven-central, so there is no need to explicitly declare any extra repositories.
 
 
 ## Setting up the source folders
@@ -72,7 +91,7 @@ If there is _at least one_ file (Java or not) in `src/main/java`, then all files
 
 (You only need this approach if your project has an empty `src/main/java` or `src/test/java`.)
 
-If your project has no Java files and you don’t want to add an empty file in `src/main/java`, then you can configure source files by referencing the groovy-eclipse-compiler mojo. Just add this to the `plugins` section of your pom:
+If your project has no Java files and you don’t want to add an empty file in `src/main/java`, then you can configure source files by referencing the `groovy-eclipse-compiler` mojo. Just add this to the `plugins` section of your pom:
 
 ```xml
 <build>
@@ -80,7 +99,7 @@ If your project has no Java files and you don’t want to add an empty file in `
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>2.9.2-01</version>
+    <version>2.9.2-03</version>
     <extensions>true</extensions>
   </plugin>
   ...
@@ -136,15 +155,11 @@ The `build-helper-maven-plugin` allows you to do things like adding extra source
 The benefit of using this approach is that you do not need to make any changes to the default lifecycle. The downside is, of course, that you need 31 lines of configuration to do this!
 
 
-## Source code
-The source code for the plugin itself is available from the [github repository](https://github.com/groovy/groovy-eclipse/).
-
-
 ## Why another Groovy compiler for Maven? What about GMaven?
 
-GMaven 2.0 and later no longer supports compilation.  You can read more about this on the [GMaven 2 project page](http://groovy.github.io/gmaven/). GMaven 1.x is now deprecated.
+GMaven 2.0 and later no longer supports compilation. You can read more about this on the [GMaven 2 project page](http://groovy.github.io/gmaven/). GMaven 1.x is now deprecated.
 
-GMaven 1.x had limitations over the groovy-eclipse-compiler and for the following reasons GMaven 2.0 compilation is no longer supported:
+GMaven 1.x had limitations over the `groovy-eclipse-compiler` and for the following reasons GMaven 2.0 compilation is no longer supported:
 
 1.  The compiler plugin does not require the creation of Java stubs so that your Groovy files can compile against Java files. This will prevent some arcane compile errors from appearing.
 1.  The Groovy-Eclipse compiler is the same inside Eclipse and inside Maven, and so configuration across the two platforms can be simplified.
@@ -154,18 +169,18 @@ There are still some reasons to use GMaven or GMavenPlus:
 
 1.  GroovyDoc tool is not supported because the compiler plugin does not produce stubs.
 1.  Groovy Mojos are not supported.
-1.  Groovy scripts cannot be executed in your poms.
-1.  InvokeDynamic is not supported
-1.  Groovy Android is not supported
-1.  Configuration scripts are not supported
-1.  Interactive shell / console is not supported
+1.  Groovy scripts cannot be executed in your POMs.
+1.  ~~InvokeDynamic is not supported.~~ As of 2.4.12-04 indy is supported.
+1.  Groovy Android is not supported.
+1.  Configuration scripts are not supported.
+1.  Interactive shell/console is not supported.
 
 Whether or not the Groovy-Eclipse compiler plugin for Maven is appropriate for your project will depend on your requirements.
 
 
 ## Project Lombok
 
-[Project Lombok](http://projectlombok.org/) is compatible with the groovy-eclipse-compiler.  There is some extra configuration that you need to do. The lombok jar needs to be added to _both the build and compile dependencies sections_:
+[Project Lombok](http://projectlombok.org/) is compatible with the `groovy-eclipse-compiler`. There is some extra configuration that you need to do. The lombok jar needs to be added to _both the build and compile dependencies sections:
 
 ```xml
 <dependency>
@@ -175,8 +190,7 @@ Whether or not the Groovy-Eclipse compiler plugin for Maven is appropriate for y
 </dependency>
 ```
 
-Also, the following configuration needs to be added to the
-maven-compiler-plugin configuration:
+Also, the following configuration needs to be added to the `maven-compiler-plugin` configuration:
 
 ```xml
 <configuration>
@@ -191,15 +205,13 @@ maven-compiler-plugin configuration:
 ```
 
 
-## Groovy-Eclipse configurator for m2Eclipse
+## Groovy-Eclipse configurator for m2eclipse
 
-If you are going to be working with your maven project inside of Eclipse, it is strongly recommended that you use [m2eclipse](http://eclipse.org/m2e). And to use your Groovy projects with m2eclipse, you will need to install the Groovy-Eclipse configurator for m2eclipse. This feature is available any of the Groovy-Eclipse update sites (e.g., nightly, milestone, or release). Just go to your Eclipse update manager and add the Groovy-Eclipse update sites (if you haven’t
-done so already). Select the _Groovy-Eclipse M2E integration_.
+If you are going to be working with your maven project inside of Eclipse, it is strongly recommended that you use [m2eclipse](http://eclipse.org/m2e). And to use your Groovy projects with m2eclipse, you will need to install the Groovy-Eclipse configurator for m2eclipse. This feature is available any of the Groovy-Eclipse update sites (e.g., nightly, milestone, or release). Just go to your Eclipse update manager and add the Groovy-Eclipse update sites (if you haven't done so already). Select the _Groovy-Eclipse M2E integration_.
 
-The Groovy-Eclipse configurator for m2eclipse is not compatible with AspectJ or Scala. So you cannot use a joint AspectJ/Scala/Groovy project in Eclipse. These languages must be separated into separate sub-projects.
+The Groovy-Eclipse configurator for m2eclipse is not compatible with AspectJ or Scala. So you cannot use a joint AspectJ/Scala/Groovy project in Eclipse. These languages must be separated into separate sub-projects.
 
 
 ## Where to find more information and report issues
 
-More information is available in the [Groovy-Eclipse Wiki](https://github.com/groovy/groovy-eclipse/wiki). Any bugs or
-feature enhancements should be reported as [Groovy-Eclipse Github Issues](https://github.com/groovy/groovy-eclipse/issues).
+More information is available in the [Groovy-Eclipse Wiki](https://github.com/groovy/groovy-eclipse/wiki). Any bugs or feature enhancements should be reported as [Groovy-Eclipse Github Issues](https://github.com/groovy/groovy-eclipse/issues).
