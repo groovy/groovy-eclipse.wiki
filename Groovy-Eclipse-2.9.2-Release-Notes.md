@@ -95,6 +95,10 @@ becomes:
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
 
+### Improvements to `groovy.lang.DelegatesTo` annotation support
+
+Previous releases supported the basic `@DelegatesTo(Type)` form for improved editor support of methods that accept a `Closure`.  The `@DelegatesTo` attributes `value=DelegatesTo.Target`, `target='name'`, `strategy=n` and `genericTypeIndex=n` are all supported.  `type='pack.Type'` support is stubbed out, but not finished.  `@ClosureParams` remains unsupported at this time.
+
 ### Improvements to source folding
 
 Rules for source folding have been fixed or enhanced to support folding of static initializers, multi-line closures, and multi-line comments within scripts.
@@ -114,8 +118,8 @@ Grapes can be seen in the Outline view.  Toolbar filters have been enabled to ma
 The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  Support for `@TypeChecked` and `@CompileStatic` transformations has been improved.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
 
 The improvements to inferencing/visitation have a trickle down effect on many related features, including Semantic Highlighting, Content Assist, Quick Assist, Refactoring and more.  Specifically for highlighting, support for a number of syntax elements has been added, fixed or improved:
-- arrays
 - traits
+- arrays
 - number literals
 - map constructors
 - anon. inner classes
