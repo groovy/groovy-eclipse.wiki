@@ -11,7 +11,7 @@ Greclipse 2.9.2 was released on ___ 2017.
 - Groovy 2.0.8
 - Groovy 1.8.9
 
-Package exports in bundle manifests have been corrected.  Several past fixes have been backported to all supported runtimes.  Source jars for embedded BSF and Ivy jars have been added where missing and the linkages are made properly so Eclipse sees them.
+InvokeDynamic flavor included starting with 2.5.  Package exports in bundle manifests have been corrected.  Several past fixes have been backported to all supported runtimes.  Source jars for embedded BSF and Ivy jars have been added where missing and the linkages are made properly so Eclipse sees them.
 
 ### Support for new versions of Eclipse
 - Eclipse Photon (4.8) *pending*
@@ -202,7 +202,6 @@ Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Dup
 - [344](https://github.com/groovy/groovy-eclipse/issues/344): Static type checking errors on maven compile
 - [346](https://github.com/groovy/groovy-eclipse/issues/346): Wrong completion for constructor code on a generic class
 - [347](https://github.com/groovy/groovy-eclipse/issues/347): Navigation not working
-- [312](https://github.com/groovy/groovy-eclipse/issues/312): Step over continues to next breakpoint
 - [318](https://github.com/groovy/groovy-eclipse/issues/318): Eclipse Oxygen can not add Groovy-plugin along with Java 9
 - [327](https://github.com/groovy/groovy-eclipse/issues/327): Eclipse 4.7 hangs on every modification of code in groovy editor
 - [340](https://github.com/groovy/groovy-eclipse/issues/340): gmavenplus-plus plugin execution not covered since 1.6
