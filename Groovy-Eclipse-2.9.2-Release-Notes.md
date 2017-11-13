@@ -21,9 +21,13 @@ Package exports in bundle manifests have been corrected.  Several past fixes hav
 
 All other supported versions were patched up to the most recent state of their respective maintenance branches.
 
+### Support for Java 9 and JUnit 5
+
+As of Eclipse Oxygen 4.7.1a and Photom M3, Java 9 and JUnit 5 are fully supported within the IDE.  Either can be combined with any supported version of Groovy.
+
 ### All plug-in tests migrated to JUnit 4
 
-Test cases can be run individually.  Set up and tear down chains are easy to understand.  @Ignore, @NotYetImplemented and @Parameterized are supported for tests.  And all the other benefits of JUnit 4 over JUnit 3.8 are available.
+Test cases can be run individually.  Set up and tear down chains are easy to understand.  `@Ignore`, `@NotYetImplemented` and `@Parameterized` are supported for tests.  And all the other benefits of JUnit 4 over JUnit 3.8 are available.
 
 ### UI plug-in tests migrated to Groovy
 
@@ -55,25 +59,25 @@ Groovy Editor quick assists (Ctrl-1) show a preview of the proposed change to pr
 
 ### Add Import for selection editor action
 
-Add Import (Ctrl-Shift-M) has been fully realized.  This action converts a fully-qualified expression like "java.util.regex.Pattern.compile('123')" to "import static java.util.regex.Pattern.compile" and "compile('123')".  And it can be used to look up unresolved types and present a choice dialog in the case of multiple matches.  Add Import now respects your import order and semicolon preferences as well.
+Add Import (Ctrl-Shift-M) has been fully realized.  This action converts a fully-qualified expression like `java.util.regex.Pattern.compile('123')` to `import static java.util.regex.Pattern.compile` and `compile('123')`.  And it can be used to look up unresolved types and present a choice dialog in the case of multiple matches.  Add Import now respects your import order and semicolon preferences as well.
 
 ### Convert accessor to property editor action and quick assist
 
-Replace method call with property expression (Ctrl-Shift-,) has been added to the Groovy Editor > Source context menu as well as the quick assist menu.  This action converts "foo.getBar()" to "foo.bar" and "foo.setBar(X)" to "foo.bar = X".
+Replace method call with property expression (Ctrl-Shift-,) has been added to the Groovy Editor > Source context menu as well as the quick assist menu.  This action converts `foo.getBar()` to `foo.bar` and `foo.setBar(X)` to `foo.bar = X`.
 
 ### Convert def to inferred type quick assist
 
-Replace dynamic type (aka def keyword) with inferred type has been added to the quick assist menu.  This new action leverages the power of the type inferencing engine.  The declared type may be many steps removed from your local variable, so it may be quicker to type def and then use the quick assist.
+Replace dynamic type (aka `def` keyword) with inferred type has been added to the quick assist menu.  This new action leverages the power of the type inferencing engine.  The declared type may be many steps removed from your local variable, so it may be quicker to type def and then use the quick assist.
 
 ![Quick Assist for Replace with inferred type](images/2.9.2/inferred-type-quick-assist.png)
 
 ### Convert local variable to field support for scripts
 
-Quick assist for converting local variable declarations to field declarations has been enhanced to convert locals to fields in scripts using the @Field transform.
+Quick assist for converting local variable declarations to field declarations has been enhanced to convert locals to fields in scripts using the `@Field` transform.
 
 ### Convert to multi-line string support for concatenation sequences
 
-Quick assist for converting single-line string literals has been enhanced to convert a string concatenation sequence to a multi-line string as well.  Simple select the sequence (or place the caret adjacent to the last + operator) and choose "Convert to multi-line string" from the Quick Assist (Ctrl-1) menu.  If the selected expression includes any non-string expressions, they will be inlined into a multi-line GString expression and embedded newline characters will cause the multi-line string to start a new line.
+Quick assist for converting single-line string literals has been enhanced to convert a string concatenation sequence to a multi-line string as well.  Simply select the sequence (or place the caret adjacent to the last + operator) and choose "Convert to multi-line string" from the Quick Assist (Ctrl-1) menu.  If the selected expression includes any non-string expressions, they will be inlined into a multi-line GString expression and embedded newline characters will cause the multi-line string to start a new line.
 
 So, for example:
 
@@ -107,9 +111,10 @@ Grapes can be seen in the Outline view.  Toolbar filters have been enabled to ma
 
 ### Improvements to type inferencing and semantic highlighting
 
-The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  Support for @TypeChecked and @CompileStatic transformations has been improved.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
+The type inferencing/code visitation engine has received a number of upgrades.  Code hover/select works for most occurrences of a type, field, method or property in a source file.  Code hover on packages in fully-qualified names has been added.  Code hover/select on keywords and operators has been suppressed.  Support for `@TypeChecked` and `@CompileStatic` transformations has been improved.  In general, code hover/select should now work in the Groovy Editor much the same as it does in the Java Editor.
 
 The improvements to inferencing/visitation have a trickle down effect on many related features, including Semantic Highlighting, Content Assist, Quick Assist, Refactoring and more.  Specifically for highlighting, support for a number of syntax elements has been added, fixed or improved:
+- arrays
 - traits
 - number literals
 - map constructors
@@ -124,7 +129,7 @@ The improvements to inferencing/visitation have a trickle down effect on many re
 
 ![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
 
-This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the "year" and "month" properties as deprecated and the "day" property as unknown.  And in the same block, "use" and "daylightSavingsOffset" are indicated as category methods, not just plain methods.
+This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the `year` and `month` properties as deprecated and the `day` property as unknown.  And in the same block, `use` and `daylightSavingsOffset` are indicated as category methods, not just plain methods.
 
 ### Improvements to DSLDs for built-in AST transforms
 
@@ -142,21 +147,25 @@ This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are diff
 
 Concurrent modification exceptions in the DSLD subsystem have been corrected with proper synchronization of data structures.
 
-### Annotations fully included in JDT model
+### Annotations included in JDT model
 
-Prior versions of Greclipse had a few special-case checks to support @Test and @RunWith for JUnit/Spock.  But most annotations on Groovy types, fields, and methods were not visible to the JDT tooling.  In this release, all annotations are represented fully in the JDT model.  This allows full support for errors/warnings against annotations, as well as suppressions using @SuppressWarnings.  And things like null safety checks (@NonNull, @Nullable, etc.) work properly.
+Prior versions of Greclipse had a few special-case checks to support `@Test` and `@RunWith` for JUnit/Spock.  But most annotations on Groovy types, fields, and methods were not visible to the JDT tooling.  In this release, all annotations are represented fully in the JDT model.  This allows full support for errors/warnings against annotations, as well as suppressions using `@SuppressWarnings`.  And things like null safety checks (`@NonNull`, `@Nullable`, etc.) work properly.
 
 ### Content assist for annotations
 
-Annotation types can be completed starting from just an '@' on its own line.  Attributes can be completed within an annotation's parenthesis.  And annotation collector annotations are recognized as annotations for content assist and type inferencing -- once compiled they are actually plain classes in the type system.
+Annotation types can be completed starting from just an `@`.  Attribute names and values can be completed within an annotation's parentheses.  And annotation collector annotations are recognized as annotations for content assist and type inferencing -- once compiled they are actually plain classes in the type system.
 
 ![Content assist for annotations](images/2.9.2/annotation-content-assist.png)
 
-Previously, CompileDynamic would not be listed in content assist for an annotation context and it would have shown with a C icon in content assist for a type.
+Previously, `CompileDynamic` would not be listed in content assist for an annotation context and it would have shown with a C icon in content assist for a type.
 
-### Content assist for method pointers
+### Content assist for assignment statements
 
-Content assist for method pointers (.& operator) has been added and direct field access (.@ operator) has been improved.
+Content assist for local variable assignment statements has been improved to allow completion proposals for `Type name = |`.  Previously this would have caused an unrecoverable parser error, preventing content assist proposals.
+
+### Content assist for method pointer and field access operators
+
+Content assist for method pointers (`.&` operator) has been added and direct field access (`.@` operator) has been improved.
 
 ![Content assist for method pointers](images/2.9.2/method-pointer-content-assist.png)
 
@@ -165,13 +174,31 @@ Content assist for method pointers (.& operator) has been added and direct field
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
+- [372](https://github.com/groovy/groovy-eclipse/issues/372): Wrong call detected on Date.parse(String, String)
+- [383](https://github.com/groovy/groovy-eclipse/issues/383): Field initializer anonymous inner class fouling up type inferencing / semantic highlighting
+- [378](https://github.com/groovy/groovy-eclipse/issues/378): Method not recognized when invoked from an anonymous inner class
+- [377](https://github.com/groovy/groovy-eclipse/issues/377): Nested closure loses reference to delegate of the outer closure
+- [155](https://github.com/groovy/groovy-eclipse/issues/155): Upon save of editor: "Save Failed: assertion failed"
+- [368](https://github.com/groovy/groovy-eclipse/issues/368): Wrong method call detected when chaining two calls
+- [375](https://github.com/groovy/groovy-eclipse/issues/375): Conflict with servlet-api
+- [366](https://github.com/groovy/groovy-eclipse/issues/366): Wrong detection of field vs setter access within closure
+- [360](https://github.com/groovy/groovy-eclipse/issues/360): Missing code assist within 'with' closure in static method
+- [293](https://github.com/groovy/groovy-eclipse/issues/293): Inconsistent code formatting of closures (with input parameters) assigned to instance fields
+- [363](https://github.com/groovy/groovy-eclipse/issues/363): Wrong navigation for a delegate field inside a 'with' closure
+- [362](https://github.com/groovy/groovy-eclipse/issues/362): Import declaration not added when requesting a constructor completion for a class in a different package
+- [358](https://github.com/groovy/groovy-eclipse/issues/358): Camel-case code assist not working for property name completion in map-style constructor invocation
+- [361](https://github.com/groovy/groovy-eclipse/issues/361): Missing code assist trigger with dot ('.') when referencing an object within a 'with' closure
+- [357](https://github.com/groovy/groovy-eclipse/issues/357): Can't open Grails views: "Editor could not be initialized"
+- [331](https://github.com/groovy/groovy-eclipse/issues/331): Missing suggestion for property name completion in map-style constructor invocation code assist
+- [265](https://github.com/groovy/groovy-eclipse/issues/265): Add support for Java 9 to Groovy-Eclipse Maven plugin (aka batch compiler)
+- [353](https://github.com/groovy/groovy-eclipse/issues/353): Support custom compiler annotations
+- [343](https://github.com/groovy/groovy-eclipse/issues/343): Groovy JUnit test causes UI freeze when Run As context menu is opened
 - [161](https://github.com/groovy/groovy-eclipse/issues/161): Add support for InvokeDynamic (indy)
 - [344](https://github.com/groovy/groovy-eclipse/issues/344): Static type checking errors on maven compile
 - [346](https://github.com/groovy/groovy-eclipse/issues/346): Wrong completion for constructor code on a generic class
 - [347](https://github.com/groovy/groovy-eclipse/issues/347): Navigation not working
 - [312](https://github.com/groovy/groovy-eclipse/issues/312): Step over continues to next breakpoint
 - [318](https://github.com/groovy/groovy-eclipse/issues/318): Eclipse Oxygen can not add Groovy-plugin along with Java 9
-- [175](https://github.com/groovy/groovy-eclipse/issues/175): Visibility errors when recompiling: "cannot override ... attempting to assign weaker access privileges; was public"
 - [327](https://github.com/groovy/groovy-eclipse/issues/327): Eclipse 4.7 hangs on every modification of code in groovy editor
 - [340](https://github.com/groovy/groovy-eclipse/issues/340): gmavenplus-plus plugin execution not covered since 1.6
 - [339](https://github.com/groovy/groovy-eclipse/issues/339): UI Freezes
@@ -317,7 +344,7 @@ Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Dup
 - [21](https://github.com/groovy/groovy-eclipse/issues/21): Fix compatibility with 4.3.2 Java 8
 - [19](https://github.com/groovy/groovy-eclipse/issues/19): NPE when code completing Groovy in Eclipse
 - [4](https://github.com/groovy/groovy-eclipse/issues/4): Groovy 2.1.2 appears to fix a critical issue in generics
-
+<!---
 ## Update Sites
 
 Use one of the following update sites depending on your version of Eclipse:
@@ -335,3 +362,4 @@ Archives of these update sites are also available:
 
 - [org.codehaus.groovy-2.9.2.xx-2017xxxxxxxx-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.4/org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip)
 - ...
+-->
