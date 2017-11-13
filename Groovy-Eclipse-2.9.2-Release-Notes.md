@@ -23,7 +23,7 @@ All other supported versions were patched up to the most recent state of their r
 
 ### Support for Java 9 and JUnit 5
 
-As of Eclipse Oxygen 4.7.1a and Photom M3, Java 9 and JUnit 5 are fully supported within the IDE.  Either can be combined with any supported version of Groovy.
+As of Eclipse [Oxygen SR1a](http://www.eclipse.org/eclipse/news/4.7.1a/#JDT) and [Photom M3](http://www.eclipse.org/eclipse/news/4.8/M3/#JDT), Java 9 and JUnit 5 are fully supported within the IDE.  Either can be combined with any supported version of Groovy.
 
 ### All plug-in tests migrated to JUnit 4
 
@@ -65,7 +65,7 @@ Add Import (Ctrl-Shift-M) has been fully realized.  This action converts a fully
 
 Replace method call with property expression (Ctrl-Shift-,) has been added to the Groovy Editor > Source context menu as well as the quick assist menu.  This action converts `foo.getBar()` to `foo.bar` and `foo.setBar(X)` to `foo.bar = X`.
 
-### Convert def to inferred type quick assist
+### Convert `def` to inferred type quick assist
 
 Replace dynamic type (aka `def` keyword) with inferred type has been added to the quick assist menu.  This new action leverages the power of the type inferencing engine.  The declared type may be many steps removed from your local variable, so it may be quicker to type def and then use the quick assist.
 
@@ -123,6 +123,7 @@ The improvements to inferencing/visitation have a trickle down effect on many re
 - number literals
 - map constructors
 - anon. inner classes
+- closures in closures
 - annotation attributes
 - parameters and variables
 - category (aka Groovy) methods
