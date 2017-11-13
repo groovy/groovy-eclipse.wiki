@@ -97,7 +97,7 @@ Support for JDT's classpath features has been improved.  Java Type Filters (*Win
 
 ### Improvements to `groovy.lang.DelegatesTo` annotation support
 
-Previous releases supported the basic `@DelegatesTo(Type)` form for improved editor support of methods that accept a `Closure`.  The `@DelegatesTo` attributes `value=DelegatesTo.Target`, `target='name'`, `strategy=n` and `genericTypeIndex=n` are all supported.  `type='pack.Type'` support is stubbed out, but not finished.  `@ClosureParams` remains unsupported at this time.
+Previous releases supported the basic `@DelegatesTo(Type)` form for improved editor support of methods that accept a `Closure`.  The `@DelegatesTo` attributes `value=DelegatesTo.Target`, `target='name'`, `strategy=n` and `genericTypeIndex=n` are all supported.  `type='pack.Type'` support is stubbed out, but not finished.  *Note*: `@ClosureParams` remains unsupported.
 
 ### Improvements to source folding
 
@@ -125,12 +125,13 @@ The improvements to inferencing/visitation have a trickle down effect on many re
 - anon. inner classes
 - closures in closures
 - annotation attributes
+- fields versus accessors
 - parameters and variables
 - category (aka Groovy) methods
 - methods accessed as properties
-- overloaded and @Memoized methods
-- @Lazy and script @Field fields, incl. initializers
-- @CompileStatic and @TypeChecked classes and methods
+- overloaded and `@Memoized` methods
+- `@Lazy` and script `@Field` fields, incl. initializers
+- `@CompileStatic` and `@TypeChecked` classes and methods
 
 ![Semantic highlighting 2.9.2 versus 2.9.1](images/2.9.2/semantic-highlighting.png)
 
