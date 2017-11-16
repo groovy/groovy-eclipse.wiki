@@ -63,7 +63,7 @@ Add Import (Ctrl-Shift-M) has been fully realized.  This action converts a fully
 
 ### Convert accessor to property editor action and quick assist
 
-Replace method call with property expression (Ctrl-Shift-,) has been added to the Groovy Editor > Source context menu as well as the quick assist menu.  This action converts `foo.getBar()` to `foo.bar` and `foo.setBar(X)` to `foo.bar = X`.
+Replace method call with property expression (Ctrl-Shift-,) has been added to the *Groovy Editor > Source* context menu as well as the quick assist menu.  This action converts `foo.getBar()` to `foo.bar` and `foo.setBar(X)` to `foo.bar = X`.
 
 ### Convert `def` to inferred type quick assist
 
@@ -119,7 +119,6 @@ The type inferencing/code visitation engine has received a number of upgrades.  
 
 The improvements to inferencing/visitation have a trickle down effect on many related features, including Semantic Highlighting, Content Assist, Quick Assist, Refactoring and more.  Specifically for highlighting, support for a number of syntax elements has been added, fixed or improved:
 - traits
-- arrays
 - number literals
 - map constructors
 - anon. inner classes
@@ -180,6 +179,8 @@ Content assist for method pointers (`.&` operator) has been added and direct fie
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
+- [371](https://github.com/groovy/groovy-eclipse/issues/371): Missing code assist in static method with @CompileStatic
+- [379](https://github.com/groovy/groovy-eclipse/issues/379): Import not updated for nested enum class
 - [372](https://github.com/groovy/groovy-eclipse/issues/372): Wrong call detected on Date.parse(String, String)
 - [383](https://github.com/groovy/groovy-eclipse/issues/383): Field initializer anonymous inner class fouling up type inferencing / semantic highlighting
 - [378](https://github.com/groovy/groovy-eclipse/issues/378): Method not recognized when invoked from an anonymous inner class
