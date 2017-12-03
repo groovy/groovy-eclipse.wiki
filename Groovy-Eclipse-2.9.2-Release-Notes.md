@@ -146,9 +146,9 @@ The improvements to inferencing/visitation have a trickle down effect on many re
 
 This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the `year` and `month` properties as deprecated and the `day` property as unknown.  And in the same block, `use` and `daylightSavingsOffset` are indicated as category methods, not just plain methods.
 
-![Semantic highlighting of regular expressions](images/2.9.2/regexp-comments.png)
+This next sample shows special highlighting of a regular expression with inline comments -- available for slashy and dollar-slashy strings.
 
-This sample shows special highlighting of a regular expression with inline comments.
+![Semantic highlighting of regular expressions](images/2.9.2/regexp-comments.png)
 
 ### Improvements to DSLDs for built-in AST transforms
 
