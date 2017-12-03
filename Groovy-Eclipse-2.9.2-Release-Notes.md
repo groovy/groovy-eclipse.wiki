@@ -4,7 +4,7 @@ Greclipse 2.9.2 was released on ___ 2017.
 
 ### Support for new versions of Groovy
 - Groovy 2.5.0 *new*
-- Groovy 2.4.12 *new*
+- Groovy 2.4.13 *new*
 - Groovy 2.3.11
 - Groovy 2.2.2
 - Groovy 2.1.9
@@ -91,6 +91,16 @@ becomes:
        two
        ${System.currentTimeMillis()}"""
 
+### Support for Compiler Configuration
+
+Support for per-project compiler config scripts has been added to the Eclipse UI, Eclipse CLI and Maven compilers.  This replaces the unpublished and experimental property-based `greclipse.extraImports` and `greclipse.customizerClassesList` features.
+
+![Groovy compiler project preferences](images/2.9.2/compiler-project-prefs.png)
+
+![Groovy compiler configuration script](images/2.9.2/compiler-config-script.png)
+
+This example leverages the automatic import of `CompilerCustomizationBuilder`'s static member `withConfig` -- available since Groovy 2.1.  More examples of compiler configuration are discussed in the [Groovy 1.8](http://groovy-lang.org/releasenotes/groovy-1.8.html#Groovy18releasenotes-Compilationcustomizers) and [Groovy 2.1](http://groovy-lang.org/releasenotes/groovy-2.1.html#Groovy21releasenotes-Compilerconfigurationscript) release notes.
+
 ### Support for Type Filters, Content Assist Favorites, and Build Access Rules
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
@@ -136,6 +146,10 @@ The improvements to inferencing/visitation have a trickle down effect on many re
 
 This sample compares 2.9.2 (on the left) to 2.9.1 (on the right). There are differences on most lines.  Notice especially in the Date map constructor that 2.9.2 shows the `year` and `month` properties as deprecated and the `day` property as unknown.  And in the same block, `use` and `daylightSavingsOffset` are indicated as category methods, not just plain methods.
 
+![Semantic highlighting of regular expressions](images/2.9.2/regexp-comments.png)
+
+This sample shows special highlighting of a regular expression with inline comments.
+
 ### Improvements to DSLDs for built-in AST transforms
 
 ![DSLD suggestions for Category AST transform](images/2.9.2/dsld-for-category.png)
@@ -179,6 +193,9 @@ Content assist for method pointers (`.&` operator) has been added and direct fie
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
+- [373](https://github.com/groovy/groovy-eclipse/issues/373): Invalid reference detected by Call Hierarchy
+- [393](https://github.com/groovy/groovy-eclipse/issues/393): "Assign statement to new local variable" quickfix producing a compilation error when "return" is present
+- [387](https://github.com/groovy/groovy-eclipse/issues/387): Type inference problem on sort().each()
 - [371](https://github.com/groovy/groovy-eclipse/issues/371): Missing code assist in static method with @CompileStatic
 - [379](https://github.com/groovy/groovy-eclipse/issues/379): Import not updated for nested enum class
 - [372](https://github.com/groovy/groovy-eclipse/issues/372): Wrong call detected on Date.parse(String, String)
