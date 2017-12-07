@@ -101,6 +101,8 @@ Support for per-project compiler config scripts has been added to the Eclipse UI
 
 This example leverages the automatic import of `CompilerCustomizationBuilder`'s static member `withConfig` -- available since Groovy 2.1.  More examples of compiler configuration are discussed in the [Groovy 1.8](http://groovy-lang.org/releasenotes/groovy-1.8.html#Groovy18releasenotes-Compilationcustomizers) and [Groovy 2.1](http://groovy-lang.org/releasenotes/groovy-2.1.html#Groovy21releasenotes-Compilerconfigurationscript) release notes.
 
+**Note:** Before editing your config script, you may want to disable it for the project or use the plain-text editor.  The Groovy Editor will apply the script even when editing the script itself.
+
 ### Support for Type Filters, Content Assist Favorites, and Build Access Rules
 
 Support for JDT's classpath features has been improved.  Java Type Filters (*Window > Preferences > Java > Appearance > Type Filters*) are fully supported in the Groovy Editor when performing content assist or organizing imports.  Favorites (*Window > Preferences > Java > Editor > Content Assist > Favorites*) are also supported for content assist of variable expressions.  Lastly, [Build Access Rules](http://help.eclipse.org/neon/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Feditors%2Fmanifest_editor%2Faccess_rules.htm) inclusions and exclusions are supported when resolving types.
@@ -193,6 +195,8 @@ Content assist for method pointers (`.&` operator) has been added and direct fie
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
+- [398](https://github.com/groovy/groovy-eclipse/issues/398): Working set references broken in setup
+- [388](https://github.com/groovy/groovy-eclipse/issues/388): Missing incoming/outgoing decorations in Synchronize View for Groovy files
 - [373](https://github.com/groovy/groovy-eclipse/issues/373): Invalid reference detected by Call Hierarchy
 - [393](https://github.com/groovy/groovy-eclipse/issues/393): "Assign statement to new local variable" quickfix producing a compilation error when "return" is present
 - [387](https://github.com/groovy/groovy-eclipse/issues/387): Type inference problem on sort().each()
