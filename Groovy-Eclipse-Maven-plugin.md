@@ -34,21 +34,24 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
     <plugins>
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.6.1</version><!-- 3.1 is the minimum -->
+        <version>3.7.0</version><!-- 3.1 is the minimum -->
         <configuration>
           <compilerId>groovy-eclipse-compiler</compilerId>
-          <compilerArgument>indy</compilerArgument><!-- optional; supported by batch 2.4.12-04+ -->
+          <compilerArguments>
+            <indy/><!-- optional; supported by batch 2.4.12-04+ -->
+            <configScript>config.groovy</configScript><!-- optional; supported by batch 2.4.13-02+ -->
+          </compilerArguments>
         </configuration>
         <dependencies>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>2.9.2-03</version>
+            <version>2.9.2-04</version>
           </dependency>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>2.4.12-04</version>
+            <version>2.4.13-02</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -68,7 +71,7 @@ Remember that you still need to specify a groovy artifact as a build dependency 
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-all</artifactId>
     <classifier>indy</classifier>
-    <version>2.4.12</version>
+    <version>2.4.13</version>
   </dependency>
   ...
 </dependencies>
@@ -99,7 +102,7 @@ If your project has no Java files and you don’t want to add an empty file in `
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>2.9.2-03</version>
+    <version>2.9.2-04</version>
     <extensions>true</extensions>
   </plugin>
   ...
@@ -172,7 +175,7 @@ There are still some reasons to use GMaven or GMavenPlus:
 1.  Groovy scripts cannot be executed in your POMs.
 1.  ~~InvokeDynamic is not supported.~~ As of 2.4.12-04 indy is supported.
 1.  Groovy Android is not supported.
-1.  Configuration scripts are not supported.
+1.  ~~Configuration scripts are not supported.~~ As of 2.4.13-02 config scripts are supported.
 1.  Interactive shell/console is not supported.
 
 Whether or not the Groovy-Eclipse compiler plugin for Maven is appropriate for your project will depend on your requirements.
