@@ -6,7 +6,7 @@ Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groo
 
 | Date                | News |
 |---------------------|------|
-| January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[Groovy-Eclipse 2.2.9 New and Noteworthy|Groovy Eclipse 2.9.2 Release Notes]] |
+| January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[Groovy Eclipse 2.9.2 Release Notes]] |
 | November 23rd, 2017 | [Groovy 2.4.13](http://groovy-lang.org/changelogs/changelog-2.4.13.html) support is available in the latest snapshot builds |
 | October 6th, 2017   | [Groovy 2.5.0-beta-2](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-2.html) support is available in the latest snapshot builds |
 | August 10th, 2017   | Thanks to the Groovy core team, `groovy-eclipse-batch` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-batch).  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion) <br> Publication to Maven Central _coming soon_! |
