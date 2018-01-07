@@ -1,4 +1,4 @@
-Greclipse 2.9.2 was released on ___ 2017.
+Greclipse 2.9.2 was released on January 4th 2018.
 
 ## New and Noteworthy
 
@@ -195,6 +195,9 @@ Content assist for method pointers (`.&` operator) has been added and direct fie
 Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Duplicate ID issues have been fixed.
 
 ## Resolved Issues
+- [400](https://github.com/groovy/groovy-eclipse/issues/400): Document how to use compiler config script in maven
+- [402](https://github.com/groovy/groovy-eclipse/issues/402): Missing reference in Call Hierarchy (probably due to the use of generics)
+- [401](https://github.com/groovy/groovy-eclipse/issues/401): Using source 1.8 triggers a Java 9 dependency and fails compilation
 - [398](https://github.com/groovy/groovy-eclipse/issues/398): Working set references broken in setup
 - [388](https://github.com/groovy/groovy-eclipse/issues/388): Missing incoming/outgoing decorations in Synchronize View for Groovy files
 - [373](https://github.com/groovy/groovy-eclipse/issues/373): Invalid reference detected by Call Hierarchy
@@ -371,7 +374,7 @@ Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Dup
 - [21](https://github.com/groovy/groovy-eclipse/issues/21): Fix compatibility with 4.3.2 Java 8
 - [19](https://github.com/groovy/groovy-eclipse/issues/19): NPE when code completing Groovy in Eclipse
 - [4](https://github.com/groovy/groovy-eclipse/issues/4): Groovy 2.1.2 appears to fix a critical issue in generics
-<!---
+
 ## Update Sites
 
 Use one of the following update sites depending on your version of Eclipse:
@@ -381,12 +384,16 @@ Use one of the following update sites depending on your version of Eclipse:
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.5
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.4
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3j8 (includes the [Java 8 patch for Eclipse Kepler](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
+<!--
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.2
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e3.7
-
+-->
 Archives of these update sites are also available:
 
-- [org.codehaus.groovy-2.9.2.xx-2017xxxxxxxx-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.4/org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.7/org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801051705-e46-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.6/org.codehaus.groovy-2.9.2.xx-201801051705-e46-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.5/org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.4/org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801060157-e43j8-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3-j8/org.codehaus.groovy-2.9.2.xx-201801060157-e43j8-RELEASE-updatesite.zip)
 - ...
--->
