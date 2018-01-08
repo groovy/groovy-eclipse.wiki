@@ -384,11 +384,10 @@ Use one of the following update sites depending on your version of Eclipse:
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.5
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.4
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3j8 (includes the [Java 8 patch for Eclipse Kepler](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
-<!--
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.2
 - http://dist.springsource.org/release/GRECLIPSE/2.9.2/e3.7
--->
+
 Archives of these update sites are also available:
 
 - [org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.7/org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip)
@@ -396,4 +395,6 @@ Archives of these update sites are also available:
 - [org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.5/org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip)
 - [org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.4/org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip)
 - [org.codehaus.groovy-2.9.2.xx-201801060157-e43j8-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3-j8/org.codehaus.groovy-2.9.2.xx-201801060157-e43j8-RELEASE-updatesite.zip)
-- ...
+- [org.codehaus.groovy-2.9.2.xx-201801081619-e43-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3/org.codehaus.groovy-2.9.2.xx-201801081619-e43-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801081821-e42-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.2/org.codehaus.groovy-2.9.2.xx-201801081821-e42-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801082102-e37-RELEASE-updatesite.zip](http://dist.springsource.org/release/GRECLIPSE/2.9.2/e3.7/org.codehaus.groovy-2.9.2.xx-201801082102-e37-RELEASE-updatesite.zip)
