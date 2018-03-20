@@ -61,13 +61,13 @@ Start with a compatible version of Eclipse (available from http://eclipse.org/do
 
 Once you have a compatible Eclipse installed, then follow these directions to install Groovy-Eclipse:
 
-- Go to: _Help > Software Updates_.
-- Change to the _Available Software_ tab.
-- Click on _Add Site_.
-- Paste the update site URL appropriate for your version of Eclipse and click _OK_.  You should see a "Groovy Update Site" entry in the list of update sites.  Expand and select the Groovy-Eclipse Plugin feature.
-- Click _Install_ and follow the prompts.
-- Restart when asked.
-- Rejoice!  You installed the Groovy-Eclipse tooling.
+- Go to _Help > Install New Software..._
+- Click on _Add..._
+- Paste the update site URL appropriate for your version of Eclipse and click _Add_.
+- Select the new entry in the _Work with_ list of update sites.
+- Expand _Main Package_ and select the _Eclipse Groovy Development Tools_ feature.
+- Click _Next_ and follow the prompts.  Restart when asked.
+- Rejoice!  You installed the Eclipse Groovy Development Tools.
 
 ## Developer Resources
 
