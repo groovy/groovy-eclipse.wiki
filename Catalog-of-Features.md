@@ -74,6 +74,7 @@ some other views, like Synchronize.
 
 Groovy sources support the Java element member nodes as well; enabled/disabled
 at _Window > Preferences > Java > Appearance > Show members in Package Explorer_.
+
 ![Show members in Package Explorer](images/project-explorer-members.png)
 
 ### Label Decorations
