@@ -15,10 +15,10 @@ finds in the project's source folders.  Groovy and Java sources may be inter-
 mixed within a source folder or Java package.
 
 ### Content Types
-GDT adds extensions to the Java Source File (`*.java`) content type.  The Groovy
-Source File (`*.groovy`, etc.) content type is seen as both Groovy and Java (for
+GDT adds extensions to the Java Source File (\*.java) content type.  The Groovy
+Source File (\*.groovy) content type is seen as both Groovy and Java (for
 Java Builder integration) and will open in the [Groovy Editor](#groovy-editor)
-by default.  The Gradle Build File (`*.gradle`) is added as well so Groovy DSL of
+by default.  The Gradle Build File (\*.gradle) is added as well so Groovy DSL of
 Gradle scripts can be associated with the Groovy Editor as well.  __Note:__ This
 should not interfere with Buildship (Eclipse Gradle Tooling) functionality.
 
@@ -118,7 +118,26 @@ file extension to Java_ (Alt-G, J).
 ## Groovy Editor
 
 ### Syntax Coloring/Semantic Highlighting
-underline for dynamic/unknown reference
+- comments
+- keywords
+- number literals
+- string literals
+- GString expressions
+- regular expressions
+- keys in map literals
+- annotations
+- annotation attributes
+- fields
+- properties
+- parameters
+- local variables
+- constructors
+- instance methods
+- class/static methods
+- constants (static final)
+- deprecated references
+- category (aka Groovy) methods
+- dynamic/unknown references (underline)
 
 ### Problem/Task Indicators
 
@@ -138,8 +157,8 @@ The Groovy Editor supports the same structure folding support as the Java Editor
 ### Code Formatter
 
 ### Code Browsing
- Javadoc Hover
- Navigation
+#### Javadoc Hover (F2)
+#### Navigation (F3)
 
 ### Content Assist
 #### Templates
