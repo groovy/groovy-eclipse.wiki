@@ -1,27 +1,19 @@
-# Groovy Eclipse Wiki
-
-Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groovy projects.
+Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http://groovg-lang.org) programming language.
 
 ## News
 
 | Date                | News |
 |---------------------|------|
-| March 6th, 2018 | [Groovy 2.6.0-alpha-3](http://groovy-lang.org/changelogs/changelog-2.6.0-alpha-3.html) support is available in the latest snapshot builds |
-| March 1st, 2018 | [Groovy 2.4.14](http://groovy-lang.org/changelogs/changelog-2.4.14.html) support is available in the latest snapshot builds |
-| February 26th, 2018   | [Groovy 2.5.0-beta-3](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-3.html) support is available in the latest snapshot builds |
-| January 10th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 4.8 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.8 *NOTE:* Photon M6 or better is highly recommended. |
-| January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[Groovy Eclipse 2.9.2 Release Notes]] |
+| March 6th, 2018     | [Groovy 2.6.0-alpha-3](http://groovy-lang.org/changelogs/changelog-2.6.0-alpha-3.html) support is available in the latest snapshot builds |
+| March 1st, 2018     | [Groovy 2.4.14](http://groovy-lang.org/changelogs/changelog-2.4.14.html) support is available in the latest snapshot builds |
+| February 26th, 2018 | [Groovy 2.5.0-beta-3](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-3.html) support is available in the latest snapshot builds |
+| January 10th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 4.8 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.8  *NOTE:* Photon M6 or better is highly recommended. |
+| January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[2.9.2 Release Notes]] |
 | November 23rd, 2017 | [Groovy 2.4.13](http://groovy-lang.org/changelogs/changelog-2.4.13.html) support is available in the latest snapshot builds |
 | October 6th, 2017   | [Groovy 2.5.0-beta-2](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-2.html) support is available in the latest snapshot builds |
 | August 10th, 2017   | Thanks to the Groovy core team, `groovy-eclipse-batch` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-batch).  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion) <br> Publication to Maven Central _coming soon_! |
 | June 24th, 2017     | [Groovy 2.4.12](http://groovy-lang.org/changelogs/changelog-2.4.12.html) support is available in the latest snapshot builds |
 | June 6th, 2017      | [Groovy 2.5.0-beta-1](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-1.html) support is available in the latest snapshot builds |
-| April 28th, 2017    | [Groovy 2.4.11](http://groovy-lang.org/changelogs/changelog-2.4.11.html) support is available in the latest snapshot builds |
-| April 2nd, 2017     | [Groovy 2.5.0-alpha-1](http://groovy-lang.org/changelogs/changelog-2.5.0-alpha-1.html) support is available in the latest snapshot builds |
-| March 20th, 2017    | [Groovy 2.4.10](http://groovy-lang.org/changelogs/changelog-2.4.10.html) support is available in the latest snapshot builds |
-| January 27th, 2017  | Groovy-Eclipse snapshot builds for Eclipse 4.7 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.7 |
-| March 4th, 2016     | Groovy-Eclipse snapshot builds for Eclipse 4.6 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.6 |
-| June 6th, 2015      | Groovy-Eclipse snapshot builds for Eclipse 4.5 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.5 |
 
 ## Releases
 
@@ -76,7 +68,6 @@ Once you have a compatible Eclipse installed, then [![Drag to your running Eclip
 
 - Source code hosted on [GitHub](https://github.com/groovy/groovy-eclipse)
 - [Groovy-Eclipse development bootstrapping](https://github.com/groovy/groovy-eclipse/blob/master/docs/Getting-Started-with-Groovy-Eclipse-Source-Code.md)
-- How to [[update the Groovy Compiler/Runtime version|Updating the groovy in groovy eclipse]]
 - Overview of [[Groovy-Eclipse architecture|Groovy Eclipse Architecture]]
 - The [Bamboo CI Server for Groovy-Eclipse](https://build.springsource.org/browse/GRECLIPSE)
 - How to [[Build the Maven Batch Compiler|Building Maven Batch Compiler]]
