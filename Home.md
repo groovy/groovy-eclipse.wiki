@@ -69,5 +69,5 @@ Once you have a compatible Eclipse installed, then [![Drag to your running Eclip
 - Source code hosted on [GitHub](https://github.com/groovy/groovy-eclipse)
 - [Groovy-Eclipse development bootstrapping](https://github.com/groovy/groovy-eclipse/blob/master/docs/Getting-Started-with-Groovy-Eclipse-Source-Code.md)
 - Overview of [[Groovy-Eclipse architecture|Groovy Eclipse Architecture]]
-- The [Bamboo CI Server for Groovy-Eclipse](https://build.springsource.org/browse/GRECLIPSE)
+- The [Bamboo CI Server for Groovy-Eclipse](https://build.spring.io/browse/GRECLIPSE)
 - How to [[Build the Maven Batch Compiler|Building Maven Batch Compiler]]
