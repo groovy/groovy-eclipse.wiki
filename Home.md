@@ -1,4 +1,4 @@
-Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http://groovg-lang.org) programming language.
+Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http://groovy-lang.org) programming language.
 
 ## News
 
