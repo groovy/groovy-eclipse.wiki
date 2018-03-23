@@ -9,7 +9,6 @@ Groovy-Eclipse is a set of Eclipse plugins that provide Eclipse support for Groo
 | March 6th, 2018 | [Groovy 2.6.0-alpha-3](http://groovy-lang.org/changelogs/changelog-2.6.0-alpha-3.html) support is available in the latest snapshot builds |
 | March 1st, 2018 | [Groovy 2.4.14](http://groovy-lang.org/changelogs/changelog-2.4.14.html) support is available in the latest snapshot builds |
 | February 26th, 2018   | [Groovy 2.5.0-beta-3](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-3.html) support is available in the latest snapshot builds |
-| February 6th, 2018   | [Groovy 2.5.0-beta-2](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-2.html) support is available in the latest snapshot builds |
 | January 10th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 4.8 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.8 *NOTE:* Photon M6 or better is highly recommended. |
 | January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[Groovy Eclipse 2.9.2 Release Notes]] |
 | November 23rd, 2017 | [Groovy 2.4.13](http://groovy-lang.org/changelogs/changelog-2.4.13.html) support is available in the latest snapshot builds |
