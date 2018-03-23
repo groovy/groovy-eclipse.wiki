@@ -21,28 +21,29 @@ by default.  The Gradle Build File (*.gradle) is added as well so Groovy DSL of
 Gradle scripts can be associated with the Groovy Editor as well.  __Note:__ This
 should not interfere with Buildship (Eclipse Gradle Tooling) functionality.
 
-These and other content types can be viewed and edited at _Window > Preferences
-> General > Content Types > Text_.
+These and other content types can be viewed and edited at _Window > Preferences >
+General > Content Types > Text_.
 
 ### Classpath Container
 A project that has the [Groovy Nature](#project-nature) also requires a reference
 to the Groovy Runtime classes.  This is necessary to satisfy references to core
-classes such as `groovy.lang.GroovyObject` doring compilation and run-time.  The
+classes such as `groovy.lang.GroovyObject` during compilation and execution.  The
 builder/compiler itself will use an internal copy of the Groovy Runtime library.
 
 This requirement can be fulfilled by the Groovy Libraries classpath container.
 It can be added to a Groovy project by right-clicking on it and selecting
 _Groovy > Add Groovy libraries to classpath_ or by using the _Java Build Path_
 panel of the project settings view.  Choose _Add Library..._, select _Groovy Runtime Libraries_,
-click _Next_, proceed through the prompts and lastly click _Apply_.  The Groovy
-Libraries classpath container supports the standard JDT container attributes,
-including Build Access Rules, External Annotations, etc.
+click _Next_, proceed through the prompts and lastly click _Apply_.
 
-Alternatively, Groovy Runtime classes can be supplied using Gradle, Ivy or the
-JDT Referenced Libraries classpath container (aka the _Java Build Path_ panel).
+The Groovy Libraries classpath container supports the standard JDT container 
+attributes, including Build Access Rules, External Annotations, etc.  Alternatively,
+Groovy Runtime classes can be supplied using [Gradle](https://gradle.org/),
+[Ivy](http://ant.apache.org/ivy/) or the JDT Referenced Libraries classpath
+container (aka via the _Java Build Path_ panel).
 
 #### Internal/External Libraries and the Minimal attribute
-By default, GDT will populate the Groovy Libraries with all jars carried by the
+By default, GDT will populate the Groovy Libraries with all jars embedded in the
 runtime bundle (`groovy-all-2.3.11.jar`, `ivy-2.4.0.jar` and `bsf-2.4.0.jar` for
 example), as well as all jars located in the user's `.groovy/lib` directory.
 This can be limited to just the Groovy Runtime jar by setting Minimal attribute
@@ -50,6 +51,7 @@ on the classpath container.  Right-click on Groovy Libraries and choose
 _Properties_.  Then choose _No, only include groovy-all_ for _Should all jars in
 the groovy-eclipse lib folder be included on the classpath?_ and _No_ for _Should
 jars in the ~/.groovy/lib directory be included on the classpath?_
+![Groovy Libraries properties](images/classpath-container-properties.png)
 
 ### Compiler Configuration
 Support for [per-project compiler config](#compiler-config-script) scripts is
