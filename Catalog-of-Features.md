@@ -57,12 +57,39 @@ available.  This allows addition of new "default" imports and much more; see
 http://www.groovy-lang.org/dsls.html#compilation-customizers.
 ![Groovy compiler configuration script](images/2.9.2/compiler-config-script.png)
 
-## Package/Project Explorer Integration
+### Compiler Errors/Warnings
+Due to the tight integration of the GDT and JDT, many of the compiler problems
+that can be indicated for Java code can be indicated for Groovy code as well.
+As always, these are configured at _Window > Preferences > Java > Compiler >
+Errors/Warnings_ or the project-specific _Java Compiler > Errors/Warnings_ page.
+
+## Navigator and Package/Project Explorer Integration
+
 ### Element/Resource Icons
+Thanks to the pre-defined [Content Types](#content-types), Groovy resources have
+their own file icons on the Navigator and Package/Project Explorer views.  There
+is a bug due to the Groovy type being a child of the Java type that causes a few
+Groovy resources to display with Java iconography in the Project Explorer and
+some other views, like Synchronize.
+
+Groovy sources support the Java element member nodes as well; enabled/disabled
+at _Window > Preferences > Java > Appearance > Show members in Package Explorer_.
+![Show members in Package Explorer](images/project-explorer-members.png)
+
 ### Label Decorations
-### Resource Markers
+Java element type label decorations (A, I, E, @, etc.) in the upper-right corner
+of the file icon are supported.  Traits are given the same decoration as an
+interface.
+
+Additional Groovy-specific indications are provided for scripts (circle-slash in
+lower-left corner) and build path issue (red exclamation in lower-left).  Other
+decorations like source control indication are also supported.
+
+These can be enabled/disabled at _Window > Preferences > General > Appearance >
+Label Decorations_ by setting _Java Type Indicator_ and _Groovy Source File_.
 
 ## Creation Wizards
+
 ### New Groovy Project
 ### New Groovy Class
 ### New Groovy Test Case
@@ -74,6 +101,9 @@ http://www.groovy-lang.org/dsls.html#compilation-customizers.
 ## Groovy Editor
 
 ### Syntax Coloring/Semantic Highlighting
+underline for dynamic/unknown reference
+
+### Problem/Task Indicators
 
 ### Code Folding
 The Groovy Editor supports the same structure folding support as the Java Editor
@@ -115,6 +145,8 @@ be removed automatically on save.
 ### JUnit View monospace font
 
 ## Searching
+### Call Hierarchy
+### Type Hierarchy
 
 ## Refactoring
 
