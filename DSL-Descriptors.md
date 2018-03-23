@@ -8,11 +8,11 @@ As an example, Joachim Baumann describes [how to implement a simple DSL for work
 
 This is a simple and expressive DSL, but when you type this into a Groovy Editor in Groovy-Eclipse:
 
-![Underlines screenshot](https://github.com/groovy/groovy-eclipse/wiki/images/underlines.png)
+![Underlines screenshot](images/underlines.png)
 
 You see underlines and no hovers. Using a DSLD, it is possible teach the editor some of the semantics behind these custom DSLs. It is also possible to provide documentation hovers:
 
-![No underlines screenshot](https://github.com/groovy/groovy-eclipse/wiki/images/no_underline_with_hover.png)
+![No underlines screenshot](images/no_underline_with_hover.png)
 
 This document will describe how to extend Groovy-Eclipse through DSLDs.
 
@@ -84,7 +84,7 @@ There is a new isDeprecated argument available to method, property, and delegate
 
 To create a DSLD file inside of Eclipse, go to File -> New -> Groovy DSL Descriptor.
 
-![DSLD Wizard](https://github.com/groovy/groovy-eclipse/wiki/images/DSLD_wizard.png)
+![Groovy Wizards](images/wizards.png)
 
 Choose a location if a suitable one has not been selected by default. In order to get content assist and hover support for your DSLD, it is recommended to choose a location inside of a source folder, but this is not required.
 
@@ -92,7 +92,7 @@ Groovy-Eclipse's DSL support will process all DSLD files that are in the project
 
 To see what scripts are currently available for each project, you can go to Preferences -> Groovy -> DSLD. Here, you can see a list of all projects and their DSLDs:
 
-![DSLD Preferences page](https://github.com/groovy/groovy-eclipse/wiki/images/preferences_page.png)
+![DSLD Preferences page](images/preferences_page.png)
 
 Each file can be disabled by deselecting it from the tree viewer. Also, the set of DSLD files can be refreshed (i.e., the current set of files are dropped and the entire workspace is searched again for DSLD files) and all scripts can be recompiled from this page using the buttons on the right. In the normal workflow, these last two options should not be necessary to use, but if you are seeing problems with your DSLDs, then you may want to try use them.
 

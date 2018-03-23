@@ -37,10 +37,11 @@ panel of the project settings view.  Choose _Add Library..._, select _Groovy Run
 click _Next_, proceed through the prompts and lastly click _Apply_.
 ![Groovy Libraries container](images/classpath-container-libraries.png)
 
-The Groovy Libraries classpath container supports the standard JDT container 
-attributes, including Build Access Rules, External Annotations, etc.  Alternatively,
-Groovy Runtime classes can be supplied using [Gradle](https://gradle.org/),
-[Maven](https://maven.apache.org/), [Ivy](http://ant.apache.org/ivy/) or the JDT
+The Groovy Libraries classpath container provides linked sources/javadoc for the
+internal libraries and supports the standard JDT container attributes, including
+Build Access Rules, External Annotations, etc.  Alternatively, Groovy Runtime
+classes can be supplied using [Gradle](https://gradle.org),
+[Maven](https://maven.apache.org), [Ivy](http://ant.apache.org/ivy) or the JDT
 Referenced Libraries classpath container (aka via the _Java Build Path_ panel).
 
 #### Internal/External Libraries and the Minimal attribute
@@ -91,6 +92,8 @@ These can be enabled/disabled at _Window > Preferences > General > Appearance >
 Label Decorations_ by setting _Java Type Indicator_ and _Groovy Source File_.
 
 ## Creation Wizards
+
+![Groovy Wizards](images/wizards.png)
 
 ### New Groovy Project
 ### New Groovy Class
