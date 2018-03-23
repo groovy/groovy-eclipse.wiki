@@ -1,0 +1,158 @@
+The Groovy Development Tools (GDT) aim to provide many of the same features and
+conveniences offered by the Java Development Tools (JDT).  In most respects, GDT
+should be seen as an extension of JDT, much like Groovy is an extention of Java.
+
+## Java Builder Integration
+
+### Project Nature
+An existing Java Project can gain Groovy support simply by adding the Groovy
+Nature.  This can be done by right-clicking on the project and selecting
+_Configure > Convert to Groovy Project_ or by adding the nature using the new
+_Project Natures_ panel of the project settings view.  From this point on, when
+Java sources are built, the Java Builder will also process Groovy sources it
+finds in the project's source folders.  Groovy and Java sources may be inter-
+mixed within a source folder or Java package.
+
+### Content Types
+GDT adds extensions to the Java Source File (*.java) content type.  The Groovy
+Source File (*.groovy, etc.) content type is seen as both Groovy and Java (for
+Java Builder integration) and will open in the [Groovy Editor](#groovy-editor)
+by default.  The Gradle Build File (*.gradle) is added as well so Groovy DSL of
+Gradle scripts can be associated with the Groovy Editor as well.  __Note:__ This
+should not interfere with Buildship (Eclipse Gradle Tooling) functionality.
+
+These and other content types can be viewed and edited at _Window > Preferences
+> General > Content Types > Text_.
+
+### Classpath Container
+A project that has the [Groovy Nature](#project-nature) also requires a reference
+to the Groovy Runtime classes.  This is necessary to satisfy references to core
+classes such as `groovy.lang.GroovyObject` doring compilation and run-time.  The
+builder/compiler itself will use an internal copy of the Groovy Runtime library.
+
+This requirement can be fulfilled by the Groovy Libraries classpath container.
+It can be added to a Groovy project by right-clicking on it and selecting
+_Groovy > Add Groovy libraries to classpath_ or by using the _Java Build Path_
+panel of the project settings view.  Choose _Add Library..._, select _Groovy Runtime Libraries_,
+click _Next_, proceed through the prompts and lastly click _Apply_.  The Groovy
+Libraries classpath container supports the standard JDT container attributes,
+including Build Access Rules, External Annotations, etc.
+
+Alternatively, Groovy Runtime classes can be supplied using Gradle, Ivy or the
+JDT Referenced Libraries classpath container (aka the _Java Build Path_ panel).
+
+#### Internal/External Libraries and the Minimal attribute
+By default, GDT will populate the Groovy Libraries with all jars carried by the
+runtime bundle (`groovy-all-2.3.11.jar`, `ivy-2.4.0.jar` and `bsf-2.4.0.jar` for
+example), as well as all jars located in the user's `.groovy/lib` directory.
+This can be limited to just the Groovy Runtime jar by setting Minimal attribute
+on the classpath container.  Right-click on Groovy Libraries and choose
+_Properties_.  Then choose _No, only include groovy-all_ for _Should all jars in
+the groovy-eclipse lib folder be included on the classpath?_ and _No_ for _Should
+jars in the ~/.groovy/lib directory be included on the classpath?_
+
+### Compiler Configuration
+Support for [per-project compiler config](#compiler-config-script) scripts is
+available.  This allows addition of new "default" imports and much more; see
+http://www.groovy-lang.org/dsls.html#compilation-customizers.
+![Groovy compiler configuration script](images/2.9.2/compiler-config-script.png)
+
+## Package/Project Explorer Integration
+### Element/Resource Icons
+### Label Decorations
+### Resource Markers
+
+## Creation Wizards
+### New Groovy Project
+### New Groovy Class
+### New Groovy Test Case
+- JUnit 3
+- JUnit 4
+- JUnit 5
+### New Groovy DSL Descriptor
+
+## Groovy Editor
+
+### Syntax Coloring/Semantic Highlighting
+
+### Code Folding
+The Groovy Editor supports the same structure folding support as the Java Editor
+(methods, Javadoc comments, etc.) plus the following Groovy-specific additions:
+- multi-line closures
+- static initializers
+- top-level multi-line comments in scripts
+
+![Folding of closures and initializers](images/2.9.2/folding-example1.png)
+
+![Folding of script comments and members](images/2.9.2/folding-example2.png)
+
+### Context Menu additions
+
+### Code Formatter
+
+### Code Browsing
+ Javadoc Hover
+ Navigation
+
+### Content Assist
+#### Templates
+
+### Quick Fix and Assist
+
+### Save Actions
+The Groovy Editor supports some of the same on-save actions as the Java Editor,
+including:
+- Format Source
+- Organize Imports
+- Remove Trailing Whitespaces
+In addition, it adds one Groovy-specific on-save action:
+#### Remove Unnecessary Semicolons
+Semi-colons that are not required for the correct parsing of a Groovy source can
+be removed automatically on save.
+
+## Debugging
+### Stack Frame low-lighting
+### JUnit View monospace font
+
+## Searching
+
+## Refactoring
+
+## Type Checking
+
+## Outline enhancements
+- Grapes
+- Script members
+![Outline view of script grapes and members](images/2.9.2/outline-grapes.png)
+
+## Run As
+### Groovy Console
+### Groovy Script
+### Groovy Shell
+
+## AST View
+
+## Event Console
+
+## DSL support
+### Plugin DSLDs
+### Global DSLDs
+
+## Project Preferences
+![Groovy compiler project preferences](images/2.9.2/compiler-project-prefs.png)]
+### Compiler Version
+### Compiler Config Script
+### Script Filters
+
+## Workspace Preferences
+
+## Ant Integration
+
+## Maven Integration
+
+## Command-Line Integration
+### batch compiler
+
+## System Properties that control Greclipse
+### Non-locking class loader
+### greclipse.globalTransformsInReconcile
