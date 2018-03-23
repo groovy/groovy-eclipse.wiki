@@ -14,10 +14,10 @@ finds in the project's source folders.  Groovy and Java sources may be inter-
 mixed within a source folder or Java package.
 
 ### Content Types
-GDT adds extensions to the Java Source File (*.java) content type.  The Groovy
-Source File (*.groovy, etc.) content type is seen as both Groovy and Java (for
+GDT adds extensions to the Java Source File (`*.java`) content type.  The Groovy
+Source File (`*.groovy`, etc.) content type is seen as both Groovy and Java (for
 Java Builder integration) and will open in the [Groovy Editor](#groovy-editor)
-by default.  The Gradle Build File (*.gradle) is added as well so Groovy DSL of
+by default.  The Gradle Build File (`*.gradle`) is added as well so Groovy DSL of
 Gradle scripts can be associated with the Groovy Editor as well.  __Note:__ This
 should not interfere with Buildship (Eclipse Gradle Tooling) functionality.
 
@@ -39,18 +39,16 @@ click _Next_, proceed through the prompts and lastly click _Apply_.
 The Groovy Libraries classpath container supports the standard JDT container 
 attributes, including Build Access Rules, External Annotations, etc.  Alternatively,
 Groovy Runtime classes can be supplied using [Gradle](https://gradle.org/),
-[Ivy](http://ant.apache.org/ivy/) or the JDT Referenced Libraries classpath
-container (aka via the _Java Build Path_ panel).
+[Maven](https://maven.apache.org/), [Ivy](http://ant.apache.org/ivy/) or the JDT
+Referenced Libraries classpath container (aka via the _Java Build Path_ panel).
 
 #### Internal/External Libraries and the Minimal attribute
 By default, GDT will populate the Groovy Libraries with all jars embedded in the
-runtime bundle (`groovy-all-2.3.11.jar`, `ivy-2.4.0.jar` and `bsf-2.4.0.jar` for
-example), as well as all jars located in the user's `.groovy/lib` directory.
-This can be limited to just the Groovy Runtime jar by setting Minimal attribute
-on the classpath container.  Right-click on Groovy Libraries and choose
-_Properties_.  Then choose _No, only include groovy-all_ for _Should all jars in
-the groovy-eclipse lib folder be included on the classpath?_ and _No_ for _Should
-jars in the ~/.groovy/lib directory be included on the classpath?_
+runtime bundle (`groovy-all-2.3.11.jar`, `servlet-api-2.4.jar`, `ivy-2.4.0.jar`
+and `bsf-2.4.0.jar` for example), as well as all jars located in the user's 
+`.groovy/lib` directory.  This can be limited to just the Groovy Runtime jar by
+setting attributes on the classpath container.  Right-click on Groovy Libraries
+and choose _Properties_ to see the following options:
 ![Groovy Libraries properties](images/classpath-container-properties.png)
 
 ### Compiler Configuration
@@ -125,6 +123,7 @@ be removed automatically on save.
 ## Outline enhancements
 - Grapes
 - Script members
+
 ![Outline view of script grapes and members](images/2.9.2/outline-grapes.png)
 
 ## Run As
@@ -141,7 +140,7 @@ be removed automatically on save.
 ### Global DSLDs
 
 ## Project Preferences
-![Groovy compiler project preferences](images/2.9.2/compiler-project-prefs.png)]
+![Groovy compiler project preferences](images/2.9.2/compiler-project-prefs.png)
 ### Compiler Version
 ### Compiler Config Script
 ### Script Filters
@@ -156,5 +155,12 @@ be removed automatically on save.
 ### batch compiler
 
 ## System Properties that control Greclipse
-### Non-locking class loader
-### greclipse.globalTransformsInReconcile
+- Non-locking class loader
+- earlyTransforms
+- greclipse.doInnerResolve
+- greclipse.dsld.disabled
+- greclipse.globalTransformsInReconcile
+- greclipse.includeServletInClasspathContainer
+- greclipse.nonlocking
+- groovy.antlr4
+- groovy.eclipse.model.purge
