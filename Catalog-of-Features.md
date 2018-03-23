@@ -2,6 +2,7 @@ The Groovy Development Tools (GDT) aim to provide many of the same features and
 conveniences offered by the Java Development Tools (JDT).  In most respects, GDT
 should be seen as an extension of JDT, much like Groovy is an extention of Java.
 
+
 ## Java Builder Integration
 
 ### Project Nature
@@ -65,6 +66,7 @@ that can be indicated for Java code can be indicated for Groovy code as well.
 As always, these are configured at _Window > Preferences > Java > Compiler >
 Errors/Warnings_ or the project-specific _Java Compiler > Errors/Warnings_ page.
 
+
 ## Navigator and Package/Project Explorer Integration
 
 ### Element/Resource Icons
@@ -91,6 +93,15 @@ decorations like source control indication are also supported.
 These can be enabled/disabled at _Window > Preferences > General > Appearance >
 Label Decorations_ by setting _Java Type Indicator_ and _Groovy Source File_.
 
+### Conversion Commands
+
+To enable a simple Java <=> Groovy transition, GDT adds interface commands for
+automatically converting a Java source to/from a Groovy one.  Right-click on any
+Java source and select _Groovy > Convert file extension to Groovy_ (Alt-J, G).
+To go back to Java, right-click on any Groovy source and select _Groovy > Convert
+file extension to Java_ (Alt-G, J).
+
+
 ## Creation Wizards
 
 ![Groovy Wizards](images/wizards.png)
@@ -102,6 +113,7 @@ Label Decorations_ by setting _Java Type Indicator_ and _Groovy Source File_.
 - JUnit 4
 - JUnit 5
 ### New Groovy DSL Descriptor
+
 
 ## Groovy Editor
 
@@ -145,17 +157,22 @@ In addition, it adds one Groovy-specific on-save action:
 Semi-colons that are not required for the correct parsing of a Groovy source can
 be removed automatically on save.
 
+
 ## Debugging
 ### Stack Frame low-lighting
 ### JUnit View monospace font
+
 
 ## Searching
 ### Call Hierarchy
 ### Type Hierarchy
 
+
 ## Refactoring
 
+
 ## Type Checking
+
 
 ## Outline enhancements
 - Grapes
@@ -163,18 +180,23 @@ be removed automatically on save.
 
 ![Outline view of script grapes and members](images/2.9.2/outline-grapes.png)
 
+
 ## Run As
 ### Groovy Console
 ### Groovy Script
 ### Groovy Shell
 
+
 ## AST View
 
+
 ## Event Console
+
 
 ## DSL support
 ### Plugin DSLDs
 ### Global DSLDs
+
 
 ## Project Preferences
 ![Groovy compiler project preferences](images/2.9.2/compiler-project-prefs.png)
@@ -182,14 +204,19 @@ be removed automatically on save.
 ### Compiler Config Script
 ### Script Filters
 
+
 ## Workspace Preferences
+
 
 ## Ant Integration
 
+
 ## Maven Integration
+
 
 ## Command-Line Integration
 ### batch compiler
+
 
 ## System Properties that control Greclipse
 - Non-locking class loader
