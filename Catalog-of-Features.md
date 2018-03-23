@@ -35,6 +35,7 @@ It can be added to a Groovy project by right-clicking on it and selecting
 _Groovy > Add Groovy libraries to classpath_ or by using the _Java Build Path_
 panel of the project settings view.  Choose _Add Library..._, select _Groovy Runtime Libraries_,
 click _Next_, proceed through the prompts and lastly click _Apply_.
+![Groovy Libraries container](images/classpath-container-libraries.png)
 
 The Groovy Libraries classpath container supports the standard JDT container 
 attributes, including Build Access Rules, External Annotations, etc.  Alternatively,
