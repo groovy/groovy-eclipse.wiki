@@ -228,7 +228,14 @@ be removed automatically on save.
 
 
 ## Workspace Preferences
-
+![Root preferences page](images/preferences-groovy.png)
+<!-- TODO: Compiler -->
+![Debugger preferences page](images/preferences-debugger.png)
+<!-- TODO: Editor -->
+![Content Assist preferences page](images/preferences-content-assist.png)
+![Groovy Formatter preferences page](images/preferences-formatter.png)
+![Groovy Templates preferences page](images/preferences-groovy-templates.png)
+<!-- TODO: Save Actions -->
 
 ## Ant Integration
 
