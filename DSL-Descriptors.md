@@ -16,7 +16,7 @@ You see underlines and no hovers. Using a DSLD, it is possible teach the editor 
 
 ![No underlines screenshot](images/no_underline_with_hover.png)
 
-This document will describe how to extend Groovy-Eclipse through DSLDs.
+This document will describe how to extend Groovy-Eclipse through DSLDs.  __Note:__ Larger examples can be found at [DSLD Examples](https://github.com/groovy/groovy-eclipse/tree/master/base/org.codehaus.groovy25/plugin_dsld_support/dsld) and [Writing Groovy DSL descriptors (DSLD) for Eclipse](http://en.appsatori.eu/2011/05/writing-groovy-dsl-descriptors-dsld-for.html).
 
 
 # New Features in Groovy-Eclipse 2.5.2
@@ -1226,5 +1226,3 @@ Since DSLDs are running in the same process as your current Eclipse is, there is
 I think you get the point. We give you the power and you must decide what to do with it. Just like many parts of the Groovy eco-system, the DSLD language gives you all the rope you need to hang yourself.
 
 In the future, it is likely that DSLDs will be executed in the context of a security manager to prevent these kinds of problems.
-
-Some larger examples can be found at [DSLD Examples](https://github.com/groovy/groovy-eclipse/tree/master/org.codehaus.groovy25/plugin_dsld_support/dsld) and [Writing Groovy DSL descriptors (DSLD) for Eclipse](http://en.appsatori.eu/2011/05/writing-groovy-dsl-descriptors-dsld-for.html).

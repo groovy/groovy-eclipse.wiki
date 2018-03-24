@@ -213,6 +213,9 @@ be removed automatically on save.
 
 
 ## DSL support
+![DSLD Preferences page](images/preferences-dsld.png)
+### Inferencing Suggestions
+![DSLD Preferences page](images/preferences-xdsl.png)
 ### Plugin DSLDs
 ### Global DSLDs
 
