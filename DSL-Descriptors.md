@@ -4,7 +4,9 @@ The Groovy language is an excellent platform for the easy creation of domain spe
 
 As an example, Joachim Baumann describes [how to implement a simple DSL for working with distances](http://joesgroovyblog.blogspot.com/2007/09/and-miles-to-go-before-i-sleep.html). Using this DSL, you can write things like this to calculate the total distance travelled:
 
-> 3.m + 2.yd + 2.mi - 1.km
+```groovy
+3.m + 2.yd + 2.mi - 1.km
+```
 
 This is a simple and expressive DSL, but when you type this into a Groovy Editor in Groovy-Eclipse:
 
@@ -96,6 +98,7 @@ It is now possible to mark contributions as deprecated. In the UI, these contrib
 
 There is a new `isDeprecated` argument available to method, property, and delegatesTo contributions.
 
+
 # The infrastructure
 
 To create a DSLD file inside of Eclipse, go to File -> New -> Groovy DSL Descriptor.
@@ -108,7 +111,7 @@ Groovy-Eclipse's DSL support will process all DSLD files that are in the project
 
 To see what scripts are currently available for each project, you can go to Preferences -> Groovy -> DSLD. Here, you can see a list of all projects and their DSLDs:
 
-![DSLD Preferences page](images/preferences_page.png)
+![DSLD Preferences page](images/preferences-dsld.png)
 
 Each file can be disabled by deselecting it from the tree viewer. Also, the set of DSLD files can be refreshed (i.e., the current set of files are dropped and the entire workspace is searched again for DSLD files) and all scripts can be recompiled from this page using the buttons on the right. In the normal workflow, these last two options should not be necessary to use, but if you are seeing problems with your DSLDs, then you may want to try use them.
 
@@ -116,13 +119,13 @@ For development work on DSLDs themselves, it is strongly recommended that you pl
 
 Lastly, when doing DSLD work, it is recommended that you open up both the Groovy Event Trace Console and the Eclipse Error Log. If there are syntax errors or other kinds of problems with your script, they will be printed to the Groovy Event Trace Console. If there are problems with the DSL infrastructure itself, there will be entries in the error log (these exceptions are likely bugs in Groovy-Eclipse and should be reported to the mailing list or in the issue tracker).
 
-# Reminder
+## Reminder
 
 When doing DSLD work, it is recommended that you place your DSLDs in a source folder. Also, you will benefit by opening up both the Groovy Event Trace console and the Eclipse Error Log view. You may note that these .dsld files will be decorated with a small slashed circle. This comes from the *Groovy Script Folders* setting in *Window > Preferences > Groovy Compiler* and is perfectly fine.
 
 However, when consuming existing DSLDs, they do not need to be in a source folder. They can be in any folder in the project. Alternatively, DSLDs can live in jars or class folders in the `dsld` package. If this jar or class folder is on the classpath project, then these DSLDs will be used by the project (but only if they are in the `dsld` package).
 
-# An Overview
+## An Overview
 
 The DSLD language is an aspect-oriented domain specific language. The main components of a DSLD script are:
 
@@ -1224,4 +1227,4 @@ I think you get the point. We give you the power and you must decide what to do 
 
 In the future, it is likely that DSLDs will be executed in the context of a security manager to prevent these kinds of problems.
 
-Some larger examples can be found at [[DSLD Examples]].
+Some larger examples can be found at [DSLD Examples](https://github.com/groovy/groovy-eclipse/tree/master/org.codehaus.groovy25/plugin_dsld_support/dsld) and [Writing Groovy DSL descriptors (DSLD) for Eclipse](http://en.appsatori.eu/2011/05/writing-groovy-dsl-descriptors-dsld-for.html).
