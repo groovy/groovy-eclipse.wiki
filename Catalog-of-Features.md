@@ -103,16 +103,23 @@ file extension to Java_ (Alt-G, J).
 
 
 ## Creation Wizards
-
 ![Groovy Wizards](images/wizards.png)
 
 ### New Groovy Project
+![New Groovy Project wizard](images/wizard-new-groovy-project.png)
+
 ### New Groovy Class
+![New Groovy Class wizard](images/wizard-new-groovy-type.png)
+
 ### New Groovy Test Case
 - JUnit 3
 - JUnit 4
 - JUnit 5
+
+![New Groovy Test wizard](images/wizard-new-groovy-test.png)
+
 ### New Groovy DSL Descriptor
+![New Groovy DSLD wizard](images/wizard-new-groovy-dsld.png)
 
 
 ## Groovy Editor
@@ -204,6 +211,7 @@ be removed automatically on save.
 ### Groovy Console
 ### Groovy Script
 ### Groovy Shell
+![Groovy Shell](https://user-images.githubusercontent.com/18193802/28218914-b36794de-687f-11e7-99ea-faa06f9af727.png)
 
 
 ## AST View
@@ -233,9 +241,9 @@ be removed automatically on save.
 ![Debugger preferences page](images/preferences-debugger.png)
 <!-- TODO: Editor -->
 ![Content Assist preferences page](images/preferences-content-assist.png)
-![Groovy Formatter preferences page](images/preferences-formatter.png)
+![Formatter preferences page](images/preferences-formatter.png)
 ![Groovy Templates preferences page](images/preferences-groovy-templates.png)
-<!-- TODO: Save Actions -->
+![Save Actions preferences page](images/preferences-save-actions.png)
 
 ## Ant Integration
 
@@ -248,12 +256,12 @@ be removed automatically on save.
 
 
 ## System Properties that control Greclipse
-- Non-locking class loader
-- earlyTransforms
-- greclipse.doInnerResolve
-- greclipse.dsld.disabled
-- greclipse.globalTransformsInReconcile
-- greclipse.includeServletInClasspathContainer
-- greclipse.nonlocking
-- groovy.antlr4
-- groovy.eclipse.model.purge
+- Non-locking class loader (aka `greclipse.nonlocking`)
+- AST Transform class loader (`groovy.properties` file in root of project)
+- `earlyTransforms`
+- `greclipse.doInnerResolve`
+- `greclipse.dsld.disabled`
+- `greclipse.globalTransformsInReconcile`
+- `greclipse.includeServletInClasspathContainer`
+- `groovy.antlr4`
+- `groovy.eclipse.model.purge`
