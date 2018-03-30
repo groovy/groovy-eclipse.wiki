@@ -257,7 +257,6 @@ be removed automatically on save.
 
 ## System Properties that control Greclipse
 - Non-locking class loader (aka `greclipse.nonlocking`)
-- AST Transform class loader (`groovy.properties` file in root of project)
 - `earlyTransforms`
 - `greclipse.doInnerResolve`
 - `greclipse.dsld.disabled`
