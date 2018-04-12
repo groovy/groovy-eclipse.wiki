@@ -4,6 +4,9 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 | Date                | News |
 |---------------------|------|
+| April 9th, 2018     | `groovy-eclipse-compiler` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-compiler)  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion) |
+| April 9th, 2018     | [Groovy 2.5.0-rc-1](http://groovy-lang.org/changelogs/changelog-2.5.0-rc-1.html) support is available in the latest snapshot builds |
+| March 27th, 2018    | [Groovy 2.4.15](http://groovy-lang.org/changelogs/changelog-2.4.15.html) support is available in the latest snapshot builds |
 | March 6th, 2018     | [Groovy 2.6.0-alpha-3](http://groovy-lang.org/changelogs/changelog-2.6.0-alpha-3.html) support is available in the latest snapshot builds |
 | March 1st, 2018     | [Groovy 2.4.14](http://groovy-lang.org/changelogs/changelog-2.4.14.html) support is available in the latest snapshot builds |
 | February 26th, 2018 | [Groovy 2.5.0-beta-3](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-3.html) support is available in the latest snapshot builds |
@@ -11,9 +14,7 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 | January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[2.9.2 Release Notes]] |
 | November 23rd, 2017 | [Groovy 2.4.13](http://groovy-lang.org/changelogs/changelog-2.4.13.html) support is available in the latest snapshot builds |
 | October 6th, 2017   | [Groovy 2.5.0-beta-2](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-2.html) support is available in the latest snapshot builds |
-| August 10th, 2017   | Thanks to the Groovy core team, `groovy-eclipse-batch` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-batch).  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion) <br> Publication to Maven Central _coming soon_! |
-| June 24th, 2017     | [Groovy 2.4.12](http://groovy-lang.org/changelogs/changelog-2.4.12.html) support is available in the latest snapshot builds |
-| June 6th, 2017      | [Groovy 2.5.0-beta-1](http://groovy-lang.org/changelogs/changelog-2.5.0-beta-1.html) support is available in the latest snapshot builds |
+| August 10th, 2017   | Thanks to the Groovy core team, `groovy-eclipse-batch` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-batch)  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion) |
 
 ## Releases
 
