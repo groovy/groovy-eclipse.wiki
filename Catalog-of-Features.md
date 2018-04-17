@@ -11,8 +11,8 @@ Nature.  This can be done by right-clicking on the project and selecting
 _Configure > Convert to Groovy Project_ or by adding the nature using the new
 _Project Natures_ panel of the project settings view.  From this point on, when
 Java sources are built, the Java Builder will also process Groovy sources it
-finds in the project's source folders.  Groovy and Java sources may be inter-
-mixed within a source folder or Java package.
+finds in the project's source folders.  Groovy and Java sources may be inter-mixed
+within a source folder or Java package.
 
 ### Content Types
 GDT adds extensions to the Java Source File (\*.java) content type.  The Groovy
@@ -178,6 +178,7 @@ including:
 - Format Source
 - Organize Imports
 - Remove Trailing Whitespaces
+
 In addition, it adds one Groovy-specific on-save action:
 #### Remove Unnecessary Semicolons
 Semi-colons that are not required for the correct parsing of a Groovy source can
