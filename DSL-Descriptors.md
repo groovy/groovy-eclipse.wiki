@@ -1044,6 +1044,16 @@ Parameter names may include whitespace and special characters as long as the par
 method name : "meth", params : ["... values", String]
 ```
 
+### `params`
+
+returns parameter types for a given `MethodNode` or `ConstructorNode`
+
+```groovy
+for (ConstructorNode ctor : type.declaredConstructors.findAll { !it.isPrivate() }) {
+  method name: name, params: params(ctor), type: type, declaringType: type, isStatic: true
+}
+```
+
 ### `delegatesTo`
 	
 adds all of the public methods in the delegated type to the current type. For example:
