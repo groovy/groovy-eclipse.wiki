@@ -726,7 +726,7 @@ Matches within a variable assignment.
 
 #### Pointcut Arguments
 
-A filtering pointcut or a string specifying the variable name to match on.
+None (to match all) or a string/pattern specifying the accepted assigned variable name(s) or a filtering pointcut.
 
 #### Evaluation arguments
 
@@ -734,7 +734,7 @@ This pointcut is top-level only.
 
 #### Return values
 
-An ordered collection of BinaryExpressions corresponding to the lexically closest assignment expression. For example:
+The BinaryExpression corresponding to the lexically closest variable assignment. For example:
 
 ```groovy
 def constraints = {
@@ -752,6 +752,15 @@ Here is a pointcut describing when inside of a `Newify`-transformed assignment:
 
 ```groovy
 assignedVariable(annos: annotatedBy(Newify))
+```
+
+A simple contribution that matches within all assignment expressions:
+
+```groovy
+contribute(bind(exprs: assignedVariable())) {
+  Variable var = exprs[0].leftExpression
+  ...
+}
 ```
 
 ## Structural pointcuts
