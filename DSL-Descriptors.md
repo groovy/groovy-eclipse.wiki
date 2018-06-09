@@ -720,6 +720,40 @@ Here is a pointcut describing when inside of a `SwingBuilder` closure:
 enclosingClosure() & enclosingCallDeclaringType("groovy.swing.SwingBuilder") & enclosingCallName("edt")
 ```
 
+### `assignedVariable`
+
+Matches within a variable assignment.
+
+#### Pointcut Arguments
+
+A filtering pointcut or a string specifying the variable name to match on.
+
+#### Evaluation arguments
+
+This pointcut is top-level only.
+
+#### Return values
+
+An ordered collection of BinaryExpressions corresponding to the lexically closest assignment expression. For example:
+
+```groovy
+def constraints = {
+  tryThis {
+    print "Me"
+  }
+}
+```
+
+In the previous code snippet, when inferring on the print method call, `assignedVaribale` would return the expression `def constraints = ...`.
+
+#### Example
+
+Here is a pointcut describing when inside of a `Newify`-transformed assignment:
+
+```groovy
+assignedVariable(annos: annotatedBy(Newify))
+```
+
 ## Structural pointcuts
 
 These are pointcuts that depend on the structure and naming conventions of the file system.
