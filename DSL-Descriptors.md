@@ -616,17 +616,17 @@ This pointcut is top-level only.
 
 The method call expression as a Groovy AST node.
 
-####Example
+#### Example
 
 Matches when the enclosing method call is named "myMethod" and the declaring type is Bar and the call has a named argument of either "first" or "second":
 
 ```groovy
-enclosingCall(name("myMethod") & declaringType("com.foo.Bar") & (hasArgument("first") | hasArgument("second")))
+enclosingCall(name('myMethod') & declaringType('com.foo.Bar') & (hasArgument('first') | hasArgument('second')))
 ```
 
 ### `hasArgument`
 
-Matches on an argument to the enclosing method call or the enclosing method declaration. Note that for method calls, this pointcut is only applicable on named arguments. Also, when this pointcut is used in a method declaration, the `value` inner pointcut cannot be used.
+Matches on an argument to the enclosing method call or the enclosing method declaration. Note that when this pointcut is used to match against a method declaration, the `value` inner pointcut cannot be used.
 
 #### Pointcut Arguments
 
@@ -638,20 +638,20 @@ This pointcut must be used inside of `enclosingCall` or `enclosingMethod`.
 
 #### Return values
 
-The value of a named argument if matching on a named argument in a method call, otherwise the name of the parameter if matching on a method declaration.
+The value of a named argument if matching on a named argument in a method call, the variable expression if matching on a positional argument in a method call, otherwise the parameter if matching on a method declaration.
 
 #### Example
 
-Matches when the enclosing method call is named "myMethod" and the declaring type is Bar and the call has a named argument of first whose type is String. Additionally, binds val to a the value of the named argument.
+Matches when the enclosing method call is named "myMethod" and the declaring type is "com.foo.Bar" and the call has a named argument of "first" whose type is "java.lang.String". Additionally, binds `vals` to a collection containing the value of the named argument.
 
 ```groovy
-enclosingCall(name("myMethod") & declaringType("com.foo.Bar") & (hasArgument(name("first") & type(String) & bind( val : value()))))
+enclosingCall(name('myMethod') & declaringType('com.foo.Bar') & hasArgument(name('first') & type(String) & bind(vals: value())))
 ```
 
-Matches when the enclosing method declaration is named "myMethod" and the declaring type is Bar and the call has a named argument of first whose type is String. Note that here, the value pointcut is not applicable since there is no value to match on.
+Matches when the enclosing method declaration is named "myMethod" and the declaring type is "com.foo.Bar" and the call has a named argument of "first" whose type is "java.lang.String". Note that here, the `value` pointcut is not applicable since there is no value to match on.
 
 ```groovy
-enclosingCall(name("myMethod") & declaringType("com.foo.Bar") & (hasArgument(name("first") & type(String))))
+enclosingCall(name('myMethod') & declaringType('com.foo.Bar') & hasArgument(name('first') & type(String)))
 ```
 
 ### `enclosingCallName/enclosingCallDeclaringType`
