@@ -564,10 +564,10 @@ Matches when inferring inside of a script named "pack.MyScript":
 enclosingScript('pack.MyScript')
 ```
 
-Matches when inferring inside of a class that has a `@Singleton` annotation
+Matches when inferring inside of a class that has a `@Singleton` annotation:
 
 ```groovy
-enclosingScript(annotatedBy(Singleton))
+enclosingClass(annotatedBy(Singleton))
 ```
 
 ### `enclosingField/enclosingMethod`
