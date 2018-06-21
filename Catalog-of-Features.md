@@ -127,7 +127,7 @@ There is no separate wizard for creating an interface, annotation, etc. like Jav
 ![New Groovy Test wizard](images/wizard-new-groovy-test.png)
 
 ### New Groovy DSL Descriptor
-See [DSL Descriptors](../DSL-Descriptors#the-infrastructure)
+See [DSL Descriptors](DSL-Descriptors#the-infrastructure)
 
 ![New Groovy DSLD wizard](images/wizard-new-groovy-dsld.png)
 
