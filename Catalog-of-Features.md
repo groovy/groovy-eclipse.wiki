@@ -117,7 +117,7 @@ The new class wizard accelerates the creation of Groovy types and scripts.  Simi
 
 ![New Groovy Class wizard](images/wizard-new-groovy-type.png)
 
-There is no separate wizard for creating an interface, annotation, etc. like Java provides.  At the moment, after creating a new class, you need to manually replace `class` with `interface`, `@interface` or `trait`.  And for a script you need to delete the class stub that is created.  The wizard may be enhanced in a future version to allow selection similar to how the New Groovy Test case has choices for JUnit target across the top.
+There is no separate wizard for creating an interface, annotation, etc. like Java provides.  At the moment, after creating a new class, you need to manually replace `class` with `trait`, `interface` or `@interface`.  And for a script you need to delete the class stub that is created.  The wizard may be enhanced in a future version to allow selection similar to how the New Groovy Test case has choices for JUnit target across the top.
 
 ### New Groovy Test Case
 - JUnit 3
