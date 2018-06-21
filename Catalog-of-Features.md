@@ -272,4 +272,3 @@ be removed automatically on save.
 - `greclipse.globalTransformsInReconcile`
 - `greclipse.includeServletInClasspathContainer`
 - `groovy.antlr4`
-- `groovy.eclipse.model.purge`
