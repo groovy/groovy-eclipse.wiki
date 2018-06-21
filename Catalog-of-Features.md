@@ -103,12 +103,18 @@ file extension to Java_ (Alt-G, J).
 
 
 ## Creation Wizards
+GDT provides wizards for quick creation of Groovy projects, classes, traits, interfaces, annotations, DSL descriptors and JUnit tests.  They can be accessed from the main menu under _File > New_ menu, the toolbar -- usually the leftmost button -- or the context menu of the Navigator, Package Explorer, Project Explorer and other views.
+
 ![Groovy Wizards](images/wizards.png)
 
 ### New Groovy Project
+The new project wizard accelerates the creation of a Groovy/Java project.  Similar to the New Java Project wizard, you can set the name, directory, working set, Java runtime, etc.  All the necessary Eclipse metadata files will be created upon clicking _Finish_.  This includes `.classpath`, `.project` and some key prefs files in `.settings`.
+
 ![New Groovy Project wizard](images/wizard-new-groovy-project.png)
 
 ### New Groovy Class
+The new class wizard accelerates the creation of Groovy types and scripts.  Similar to the new Java Class wizard, you can set the source folder, package, enclosing type, name, modifiers, and so on.  If package visibility is selected, the `groovy.transform.PackageScope` transform will be automatically applied to the new type.
+
 ![New Groovy Class wizard](images/wizard-new-groovy-type.png)
 
 ### New Groovy Test Case
@@ -119,6 +125,8 @@ file extension to Java_ (Alt-G, J).
 ![New Groovy Test wizard](images/wizard-new-groovy-test.png)
 
 ### New Groovy DSL Descriptor
+See [DSL Descriptors](../DSL-Descriptors#the-infrastructure)
+
 ![New Groovy DSLD wizard](images/wizard-new-groovy-dsld.png)
 
 
@@ -258,7 +266,6 @@ be removed automatically on save.
 
 ## System Properties that control Greclipse
 - Non-locking class loader (aka `greclipse.nonlocking`)
-- `earlyTransforms`
 - `greclipse.doInnerResolve`
 - `greclipse.dsld.disabled`
 - `greclipse.globalTransformsInReconcile`
