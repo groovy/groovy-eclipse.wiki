@@ -268,7 +268,6 @@ be removed automatically on save.
 
 ## System Properties that control Greclipse
 - Non-locking class loader (aka `greclipse.nonlocking`)
-- `greclipse.doInnerResolve`
 - `greclipse.dsld.disabled`
 - `greclipse.globalTransformsInReconcile`
 - `greclipse.includeServletInClasspathContainer`
