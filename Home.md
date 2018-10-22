@@ -4,11 +4,11 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 | Date                | News |
 |---------------------|------|
-| October 22nd, 2018  | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes|Release Notes]] |
+| October 22nd, 2018  | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
 | October 14th, 2018  | [Groovy 2.5.3](http://groovy-lang.org/changelogs/changelog-2.5.3.html) support is available in the latest snapshot builds |
 | August 28th, 2018   | Groovy-Eclipse snapshot builds for Eclipse 4.9 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.9 |
 | August 14th, 2018   | [Groovy 2.5.2](http://groovy-lang.org/changelogs/changelog-2.5.2.html) support is available in the latest snapshot builds |
-| August 2nd, 2018    | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes|Release Notes]] |
+| August 2nd, 2018    | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes]] |
 | July 26th, 2018     | `groovy-eclipse-compiler` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-compiler)  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion) |
 | July 13th, 2018     | [Groovy 2.5.1](http://groovy-lang.org/changelogs/changelog-2.5.1.html) support is available in the latest snapshot builds |
 | June 26th, 2018     | [Groovy 2.6.0-alpha-4](http://groovy-lang.org/changelogs/changelog-2.6.0-alpha-4.html) support is available in the latest snapshot builds |
@@ -17,7 +17,7 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 | March 27th, 2018    | [Groovy 2.4.15](http://groovy-lang.org/changelogs/changelog-2.4.15.html) support is available in the latest snapshot builds |
 | March 1st, 2018     | [Groovy 2.4.14](http://groovy-lang.org/changelogs/changelog-2.4.14.html) support is available in the latest snapshot builds |
 | January 10th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 4.8 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.8  *NOTE:* Photon M6 or better is highly recommended. |
-| January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[2.9.2 Release Notes|Release Notes]] |
+| January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[2.9.2 Release Notes]] |
 | August 10th, 2017   | Thanks to the Groovy core team, `groovy-eclipse-batch` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-batch)  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion) |
 
 ## Releases
