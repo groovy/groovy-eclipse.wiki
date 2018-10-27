@@ -34,7 +34,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
     <plugins>
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.7.0</version><!-- 3.1 is the minimum -->
+        <version>3.8.0</version><!-- 3.1 is the minimum -->
         <configuration>
           <compilerId>groovy-eclipse-compiler</compilerId>
           <compilerArguments>
@@ -51,7 +51,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>2.5.2-01</version>
+            <version>2.5.3-01</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -69,9 +69,9 @@ Remember that you still need to specify a groovy artifact as a build dependency 
   ...
   <dependency>
     <groupId>org.codehaus.groovy</groupId>
-    <artifactId>groovy-all</artifactId>
+    <artifactId>groovy</artifactId>
     <classifier>indy</classifier>
-    <version>2.4.15</version>
+    <version>2.5.3</version>
   </dependency>
   ...
 </dependencies>
