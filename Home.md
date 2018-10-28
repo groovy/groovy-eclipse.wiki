@@ -4,9 +4,10 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 | Date                | News |
 |---------------------|------|
+| October 28th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 2018-12 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.10 |
 | October 22nd, 2018  | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
 | October 14th, 2018  | [Groovy 2.5.3](http://groovy-lang.org/changelogs/changelog-2.5.3.html) support is available in the latest snapshot builds |
-| August 28th, 2018   | Groovy-Eclipse snapshot builds for Eclipse 4.9 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.9 |
+| August 28th, 2018   | Groovy-Eclipse snapshot builds for Eclipse 2018-09 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.9 |
 | August 14th, 2018   | [Groovy 2.5.2](http://groovy-lang.org/changelogs/changelog-2.5.2.html) support is available in the latest snapshot builds |
 | August 2nd, 2018    | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes]] |
 | July 26th, 2018     | `groovy-eclipse-compiler` has new artifacts on [bintray](https://bintray.com/groovy/maven/groovy-eclipse-compiler)  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion) |
@@ -47,6 +48,7 @@ Use one of these update sites to install the latest and greatest Groovy-Eclipse.
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
+| 4.10 (2018-12)                   | http://dist.springsource.org/snapshot/GRECLIPSE/e4.10   |
 | 4.9 (2018-09)                    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.9    |
 | 4.8 (Photon)                     | http://dist.springsource.org/snapshot/GRECLIPSE/e4.8    |
 | 4.7 (Oxygen)                     | http://dist.springsource.org/snapshot/GRECLIPSE/e4.7    |
