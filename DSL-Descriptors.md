@@ -29,11 +29,11 @@ For debugging and logging inside of DSLDs, there is now the log method. Like pri
 
 ## `supportsVersion` and `assertVersion`
 
-Previously, supportsVersion prevented the script from running if the version test had failed. Now, it returns a boolean and is therefore suitable for use inside of if statements so that different functionality can be run depending on the current version. assertVersion now behaves the way that supportsVersion used to. It will prevent the script from being applied.
+Previously, `supportsVersion` prevented the script from running if the version test had failed. Now, it returns a boolean and is therefore suitable for use inside of if statements so that different functionality can be run depending on the current version. `assertVersion` now behaves the way that `supportsVersion` used to. It will prevent the script from being applied.
 
 ## `delegatesTo` changes
 
-The delegatesTo operation has become more flexible. It now accepts a set of named arguments, including type, asCategpry, useNamed, except, and isDeprecated.
+The `delegatesTo` operation has become more flexible. It now accepts a set of named arguments, including `type`, `asCategory`, `useNamed`, `except`, and `isDeprecated`.
 
 Here is an example:
 
@@ -96,7 +96,7 @@ Quite a few new pointcuts have been introduced. Some are fairly restrictive in t
 
 It is now possible to mark contributions as deprecated. In the UI, these contributions will be displayed with a line running through them (just like other kinds of deprecated references).
 
-There is a new `isDeprecated` argument available to method, property, and delegatesTo contributions.
+There is a new `isDeprecated` argument available to `method`, `property`, and `delegatesTo` contributions.
 
 
 # The infrastructure
@@ -215,7 +215,7 @@ Always a top-level pointcut.
 
 #### Return values
 
-The current type as a singleton ClassNode collection.
+The current type as a singleton `ClassNode` collection.
 
 Example:
 
@@ -241,7 +241,7 @@ Always a top-level pointcut.
 
 #### Return values
 
-The current type as a singleton ClassNode collection.
+The current type as a singleton `ClassNode` collection.
 
 #### Example
 
@@ -263,7 +263,7 @@ Always a top-level pointcut.
 
 #### Return values
 
-The current type as a singleton ClassNode collection.
+The current type as a singleton `ClassNode` collection.
 
 #### Example
 
@@ -358,7 +358,7 @@ Matches if the type passed in as an evaluation argument is a sub type of the poi
 
 #### Pointcut Arguments
 
-A string, Class, or ClassNode corresponding to the type that the current type will be checked against.
+A `String`, `Class`, or `ClassNode` corresponding to the type that the current type will be checked against.
 
 #### Evaluation arguments
 
@@ -366,7 +366,7 @@ A ClassNode, collection of ClassNodes to match against. Alternatively, a MethodN
 
 #### Return values
 
-A collection of super-types that match the conditions described in the pointcut argument
+A collection of super-types that match the conditions described in the pointcut argument.
 
 #### Example
 
@@ -384,17 +384,17 @@ Matches when the enclosing type is a subtype of `TestCase`:
 enclosingClass(subType('junit.framework.TestCase'))
 ```
 
-### `isStatic/isPublic/isPrivate/isSynchronized/isStatic/isFinal`
+### `isPublic/isPrivate/isSynchronized/isStatic/isFinal`
 
 Matches when one or more of the evaluation arguments is declared with the given modifier.
 
-####Pointcut Arguments
+#### Pointcut Arguments
 
 None.
 
 #### Evaluation arguments
 
-Expecting a collection of AnnotatedNodes.
+Expecting a collection of `AnnotatedNode`s.
 
 #### Return values
 
@@ -414,15 +414,15 @@ Matches when the evaluation arguments correspond to the pointcut argument.
 
 #### Pointcut Arguments
 
-A string, Class, or ClassNode corresponding to the annotation to match. Alternatively, another pointcut can be used to further constrain the match.
+A `String`, `Class`, or `ClassNode` corresponding to the annotation to match. Alternatively, another pointcut can be used to further constrain the match.
 
 #### Evaluation arguments
 
-A collection of AnnotatedNodes.
+A collection of `AnnotatedNode`s.
 
 #### Return values
 
-A collection of all AnnotationNodes matched inside of the evaluation arguments.
+A collection of all `AnnotationNode`s matched inside of the evaluation arguments.
 
 #### Example
 
@@ -540,7 +540,7 @@ Matches when the enclosing type is a script/class.
 
 #### Pointcut Arguments
 
-A string, Class, or ClassNode corresponding to the type name to match on. Alternatively, a pointcut argument can be used.
+A `String`, `Class`, or `ClassNode` corresponding to the type name to match on. Alternatively, a pointcut argument can be used.
 
 #### Evaluation arguments
 
@@ -972,10 +972,9 @@ Notice how it is possible to use a closure so that pointcut components can be sh
 We can use the `domainClass` pointcut above as a component in a larger pointcut that describes where the Grails constraints DSL is applicable:
 
 ```groovy
-contribute(domainClass & enclosingField(name("constraints") & isStatic()) &
-     inClosure() &
-     currentTypeIsEnclosingType() &
-     (bind(props : properties()))) { ... }
+contribute(domainClass & enclosingField(name("constraints") & isStatic()) & inClosure() & isThisType() & bind(props: properties())) {
+  ...
+}
 ```
 
 Let's break this down a bit:
@@ -984,7 +983,7 @@ Let's break this down a bit:
 1. Next, notice the `enclosingField` pointcut. This component matches when the enclosing field name is "constraints" and the field is static.
 1. Usually, the `name` pointcut is implicit and optional, but since `&` requires pointcuts on either side, we need to wrap the "constraints" string inside of a poincut.
 1. Next, the expression must be inside of a closure
-1. The `currentTypeIsEnclosingType` pointcut means that the type of the current expression must be the type of the enclosing class. Thus, references to `this` will match, but references to other types (such as `new String()` will not).
+1. The `isThisType` pointcut means that the type of the current expression must be the type of the enclosing class. Thus, references to `this` will match, but references to other types (such as `new String()` will not).
 
 ## Contribution Blocks
 
@@ -1200,7 +1199,7 @@ registerPointcut("twoArgs", {
 This pointcut can be used as follows:
 
 ```groovy
-contribute( (enclosingMethod(twoArgs() & name("processName")) & currentTypeIsEnclosingType())) {
+contribute( (enclosingMethod(twoArgs() & name("processName")) & isThisType())) {
   method name: "checkDatabaseForNames"
 }
 ```
@@ -1216,7 +1215,7 @@ def processName(String firstName, String lastName, String middleName) {
 Notice that when there is a match, the return value is a collection of all of the matched parameter types. This return value can be bound to a name and made available in a contribution block, like so:
 
 ```groovy
-contribute((enclosingMethod(bind(paramNameTypeCollection : twoArgs()) & name("processName")) & currentTypeIsEnclosingType())) {
+contribute((enclosingMethod(bind(paramNameTypeCollection : twoArgs()) & name("processName")) & isThisType())) {
 	for (paramNameTypes in paramNameTypeCollection) {
 	  method name: "checkDatabaseForNames", params: paramNameTypes
 	} 
@@ -1247,7 +1246,7 @@ registerPointcut("alsoTwoArgs", {
   } 
 })
 
-contribute(bind(names : alsoTwoArgs(methods : enclosingMethod("processName"), current : currentTypeIsEnclosingType()))) {
+contribute(bind(names: alsoTwoArgs(methods: enclosingMethod("processName"), current: isThisType()))) {
   for (name in names) {
     property name:name, type:GroovyObject
   }
