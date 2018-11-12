@@ -29,6 +29,8 @@ Maven [[compiler adapters|Groovy-Eclipse-Maven-plugin]]:
 
 Start with a compatible version of Eclipse (available from http://eclipse.org/downloads). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
 
+_The install directory must be writable by the current user_. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like `C:\Program Files\`. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
+
 Once you have a compatible Eclipse installed, then [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=321859 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client") or follow these steps:
 
 1. Go to _Help > Install New Software..._
@@ -56,14 +58,12 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 | 4.2 and 3.8 (Juno)               | http://dist.springsource.org/release/GRECLIPSE/e4.2    |
 | 3.7 (Indigo)                     | http://dist.springsource.org/release/GRECLIPSE/e3.7    |
 
-Or, you can choose to install a development build, see below for more update sites.  In general, our development builds are quite stable.
-
-_The install directory must be writable by the current user_. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like C:\Program Files. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
+Or, you can choose to install a development build, see below for more update sites. In general, our development builds are quite stable.
 
 
 ## Snapshot Builds
 
-Use one of these update sites to install the latest and greatest Groovy-Eclipse.  Development builds tend to be quite stable (they are not released unless all tests pass). To install, paste the appropriate update site below into your Eclipse update manager, select the artifacts to install and follow the instructions.
+Use one of these update sites to install the very latest Groovy-Eclipse fixes and features. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
