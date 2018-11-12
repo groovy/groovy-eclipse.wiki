@@ -5,10 +5,10 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 | Date                | News |
 |---------------------|------|
 | November 12th, 2018 | [Groovy 2.5.4](http://groovy-lang.org/changelogs/changelog-2.5.4.html) support is available in the latest snapshot builds |
-| October 28th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 2018-12 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.10 |
+| October 28th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 2018-12 are now available |
 | October 22nd, 2018  | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
 | October 14th, 2018  | [Groovy 2.5.3](http://groovy-lang.org/changelogs/changelog-2.5.3.html) support is available in the latest snapshot builds |
-| August 28th, 2018   | Groovy-Eclipse snapshot builds for Eclipse 2018-09 are available! Update site: http://dist.springsource.org/snapshot/GRECLIPSE/e4.9 |
+| August 28th, 2018   | Groovy-Eclipse snapshot builds for Eclipse 2018-09 are now available |
 | August 14th, 2018   | [Groovy 2.5.2](http://groovy-lang.org/changelogs/changelog-2.5.2.html) support is available in the latest snapshot builds |
 | August 2nd, 2018    | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes]] |
 | July 13th, 2018     | [Groovy 2.5.1](http://groovy-lang.org/changelogs/changelog-2.5.1.html) support is available in the latest snapshot builds |
@@ -27,7 +27,7 @@ Maven [[compiler adapters|Groovy-Eclipse-Maven-plugin]]:
 
 ## How to Install
 
-Start with a compatible version of Eclipse (available from http://eclipse.org/downloads). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
+Start with a compatible version of Eclipse (available from http://eclipse.org/downloads/packages). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
 
 _The install directory must be writable by the current user_. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like `C:\Program Files\`. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
 
