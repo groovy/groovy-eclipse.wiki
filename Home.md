@@ -29,15 +29,14 @@ Maven [[compiler adapters|Groovy-Eclipse-Maven-plugin]]:
 
 Start with a compatible version of Eclipse (available from http://eclipse.org/downloads). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
 
-Once you have a compatible Eclipse installed, then [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=321859 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client") or follow these directions to install Groovy-Eclipse:
+Once you have a compatible Eclipse installed, then [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=321859 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client") or follow these steps:
 
-- Go to _Help > Install New Software..._
-- Click on _Add..._
-- Paste the update site URL appropriate for your version of Eclipse and click _Add_.
-- Select the new entry in the _Work with_ list of update sites.
-- Expand _Main Package_ and select the _Eclipse Groovy Development Tools_ feature.
-- Click _Next_ and follow the prompts.  Restart when asked.
-- Rejoice!  You installed the Eclipse Groovy Development Tools.
+1. Go to _Help > Install New Software..._
+1. Click on _Add..._
+1. Paste the update site URL appropriate for your version of Eclipse and click _Add_
+1. Select the new entry in the _Work with_ list of update sites
+1. Expand _Main Package_ and select the _Eclipse Groovy Development Tools_ feature
+1. Click _Next_ and follow the remaining prompts
 
 
 ## Releases
