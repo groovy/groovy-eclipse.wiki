@@ -86,11 +86,11 @@ Note that this new feature deprecates the `useNamedArgs` parameter.
 
 Quite a few new pointcuts have been introduced. Some are fairly restrictive in the locations they can be used.
 
-- `hasArgument` : available inside of `enclosingMethod` and `enclosingCall` to match on declared arguments. Useful to combine with the `type`, `name`, and `value` pointcuts.
-- `hasAttribute` : available inside of `annotatedBy` to match on attributes. Useful to combine with the `type`, `name`, and `value` pointcuts.
-- `type` : available to match on the declared type of method arguments, annotation parameters, field types, and method (return) types.
-- `value` : available to match on the value of an annotation
-- `isThisType` : this pointcut supersedes the `currentTypeIsEnclosingType` pointcut, which is now deprecated
+- `hasArgument`: available inside of `enclosingCall` and `enclosingMethod` to match on declared arguments; useful to combine with the `type`, `name`, `value` and `annotatedBy` pointcuts
+- `hasAttribute`: available inside of `annotatedBy` to match on attributes; useful to combine with the `type`, `name` and `value` pointcuts
+- `type`: available to match on the declared type of method arguments, annotation parameters, field types and method (return) types
+- `value`: available to match on the value of an annotation
+- `isThisType`: supersedes the `currentTypeIsEnclosingType` pointcut, which is now deprecated
 
 ## `isDeprecated`
 
