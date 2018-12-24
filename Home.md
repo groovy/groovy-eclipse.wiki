@@ -4,6 +4,7 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 | Date                | News |
 |---------------------|------|
+| December 23rd, 2018 | [Groovy 2.5.5](http://groovy-lang.org/changelogs/changelog-2.5.5.html) support is available in the latest snapshot builds |
 | December 13th, 2018 | [Groovy 2.4.16](http://groovy-lang.org/changelogs/changelog-2.4.16.html) support is available in the latest snapshot builds |
 | November 12th, 2018 | [Groovy 2.5.4](http://groovy-lang.org/changelogs/changelog-2.5.4.html) support is available in the latest snapshot builds |
 | October 28th, 2018  | Groovy-Eclipse snapshot builds for Eclipse 2018-12 are now available |
