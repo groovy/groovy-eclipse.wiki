@@ -4,6 +4,7 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 | Date                | News |
 |---------------------|------|
+| December 29th, 2018 | _Groovy-Eclipse 3.2.0 released_! [[3.2.0 Release Notes]] |
 | December 23rd, 2018 | [Groovy 2.5.5](http://groovy-lang.org/changelogs/changelog-2.5.5.html) support is available in the latest snapshot builds |
 | December 13th, 2018 | [Groovy 2.4.16](http://groovy-lang.org/changelogs/changelog-2.4.16.html) support is available in the latest snapshot builds |
 | November 12th, 2018 | [Groovy 2.5.4](http://groovy-lang.org/changelogs/changelog-2.5.4.html) support is available in the latest snapshot builds |
@@ -50,6 +51,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level                    | Release Update Site                                    |
 |----------------------------------|--------------------------------------------------------|
+| 4.10 (2018-12)                   | http://dist.springsource.org/release/GRECLIPSE/e4.10   |
 | 4.9 (2018-09)                    | http://dist.springsource.org/release/GRECLIPSE/e4.9    |
 | 4.8 (Photon)                     | http://dist.springsource.org/release/GRECLIPSE/e4.8    |
 | 4.7 (Oxygen)                     | http://dist.springsource.org/release/GRECLIPSE/e4.7    |
