@@ -4,6 +4,7 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 | Date                | News |
 |---------------------|------|
+| December 31st, 2018 | [Groovy 3.0.0-alpha-4](http://groovy-lang.org/changelogs/changelog-3.0.0-alpha-4.html) support is available in the latest snapshot builds |
 | December 29th, 2018 | _Groovy-Eclipse 3.2.0 released_! [[3.2.0 Release Notes]] |
 | December 23rd, 2018 | [Groovy 2.5.5](http://groovy-lang.org/changelogs/changelog-2.5.5.html) support is available in the latest snapshot builds |
 | December 13th, 2018 | [Groovy 2.4.16](http://groovy-lang.org/changelogs/changelog-2.4.16.html) support is available in the latest snapshot builds |
@@ -15,7 +16,6 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 | August 14th, 2018   | [Groovy 2.5.2](http://groovy-lang.org/changelogs/changelog-2.5.2.html) support is available in the latest snapshot builds |
 | August 2nd, 2018    | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes]] |
 | July 13th, 2018     | [Groovy 2.5.1](http://groovy-lang.org/changelogs/changelog-2.5.1.html) support is available in the latest snapshot builds |
-| June 26th, 2018     | [Groovy 2.6.0-alpha-4](http://groovy-lang.org/changelogs/changelog-2.6.0-alpha-4.html) support is available in the latest snapshot builds |
 | May 30th, 2018      | [Groovy 2.5.0](http://groovy-lang.org/changelogs/changelog-2.5.0.html) support is available in the latest snapshot builds |
 | March 27th, 2018    | [Groovy 2.4.15](http://groovy-lang.org/changelogs/changelog-2.4.15.html) support is available in the latest snapshot builds |
 | January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[2.9.2 Release Notes]] |
