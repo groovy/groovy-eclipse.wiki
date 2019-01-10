@@ -350,7 +350,45 @@ Matches if the current type is a sub type of a class that defines a method "myMe
 currentType(subType(methods('myMethod')))
 ```
 
-Note that `currentType` is optional and if omitted, then the current type is implicitly passed in. So, the following are identical pointcuts to the previous.
+Note that `currentType` is optional and if omitted, then the current type is implicitly passed in.
+
+### `hasConstructor`
+
+Matches on constructors.
+
+#### Pointcut Arguments
+
+A string corresponding to the constructor signature (comma-separated simple type names), or another filtering pointcut to further refine the match.
+
+#### Evaluation arguments
+
+These pointcuts expect either a ClassNode or a Collection of constructors. If passed in a ClassNode, then all of the constructors will be extracted to match against.
+
+#### Return values
+
+Returns a collection of fields/methods/properties that have the characteristics specified by pointcut argument.
+
+#### Example
+
+Matches if the current type has a constructor that accepts an `int`:
+
+```groovy
+currentType(hasConstructor('int'))
+```
+
+Matches if the current type has a constructor that has a parameter named "value":
+
+```groovy
+currentType(hasConstructor(hasArgument('value')))
+```
+
+Note that `currentType` is optional and if omitted, then the current type is implicitly passed in.
+
+Matches if the enclosing type declaration has a constructor that is public:
+
+```groovy
+enclosingClass(hasConstructor(isPublic()))
+```
 
 ### `subType`
 
