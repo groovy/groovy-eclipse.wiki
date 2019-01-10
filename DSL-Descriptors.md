@@ -370,7 +370,7 @@ Returns a collection of fields/methods/properties that have the characteristics 
 
 #### Example
 
-Matches if the current type has a constructor that accepts an `int`:
+Matches if the current type has a constructor that accepts an `int` (note: `currentType` is optional):
 
 ```groovy
 currentType(hasConstructor('int'))
@@ -382,7 +382,11 @@ Matches if the current type has a constructor that has a parameter named "value"
 currentType(hasConstructor(hasArgument('value')))
 ```
 
-Note that `currentType` is optional and if omitted, then the current type is implicitly passed in.
+Matches if the current type has a constructor that has a parameter of type "java.util.Map" tagged with "@groovy.transform.NamedParam":
+
+```groovy
+currentType(hasConstructor(hasArgument(type(Map) & annotatedBy(NamedParam))))
+```
 
 Matches if the enclosing type declaration has a constructor that is public:
 
