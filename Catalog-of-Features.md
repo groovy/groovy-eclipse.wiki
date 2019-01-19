@@ -108,7 +108,7 @@ GDT provides wizards for quick creation of Groovy projects, classes, traits, int
 ![Groovy Wizards](images/wizards.png)
 
 ### New Groovy Project
-The new project wizard accelerates the creation of a Groovy/Java project.  Similar to the New Java Project wizard, you can set the name, directory, working set, Java runtime, etc.  All the necessary Eclipse metadata files will be created upon clicking _Finish_.  This includes `.classpath`, `.project` and some key prefs files in `.settings`.
+The new project wizard accelerates the creation of a Groovy/Java project.  Similar to the New Java Project wizard, you can set the name, directory, working set, Java runtime, etc.  All the necessary Eclipse metadata files will be created upon clicking _Finish_.  This includes `.classpath`, `.project` and some key prefs files in `.settings/`.
 
 ![New Groovy Project wizard](images/wizard-new-groovy-project.png)
 
@@ -118,9 +118,6 @@ The new type wizard accelerates the creation of Groovy types and scripts.  Simil
 ![New Groovy Type wizard](images/wizard-new-groovy-type.png)
 
 ### New Groovy Test
-- JUnit 3
-- JUnit 4
-- JUnit 5
 
 ![New Groovy Test wizard](images/wizard-new-groovy-test.png)
 
@@ -132,7 +129,7 @@ See [DSL Descriptors](DSL-Descriptors#the-infrastructure)
 
 ## Groovy Editor
 
-### Syntax Coloring/Semantic Highlighting
+### Syntax Coloring (aka Semantic Highlighting)
 - comments
 - keywords
 - number literals
@@ -169,13 +166,16 @@ The Groovy Editor supports the same structure folding support as the Java Editor
 
 ### Context Menu additions
 
+### Find Occurrences
+
 ### Code Formatter
 
 ### Code Browsing
 #### Javadoc Hover (F2)
-#### Navigation (F3)
+#### Open Declaration/Implementation (F3 or Ctrl+click)
 
 ### Content Assist
+#### Favorites
 #### Templates
 
 ### Quick Fix and Assist
@@ -201,12 +201,17 @@ be removed automatically on save.
 ## Searching
 ### Call Hierarchy
 ### Type Hierarchy
+### Find References
+### Find Declarations
 
 
 ## Refactoring
 
 
 ## Type Checking
+
+
+## Type Filters
 
 
 ## Outline enhancements
