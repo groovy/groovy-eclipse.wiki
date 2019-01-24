@@ -34,7 +34,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
     <plugins>
       <plugin>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.8.0</version><!-- 3.1 is the minimum -->
+        <version>3.8.0</version><!-- 3.6.2 is the minimum -->
         <configuration>
           <compilerId>groovy-eclipse-compiler</compilerId>
           <compilerArguments>
@@ -46,12 +46,12 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>3.0.0-01</version>
+            <version>3.3.0-01</version>
           </dependency>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>2.5.3-01</version>
+            <version>2.5.5-01</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -60,9 +60,9 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
 </build>
 ```
 
-This will allow Groovy files to be compiled. The `groovy-eclipse-compiler` recognizes all settings supported by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/).
+This will allow Groovy files to be compiled. The `groovy-eclipse-compiler` recognizes most `<configuration>` elements supported by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/compile-mojo.html). And `groovy-eclipse-batch` supports many [compiler arguments](https://help.eclipse.org/oxygen/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftask-using_batch_compiler.htm) in addition to `indy` and `configScript`.
 
-Remember that you still need to specify a groovy artifact as a build dependency in addition to the `maven-compiler-plugin` dependency. The groovy dependency version should match the compiler version. Something like this:
+Remember that you still need to specify a Groovy artifact as a build dependency in addition to the `maven-compiler-plugin` dependency. The Groovy dependency version should match the compiler version. Something like this:
 
 ```xml
 <dependencies>
@@ -71,7 +71,7 @@ Remember that you still need to specify a groovy artifact as a build dependency 
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy</artifactId>
     <classifier>indy</classifier>
-    <version>2.5.3</version>
+    <version>2.5.5</version>
   </dependency>
   ...
 </dependencies>
@@ -94,7 +94,7 @@ If there is _at least one_ file (Java or not) in `src/main/java`, then all files
 
 (You only need this approach if your project has an empty `src/main/java` or `src/test/java`.)
 
-If your project has no Java files and you don’t want to add an empty file in `src/main/java`, then you can configure source files by referencing the `groovy-eclipse-compiler` mojo. Just add this to the `plugins` section of your pom:
+If your project has no Java files and you don't want to add an empty file in `src/main/java`, then you can configure source files by referencing the `groovy-eclipse-compiler` mojo. Just add this to the `plugins` section of your pom:
 
 ```xml
 <build>
@@ -102,7 +102,7 @@ If your project has no Java files and you don’t want to add an empty file in `
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>3.0.0-01</version>
+    <version>3.3.0-01</version>
     <extensions>true</extensions>
   </plugin>
   ...
