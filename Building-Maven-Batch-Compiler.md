@@ -5,13 +5,13 @@ This page details how to build and deploy the groovy-eclipse maven batch compile
 
 The interesting components are in the `/extras` folder. There are several projects located here:
 
-  - **groovy-eclipse-compiler** : the compiler plugin itself (an m2e project).
-  - **groovy-eclipse-batch-builder** : a set of ant scripts and configuration files used to build the groovy-eclipse-batch artifact. This artifact is an amalgamation of all jars required for compiling Groovy and Java code in Eclipse, including ecj (the Eclipse compiler for Java), the non-UI components of Groovy-Eclipse, the Groovy jars, and various required Eclipse bundles.
-  - **groovy-eclipse-maven-tests** : a sample project that uses the compiler plugin (an m2eclipse project).
+  - **groovy-eclipse-batch-builder** : a set of ant scripts and configuration files used to build the groovy-eclipse-batch artifact; this artifact is an amalgamation of all jars required for compiling Groovy and Java code in Eclipse, including ecj (the Eclipse compiler for Java), the non-UI components of Groovy-Eclipse, the Groovy jars, and various required Eclipse bundles
+  - **groovy-eclipse-compiler** : the compiler plugin itself (an m2e project)
   - **groovy-eclipse-compiler-tests** : integration tests for the groovy-eclipse-compiler
-  - **groovy-eclipse-quickstart** : Archetype project for groovy-eclipse-compiler. Not maintained.
-  - **org.codehaus.groovy.m2eclipse** : an Eclipse plugin that provides integration between Groovy-Eclipse and m2eclipse (the Maven tooling for Eclipse).
-  - **Feature-org.codehaus.groovy.m2eclipse** : an Eclipse feature that is required for building and releasing the org.codehaus.groovy.m2eclipse plugin.
+  - **groovy-eclipse-maven-tests** : a sample project that uses the compiler plugin (an m2eclipse project)
+  - **groovy-eclipse-quickstart** : Archetype project for groovy-eclipse-compiler (not maintained)
+  - **org.codehaus.groovy.m2eclipse** : an Eclipse plugin that provides integration between Groovy-Eclipse and m2eclipse (the Maven tooling for Eclipse)
+  - **Feature-org.codehaus.groovy.m2eclipse** : an Eclipse feature that is required for building and releasing the org.codehaus.groovy.m2eclipse plugin
 
 
 # Setting up an Eclipse Workspace
@@ -49,22 +49,21 @@ These places need changing:
 
 ## Preparation
 
-Open `groovy-eclipse-batch-builder/build.properties` follow the comments and change any values as needed.
-Make sure to point to a fresh copy of Eclipse that is the same version as the one you used to setup your workspace. This is not strictly necessary, but is safer.
+Open `groovy-eclipse-batch-builder/build.properties` follow the comments and change any values as needed. Make sure to point to a fresh copy of Eclipse that is the same version as the one you used to setup your workspace. This is not strictly necessary, but is safer.
 
-Double check your Groovy Eclipse workspace. Perform a clean build. There should be no errors.
+Double-check your Groovy-Eclipse workspace. Perform a clean build. There should be no errors.
 
 Check `groovy-eclipse-batch-builder/build.xml`. It has two references to `jdt-patch/eXX` folder. Make sure the eXX matches your version of Eclipse and that it is the folder containing the `org.eclipse.jdt.core` project you have imported into your workspace. This is *crucial* to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
 
-Check version numbers for groovy-eclipse-compiler and groovy-eclipse-batch. Make sure they are SNAPSHOT versions or RELEASE versions as appropriate for your intended build.
+Check version numbers for `groovy-eclipse-batch` and `groovy-eclipse-compiler`. Make sure they are SNAPSHOT versions or RELEASE versions as appropriate for your intended build.
 
-## Build and test Locally
+## Build and test locally
  
-You can use the `extras/build-all.sh` script. It will build both the `groovy-eclipse-compiler` and `groovy-eclipse-batch`, install both to maven local repo and then run a few tests using the locally deployed artifacts. 
+You can use the `extras/build-all.sh` script. It will build both the `groovy-eclipse-batch` and `groovy-eclipse-compiler`, install both to maven local repo and then run a few tests using the locally deployed artifacts. 
 
-If the tests pass, inspect the output in `extras/groovy-eclipse-compiler-tests/target`. Double check that you are in
-fact running the tests with the intended new version of groovy.
+If the tests pass, inspect the output in `extras/groovy-eclipse-compiler-tests/target`. Double check that you are in fact running the tests with the intended new version of Groovy.
 
+<!--
 ## Deploy Snapshot or Stage a Release
 
 Now run the `extras/deploy.sh` script. It performs similar steps to the local test, but this time artifacts will be deployed and the deployed artifacts are used for testing.
@@ -97,3 +96,4 @@ Ask on the groovy-eclipse mailing list or the corresponding Jira ticket (e.g [[G
 If you are ready to release:
   - login here: https://nexus.codehaus.org
   - follow [these instructions](http://books.sonatype.com/nexus-book/reference/staging-sect-managing-staging.html) to **release** the staging repo(s).
+-->
