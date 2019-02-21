@@ -12,8 +12,8 @@ There are two kinds of 'patching' going on in the code base. By 'patching' we me
 
 Two things are being patched:
 
-- The eclipse JDT compiler: it is patched to provide hooks so that JDT can compile both Groovy / Java code. To the rest of eclipse it makes it look like Groovy = Java.
-- The 'groovyc' commandline compiler: various bits of code from groovyc is called on by the JDT patch to parse and compile groovy code. groovyc is patched to make this interoperability possible (e.g. so groovyc can understand Java types compiled by JDT).
+- The Eclipse JDT compiler (ecj): it is patched to provide hooks so that JDT can compile both Groovy / Java code. To the rest of eclipse it makes it look like Groovy = Java.
+- The Groovy command-line compiler (groovyc): various bits of code from groovyc is called on by the JDT patch to parse and compile groovy code. groovyc is patched to make this interoperability possible (e.g. so groovyc can understand Java types compiled by JDT).
 
 ## Groovy JDT Patch
 
