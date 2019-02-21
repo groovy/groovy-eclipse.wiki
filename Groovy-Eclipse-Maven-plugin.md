@@ -1,6 +1,7 @@
 Groovy-Eclipse provides a compiler adapter plugin for Maven. Using the plugin, it is possible to compile your Groovy and Java sources using the Groovy-Eclipse compiler.
 
 Current version of the `groovy-eclipse-compiler` plugin: [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion)
+
 Current version of the `groovy-eclipse-batch` artifact:  [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion)
 
 
