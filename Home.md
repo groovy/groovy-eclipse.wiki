@@ -53,17 +53,17 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level                    | Release Update Site                                    |
 |----------------------------------|--------------------------------------------------------|
-| 4.10 (2018-12)                   | http://dist.springsource.org/release/GRECLIPSE/e4.10   |
-| 4.9 (2018-09)                    | http://dist.springsource.org/release/GRECLIPSE/e4.9    |
-| 4.8 (Photon)                     | http://dist.springsource.org/release/GRECLIPSE/e4.8    |
-| 4.7 (Oxygen)                     | http://dist.springsource.org/release/GRECLIPSE/e4.7    |
-| 4.6 (Neon)                       | http://dist.springsource.org/release/GRECLIPSE/e4.6    |
-| 4.5 (Mars)                       | http://dist.springsource.org/release/GRECLIPSE/e4.5    |
-| 4.4 (Luna)                       | http://dist.springsource.org/release/GRECLIPSE/e4.4    |
-| 4.3j8 (Kepler with Java 8 patch) | http://dist.springsource.org/release/GRECLIPSE/e4.3-j8 |
-| 4.3 (Kepler)                     | http://dist.springsource.org/release/GRECLIPSE/e4.3    |
-| 4.2 and 3.8 (Juno)               | http://dist.springsource.org/release/GRECLIPSE/e4.2    |
-| 3.7 (Indigo)                     | http://dist.springsource.org/release/GRECLIPSE/e3.7    |
+| 4.10 (2018-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.10   |
+| 4.9 (2018-09)                    | https://dist.springsource.org/release/GRECLIPSE/e4.9    |
+| 4.8 (Photon)                     | https://dist.springsource.org/release/GRECLIPSE/e4.8    |
+| 4.7 (Oxygen)                     | https://dist.springsource.org/release/GRECLIPSE/e4.7    |
+| 4.6 (Neon)                       | https://dist.springsource.org/release/GRECLIPSE/e4.6    |
+| 4.5 (Mars)                       | https://dist.springsource.org/release/GRECLIPSE/e4.5    |
+| 4.4 (Luna)                       | https://dist.springsource.org/release/GRECLIPSE/e4.4    |
+| 4.3j8 (Kepler with Java 8 patch) | https://dist.springsource.org/release/GRECLIPSE/e4.3-j8 |
+| 4.3 (Kepler)                     | https://dist.springsource.org/release/GRECLIPSE/e4.3    |
+| 4.2 and 3.8 (Juno)               | https://dist.springsource.org/release/GRECLIPSE/e4.2    |
+| 3.7 (Indigo)                     | https://dist.springsource.org/release/GRECLIPSE/e3.7    |
 
 Or, you can choose to install a development build, see below for more update sites. In general, our development builds are quite stable.
 
@@ -74,18 +74,18 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
-| 4.11 (2019-03)                   | http://dist.springsource.org/snapshot/GRECLIPSE/e4.11   |
-| 4.10 (2018-12)                   | http://dist.springsource.org/snapshot/GRECLIPSE/e4.10   |
-| 4.9 (2018-09)                    | http://dist.springsource.org/snapshot/GRECLIPSE/e4.9    |
-| 4.8 (Photon)                     | http://dist.springsource.org/snapshot/GRECLIPSE/e4.8    |
-| 4.7 (Oxygen)                     | http://dist.springsource.org/snapshot/GRECLIPSE/e4.7    |
-| 4.6 (Neon)                       | http://dist.springsource.org/snapshot/GRECLIPSE/e4.6    |
-| 4.5 (Mars)                       | http://dist.springsource.org/snapshot/GRECLIPSE/e4.5    |
-| 4.4 (Luna)                       | http://dist.springsource.org/snapshot/GRECLIPSE/e4.4    |
-| 4.3j8 (Kepler with Java 8 patch) | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3-j8 |
-| 4.3 (Kepler)                     | http://dist.springsource.org/snapshot/GRECLIPSE/e4.3    |
-| 4.2 and 3.8 (Juno)               | http://dist.springsource.org/snapshot/GRECLIPSE/e4.2    |
-| 3.7 (Indigo)                     | http://dist.springsource.org/snapshot/GRECLIPSE/e3.7    |
+| 4.11 (2019-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.11   |
+| 4.10 (2018-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.10   |
+| 4.9 (2018-09)                    | https://dist.springsource.org/snapshot/GRECLIPSE/e4.9    |
+| 4.8 (Photon)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.8    |
+| 4.7 (Oxygen)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.7    |
+| 4.6 (Neon)                       | https://dist.springsource.org/snapshot/GRECLIPSE/e4.6    |
+| 4.5 (Mars)                       | https://dist.springsource.org/snapshot/GRECLIPSE/e4.5    |
+| 4.4 (Luna)                       | https://dist.springsource.org/snapshot/GRECLIPSE/e4.4    |
+| 4.3j8 (Kepler with Java 8 patch) | https://dist.springsource.org/snapshot/GRECLIPSE/e4.3-j8 |
+| 4.3 (Kepler)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.3    |
+| 4.2 and 3.8 (Juno)               | https://dist.springsource.org/snapshot/GRECLIPSE/e4.2    |
+| 3.7 (Indigo)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e3.7    |
 
 
 ## Developer Resources

@@ -1,4 +1,4 @@
-This page details how to build and deploy the groovy-eclipse maven batch compiler. The old version of this information is [here](http://docs.codehaus.org/display/GROOVY/Groovy-Eclipse+Maven+integration+developer+resources)
+This page details how to build and deploy the groovy-eclipse maven batch compiler.
 
 
 # The Projects

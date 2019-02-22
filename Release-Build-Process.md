@@ -59,11 +59,11 @@ Currently this is a manual process which is documented [[here|Building Maven Bat
 ## Releasing the Release
 
 Since the 2.9.0 Release we are staging the release to a set of version-specific update sites.
-For example: http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
+For example: https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
 
 Once officially released, the latest release is made available from a series of composite update site 
 that point to the latest officially released version. For example:
-http://dist.springsource.org/release/GRECLIPSE/e4.4 points to http://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
+https://dist.springsource.org/release/GRECLIPSE/e4.4 points to https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
 
 These composite sites are created and uploaded to s3 by building the project in 'releng/composite-sites'.
 Before building this project, open it's pom and make sure version numbers and eclipse targets 
