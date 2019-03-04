@@ -23,14 +23,6 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 | January 4th, 2018   | _Groovy-Eclipse 2.9.2 released_! [[2.9.2 Release Notes]] |
 
 
-## Maven Artifacts
-
-Maven [[compiler adapters|Groovy-Eclipse-Maven-plugin]]:
-
-- [groovy-eclipse-batch](https://bintray.com/groovy/maven/groovy-eclipse-batch)  [ ![download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion)
-- [groovy-eclipse-compiler](https://bintray.com/groovy/maven/groovy-eclipse-compiler)  [ ![download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion)
-
-
 ## How to Install
 
 Start with a compatible version of Eclipse (available from http://eclipse.org/downloads/packages). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
@@ -45,6 +37,14 @@ Once you have a compatible Eclipse installed, then [![Drag to your running Eclip
 1. Select the new entry in the _Work with_ list of update sites
 1. Expand _Main Package_ and select the _Eclipse Groovy Development Tools_ feature
 1. Click _Next_ and follow the remaining prompts
+
+
+## Maven Artifacts
+
+Maven [[compiler adapters|Groovy-Eclipse-Maven-plugin]]:
+
+- [groovy-eclipse-batch](https://bintray.com/groovy/maven/groovy-eclipse-batch)  [ ![download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion)
+- [groovy-eclipse-compiler](https://bintray.com/groovy/maven/groovy-eclipse-compiler)  [ ![download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion)
 
 
 ## Releases
@@ -68,7 +68,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 Or, you can choose to install a development build, see below for more update sites. In general, our development builds are quite stable.
 
 
-## Snapshot Builds
+## Snapshots
 
 Use one of these update sites to install the very latest Groovy-Eclipse fixes and features. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
 

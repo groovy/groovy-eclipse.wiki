@@ -36,6 +36,7 @@ It can be added to a Groovy project by right-clicking on it and selecting
 _Groovy > Add Groovy libraries to classpath_ or by using the _Java Build Path_
 panel of the project settings view.  Choose _Add Library..._, select _Groovy Runtime Libraries_,
 click _Next_, proceed through the prompts and lastly click _Apply_.
+
 ![Groovy Libraries container](images/classpath-container-libraries.png)
 
 The Groovy Libraries classpath container provides linked sources/javadoc for the
@@ -52,12 +53,14 @@ and `bsf-2.4.0.jar` for example), as well as all jars located in the user's
 `.groovy/lib` directory.  This can be limited to just the Groovy Runtime jar by
 setting attributes on the classpath container.  Right-click on Groovy Libraries
 and choose _Properties_ to see the following options:
+
 ![Groovy Libraries properties](images/classpath-container-properties.png)
 
 ### Compiler Configuration
 Support for [per-project compiler config](#compiler-config-script) scripts is
 available.  This allows addition of new "default" imports and much more; see
 http://www.groovy-lang.org/dsls.html#compilation-customizers.
+
 ![Groovy compiler configuration script](images/2.9.2/compiler-config-script.png)
 
 ### Compiler Errors/Warnings
