@@ -46,7 +46,7 @@ You have to repeat the following process for each one of the R01, R02, etc build
   1. Open https://build.spring.io/browse/GRECLIPSE
   2. Click the build you want to run.
   3. Click the "Run" pull down and select "Run Customized".
-  4. _Set "Revision" to a release tag. E.g "v.2.9.0"_
+  4. _Set "Revision" to a release tag. E.g "v2.9.0"_
   5. Click _Override a variable_
   6. _Set "release" to "-Prelease"_
   7. Click "Run"
