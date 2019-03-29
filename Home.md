@@ -81,13 +81,6 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 | 4.9 (2018-09)                    | https://dist.springsource.org/snapshot/GRECLIPSE/e4.9    |
 | 4.8 (Photon)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.8    |
 | 4.7 (Oxygen)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.7    |
-| 4.6 (Neon)                       | https://dist.springsource.org/snapshot/GRECLIPSE/e4.6    |
-| 4.5 (Mars)                       | https://dist.springsource.org/snapshot/GRECLIPSE/e4.5    |
-| 4.4 (Luna)                       | https://dist.springsource.org/snapshot/GRECLIPSE/e4.4    |
-| 4.3j8 (Kepler with Java 8 patch) | https://dist.springsource.org/snapshot/GRECLIPSE/e4.3-j8 |
-| 4.3 (Kepler)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.3    |
-| 4.2 and 3.8 (Juno)               | https://dist.springsource.org/snapshot/GRECLIPSE/e4.2    |
-| 3.7 (Indigo)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e3.7    |
 
 
 ## Developer Resources
