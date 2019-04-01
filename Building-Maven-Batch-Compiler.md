@@ -6,12 +6,12 @@ This page details how to build and deploy the groovy-eclipse maven batch compile
 The interesting components are in the `/extras` folder. There are several projects located here:
 
   - **groovy-eclipse-batch-builder** : a set of ant scripts and configuration files used to build the groovy-eclipse-batch artifact; this artifact is an amalgamation of all jars required for compiling Groovy and Java code in Eclipse, including ecj (the Eclipse compiler for Java), the non-UI components of Groovy-Eclipse, the Groovy jars, and various required Eclipse bundles
-  - **groovy-eclipse-compiler** : the compiler plugin itself (an m2e project)
+  - **groovy-eclipse-compiler** : the compiler plugin itself
   - **groovy-eclipse-compiler-tests** : integration tests for the groovy-eclipse-compiler
-  - **groovy-eclipse-maven-tests** : a sample project that uses the compiler plugin (an m2eclipse project)
-  - **groovy-eclipse-quickstart** : Archetype project for groovy-eclipse-compiler (not maintained)
-  - **org.codehaus.groovy.m2eclipse** : an Eclipse plugin that provides integration between Groovy-Eclipse and m2eclipse (the Maven tooling for Eclipse)
-  - **Feature-org.codehaus.groovy.m2eclipse** : an Eclipse feature that is required for building and releasing the org.codehaus.groovy.m2eclipse plugin
+  - **groovy-eclipse-maven-tests** : a sample project that uses the compiler plugin
+  - **groovy-eclipse-quickstart** : an archetype project for groovy-eclipse-compiler/groovy-eclipse-batch
+  - **org.codehaus.groovy.m2eclipse** : an eclipse plugin that provides integration between Groovy-Eclipse and m2eclipse (the Maven tooling for Eclipse)
+  - **Feature-org.codehaus.groovy.m2eclipse** : an eclipse feature that is required for building and releasing the org.codehaus.groovy.m2eclipse plugin
 
 
 # Setting up an Eclipse Workspace
