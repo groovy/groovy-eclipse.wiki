@@ -77,7 +77,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Level                    | Snapshot Update Site                                     |
 |----------------------------------|----------------------------------------------------------|
-| 4.11 (2019-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.12   |
+| 4.12 (2019-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.12   |
 | 4.11 (2019-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.11   |
 | 4.10 (2018-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.10   |
 | 4.9 (2018-09)                    | https://dist.springsource.org/snapshot/GRECLIPSE/e4.9    |
