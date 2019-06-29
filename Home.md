@@ -4,6 +4,7 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 | Date                | News |
 |---------------------|------|
+| June 29th, 2019     | _Groovy-Eclipse 3.4.0 released_! [[3.4.0 Release Notes]] |
 | May 11th, 2019      | [Groovy 3.0b1](http://groovy-lang.org/changelogs/changelog-3.0.0-beta-1.html) support is available in the latest snapshot builds |
 | May 10th, 2019      | [Groovy 2.5.7](http://groovy-lang.org/changelogs/changelog-2.5.7.html) support is available in the latest snapshot builds |
 | May 10th, 2019      | [Groovy 2.4.17](http://groovy-lang.org/changelogs/changelog-2.4.17.html) support is available in the latest snapshot builds |
@@ -26,11 +27,11 @@ Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http:/
 
 ## How to Install
 
-Start with a compatible version of Eclipse (available from http://eclipse.org/downloads/packages). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
+Start with a compatible version of Eclipse (available from https://eclipse.org/downloads/packages). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
 
 _The install directory must be writable by the current user_. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like `C:\Program Files\`. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
 
-Once you have a compatible Eclipse installed, then [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=321859 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client") or follow these steps:
+Once you have a compatible Eclipse installed, then [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](https://marketplace.eclipse.org/marketplace-client-intro?mpc_install=321859 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client") or follow these steps:
 
 1. Go to _Help > Install New Software..._
 1. Click on _Add..._
@@ -54,6 +55,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level                    | Release Update Site                                     |
 |----------------------------------|---------------------------------------------------------|
+| 4.12 (2019-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.12   |
 | 4.11 (2019-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.11   |
 | 4.10 (2018-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.10   |
 | 4.9 (2018-09)                    | https://dist.springsource.org/release/GRECLIPSE/e4.9    |
@@ -81,7 +83,6 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 | 4.10 (2018-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.10   |
 | 4.9 (2018-09)                    | https://dist.springsource.org/snapshot/GRECLIPSE/e4.9    |
 | 4.8 (Photon)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.8    |
-| 4.7 (Oxygen)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.7    |
 
 
 ## Developer Resources
