@@ -43,17 +43,18 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
             <indy/><!-- optional; supported by batch 2.4.12-04+ -->
             <configScript>config.groovy</configScript><!-- optional; supported by batch 2.4.13-02+ -->
           </compilerArguments>
+          <failOnWarning>true</failOnWarning><!-- optional; supported by batch 2.5.8-02+ -->
         </configuration>
         <dependencies>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>3.3.0-01</version>
+            <version>3.5.0-01</version>
           </dependency>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>2.5.6-01</version>
+            <version>2.5.8-02</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -73,7 +74,7 @@ Remember that you still need to specify a Groovy artifact as a build dependency 
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy</artifactId>
     <classifier>indy</classifier>
-    <version>2.5.6</version>
+    <version>2.5.8</version>
   </dependency>
   ...
 </dependencies>
@@ -104,7 +105,7 @@ If your project has no Java files and you don't want to add an empty file in `sr
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>3.3.0-01</version>
+    <version>3.5.0-01</version>
     <extensions>true</extensions>
   </plugin>
   ...
