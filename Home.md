@@ -1,31 +1,32 @@
-Groovy-Eclipse provides Eclipse and Maven support for the [Apache Groovy](http://groovy-lang.org) programming language.
+This project provides Eclipse and Maven support for the [Apache Groovy](http://groovy-lang.org) programming language.
 
 ## News
 
-| Date                | News |
-|---------------------|------|
-| August 8th, 2019    | [Groovy 3.0b3](http://groovy-lang.org/changelogs/changelog-3.0.0-beta-3.html) support is available in the latest snapshot builds |
-| August 7th, 2019    | [Groovy 2.5.8](http://groovy-lang.org/changelogs/changelog-2.5.8.html) support is available in the latest snapshot builds |
-| July 16th, 2019     | [Groovy 3.0b2](http://groovy-lang.org/changelogs/changelog-3.0.0-beta-2.html) support is available in the latest snapshot builds |
-| July 15th, 2019     | Snapshot builds for Eclipse 2019-09 are now available |
-| June 29th, 2019     | _Groovy-Eclipse 3.4.0 released_! [[3.4.0 Release Notes]] |
-| May 11th, 2019      | [Groovy 3.0b1](http://groovy-lang.org/changelogs/changelog-3.0.0-beta-1.html) support is available in the latest snapshot builds |
-| May 10th, 2019      | [Groovy 2.5.7](http://groovy-lang.org/changelogs/changelog-2.5.7.html) support is available in the latest snapshot builds |
-| May 10th, 2019      | [Groovy 2.4.17](http://groovy-lang.org/changelogs/changelog-2.4.17.html) support is available in the latest snapshot builds |
-| April 12th, 2019    | Snapshot builds for Eclipse 2019-06 are now available |
-| March 29th, 2019    | _Groovy-Eclipse 3.3.0 released_! [[3.3.0 Release Notes]] |
-| February 4th, 2019  | [Groovy 2.5.6](http://groovy-lang.org/changelogs/changelog-2.5.6.html) support is available in the latest snapshot builds |
-| January 19th, 2019  | Snapshot builds for Eclipse 2019-03 are now available |
-| December 29th, 2018 | _Groovy-Eclipse 3.2.0 released_! [[3.2.0 Release Notes]] |
-| December 23rd, 2018 | [Groovy 2.5.5](http://groovy-lang.org/changelogs/changelog-2.5.5.html) support is available in the latest snapshot builds |
-| December 13th, 2018 | [Groovy 2.4.16](http://groovy-lang.org/changelogs/changelog-2.4.16.html) support is available in the latest snapshot builds |
-| November 12th, 2018 | [Groovy 2.5.4](http://groovy-lang.org/changelogs/changelog-2.5.4.html) support is available in the latest snapshot builds |
-| October 28th, 2018  | Snapshot builds for Eclipse 2018-12 are now available |
-| October 22nd, 2018  | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
-| October 14th, 2018  | [Groovy 2.5.3](http://groovy-lang.org/changelogs/changelog-2.5.3.html) support is available in the latest snapshot builds |
-| August 28th, 2018   | Snapshot builds for Eclipse 2018-09 are now available |
-| August 14th, 2018   | [Groovy 2.5.2](http://groovy-lang.org/changelogs/changelog-2.5.2.html) support is available in the latest snapshot builds |
-| August 2nd, 2018    | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes]] |
+| Date                 | News |
+|----------------------|------|
+| September 29th, 2019 | _Groovy-Eclipse 3.5.0 released_! [[3.5.0 Release Notes]] |
+| August 8th, 2019     | [Groovy 3.0b3](http://groovy-lang.org/changelogs/changelog-3.0.0-beta-3.html) support is available in the latest snapshot builds |
+| August 7th, 2019     | [Groovy 2.5.8](http://groovy-lang.org/changelogs/changelog-2.5.8.html) support is available in the latest snapshot builds |
+| July 16th, 2019      | [Groovy 3.0b2](http://groovy-lang.org/changelogs/changelog-3.0.0-beta-2.html) support is available in the latest snapshot builds |
+| July 15th, 2019      | Snapshot builds for Eclipse 2019-09 are now available |
+| June 29th, 2019      | _Groovy-Eclipse 3.4.0 released_! [[3.4.0 Release Notes]] |
+| May 11th, 2019       | [Groovy 3.0b1](http://groovy-lang.org/changelogs/changelog-3.0.0-beta-1.html) support is available in the latest snapshot builds |
+| May 10th, 2019       | [Groovy 2.5.7](http://groovy-lang.org/changelogs/changelog-2.5.7.html) support is available in the latest snapshot builds |
+| May 10th, 2019       | [Groovy 2.4.17](http://groovy-lang.org/changelogs/changelog-2.4.17.html) support is available in the latest snapshot builds |
+| April 12th, 2019     | Snapshot builds for Eclipse 2019-06 are now available |
+| March 29th, 2019     | _Groovy-Eclipse 3.3.0 released_! [[3.3.0 Release Notes]] |
+| February 4th, 2019   | [Groovy 2.5.6](http://groovy-lang.org/changelogs/changelog-2.5.6.html) support is available in the latest snapshot builds |
+| January 19th, 2019   | Snapshot builds for Eclipse 2019-03 are now available |
+| December 29th, 2018  | _Groovy-Eclipse 3.2.0 released_! [[3.2.0 Release Notes]] |
+| December 23rd, 2018  | [Groovy 2.5.5](http://groovy-lang.org/changelogs/changelog-2.5.5.html) support is available in the latest snapshot builds |
+| December 13th, 2018  | [Groovy 2.4.16](http://groovy-lang.org/changelogs/changelog-2.4.16.html) support is available in the latest snapshot builds |
+| November 12th, 2018  | [Groovy 2.5.4](http://groovy-lang.org/changelogs/changelog-2.5.4.html) support is available in the latest snapshot builds |
+| October 28th, 2018   | Snapshot builds for Eclipse 2018-12 are now available |
+| October 22nd, 2018   | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
+| October 14th, 2018   | [Groovy 2.5.3](http://groovy-lang.org/changelogs/changelog-2.5.3.html) support is available in the latest snapshot builds |
+| August 28th, 2018    | Snapshot builds for Eclipse 2018-09 are now available |
+| August 14th, 2018    | [Groovy 2.5.2](http://groovy-lang.org/changelogs/changelog-2.5.2.html) support is available in the latest snapshot builds |
+| August 2nd, 2018     | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes]] |
 
 
 ## How to Install
@@ -58,6 +59,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level                    | Release Update Site                                     |
 |----------------------------------|---------------------------------------------------------|
+| 4.13 (2019-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.13   |
 | 4.12 (2019-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.12   |
 | 4.11 (2019-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.11   |
 | 4.10 (2018-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.10   |
@@ -79,14 +81,13 @@ Or, you can choose to install a development build, see below for more update sit
 
 Use one of these update sites to install the very latest Groovy-Eclipse fixes and features. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
 
-| Eclipse Level                    | Snapshot Update Site                                     |
-|----------------------------------|----------------------------------------------------------|
-| 4.13 (2019-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.13   |
-| 4.12 (2019-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.12   |
-| 4.11 (2019-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.11   |
-| 4.10 (2018-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.10   |
-| 4.9 (2018-09)                    | https://dist.springsource.org/snapshot/GRECLIPSE/e4.9    |
-| 4.8 (Photon)                     | https://dist.springsource.org/snapshot/GRECLIPSE/e4.8    |
+| Eclipse Level                    | Snapshot Update Site                                    |
+|----------------------------------|---------------------------------------------------------|
+| 4.13 (2019-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.13  |
+| 4.12 (2019-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.12  |
+| 4.11 (2019-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.11  |
+| 4.10 (2018-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.10  |
+| 4.9  (2018-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.9   |
 
 
 ## Developer Resources
