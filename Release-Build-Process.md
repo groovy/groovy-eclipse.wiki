@@ -15,7 +15,7 @@ The variable ${bamboo.release} is set by default to `-Psnapshot`.  This will res
 
 ## Preparation
 
-_Check the root pom.xml release profile_.  Ensure that the version number and update site location are set as intended.  For example:
+Check the root `pom.xml` _release_ profile.  Ensure that the version number and update site location are set as intended.  For example:
 
 	<profile>
 		<id>release</id>
@@ -29,7 +29,7 @@ _Check the root pom.xml release profile_.  Ensure that the version number and up
 
 Ensure your changes are committed and pushed.
 
-Ideally you are then able to get all CI builds running "green" at this point.  If so, tag this 'good' commit as the one you will be promoting to a release.
+Ideally you are then able to get all CI builds running "green" at this point.  If so, tag this "good" commit as the one you will be promoting to a release.
 
 	git tag v3.5.0
 	git push --tags
@@ -40,12 +40,12 @@ Ideally you are then able to get all CI builds running "green" at this point.  I
 You have to repeat the following process for each one of the Eclipse targets.
 
 1. Open https://build.spring.io/browse/GRECLIPSE
-1. Click the build you want to run.
-1. Click the "Run" pull down and select "Run Customized...".
-1. Set "Revision" to a release tag. E.g "v3.5.0"
+1. Click the build you want to run
+1. Click the _Run_ pull down and select _Run Customized..._
+1. Set "Revision" to the release tag
 1. Click _Override a variable_
-1. Set "release" to "-Prelease"
-1. Click "Run"
+1. Set "release" to `-Prelease`
+1. Click _Run_
 
 Since the 2.9.0 Release we are staging the release to a set of version-specific update sites.  For example:
 
@@ -58,9 +58,9 @@ Once officially released, the latest release is made available from a series of 
 
 ## Creating the GitHub Release
 
-Go to https://github.com/groovy/groovy-eclipse/releases and click "Draft a new release".  Enter the tag and add a link to the release notes in the description field.
+Go to https://github.com/groovy/groovy-eclipse/releases and click _Draft a new release_.  Enter the release tag and add a link to the release notes in the description field.
 
 
 ## Bumping Version Numbers
 
-After the release is done, all the version numbers in the git repo should be bumped to the next version.  The easiest way to do this is import the 'ROOT' project as a general project into your workspace (to avoid missing some projects you have not imported), close all other project and use text search to find and replace all the version numbers in the root project.  There are unfortunately a lot of references.  Take care not to replace accidental matches.
+After the release is done, all the version numbers in the git repo should be bumped to the next version.  The easiest way to do this is import the groovy-eclipse project as a general project into your workspace (to avoid missing some projects you have not imported) and use text search to find and replace all the version numbers in the project.  There are unfortunately a lot of references.  Take care not to replace accidental matches.
