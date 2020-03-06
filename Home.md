@@ -4,6 +4,7 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 
 | Date                 | News |
 |----------------------|------|
+| March 6th, 2020      | [Groovy 2.5.10](http://groovy-lang.org/changelogs/changelog-2.5.10.html) support is available in the latest snapshot builds |
 | March 3rd, 2020      | [Groovy 2.4.19](http://groovy-lang.org/changelogs/changelog-2.4.19.html) support is available in the latest snapshot builds |
 | February 17th, 2020  | [Groovy 3.0.1](http://groovy-lang.org/changelogs/changelog-3.0.1.html) support is available in the latest snapshot builds |
 | February 10th, 2020  | [Groovy 3.0.0](http://groovy-lang.org/changelogs/changelog-3.0.0.html) support is available in the latest snapshot builds |
@@ -22,14 +23,9 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 | February 4th, 2019   | [Groovy 2.5.6](http://groovy-lang.org/changelogs/changelog-2.5.6.html) support is available in the latest snapshot builds |
 | January 19th, 2019   | Snapshot builds for Eclipse 2019-03 are now available |
 | December 29th, 2018  | _Groovy-Eclipse 3.2.0 released_! [[3.2.0 Release Notes]] |
-| December 23rd, 2018  | [Groovy 2.5.5](http://groovy-lang.org/changelogs/changelog-2.5.5.html) support is available in the latest snapshot builds |
-| December 13th, 2018  | [Groovy 2.4.16](http://groovy-lang.org/changelogs/changelog-2.4.16.html) support is available in the latest snapshot builds |
-| November 12th, 2018  | [Groovy 2.5.4](http://groovy-lang.org/changelogs/changelog-2.5.4.html) support is available in the latest snapshot builds |
 | October 28th, 2018   | Snapshot builds for Eclipse 2018-12 are now available |
 | October 22nd, 2018   | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
-| October 14th, 2018   | [Groovy 2.5.3](http://groovy-lang.org/changelogs/changelog-2.5.3.html) support is available in the latest snapshot builds |
 | August 28th, 2018    | Snapshot builds for Eclipse 2018-09 are now available |
-| August 14th, 2018    | [Groovy 2.5.2](http://groovy-lang.org/changelogs/changelog-2.5.2.html) support is available in the latest snapshot builds |
 | August 2nd, 2018     | _Groovy-Eclipse 3.0.0 released_! [[3.0.0 Release Notes]] |
 
 
