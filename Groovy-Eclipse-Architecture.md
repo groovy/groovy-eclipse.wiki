@@ -2,7 +2,7 @@ When working on the Groovy-Eclipse code base it is important to know about its b
 
 # High-level perspective
 
-The best place to get an overview of the conceptual architecture is in this [Blog article](https://spring.io/blog/2009/07/30/a-groovier-eclipse-experience).
+The best place to get an overview of the conceptual architecture is in [this post](https://spring.io/blog/2009/07/30/a-groovier-eclipse-experience) and [this post](http://contraptionsforprogramming.blogspot.com/2009/11/how-type-inferencing-for-groovy-in.html).
 
 # Patching Bundles
 
@@ -22,11 +22,14 @@ The patch consists of a 'feature' bundle and two 'plugin' bundles. The patch is 
 Care should be taken to compile / test / install always the right version of the patch according to the host eclipse version.
 
 The patch is found on disk in these directories:
-- jdt-patch/e47
-- jdt-patch/e48
 - jdt-patch/e49
 - jdt-patch/e410
 - jdt-patch/e411
+- jdt-patch/e412
+- jdt-patch/e413
+- jdt-patch/e414
+- jdt-patch/e415
+- jdt-patch/e416
 
 Directory names indicate the target version of Eclipse.
 
