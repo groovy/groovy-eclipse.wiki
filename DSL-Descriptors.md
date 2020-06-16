@@ -1062,8 +1062,8 @@ The following methods are available (for completeness, we include `property` aga
 declares a new property. The full form is like this. Name is the only required field:
 
 ```groovy
-property name : "nameOfTask", type: String, declaringType: "java.lang.String", isStatic : false,
-    isDeprecated: false, provider : "A readable name for your DSL",
+property name : "nameOfTask", type: String, declaringType: "java.lang.String", readOnly: true,
+    isStatic : false, isDeprecated: false, provider : "A readable name for your DSL",
     doc : "<b>Enter javadoc here</b> html is supported"
 ```
 
