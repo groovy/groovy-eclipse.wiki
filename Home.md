@@ -4,6 +4,7 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 
 | Date                 | News |
 |----------------------|------|
+| June 30th, 2020      | _Groovy-Eclipse 3.8.0 released_! [[3.8.0 Release Notes]] |
 | May 21st, 2020       | [Groovy 3.0.4](http://groovy-lang.org/changelogs/changelog-3.0.4.html) support is available in the latest snapshot builds |
 | May 21st, 2020       | [Groovy 2.5.12](http://groovy-lang.org/changelogs/changelog-2.5.12.html) support is available in the latest snapshot builds |
 | April 10th, 2020     | Snapshot builds for [Eclipse 2020-06](https://www.eclipse.org/eclipse/news/4.16/) are now available |
@@ -65,6 +66,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level                    | Release Update Site                                     |
 |----------------------------------|---------------------------------------------------------|
+| 4.16 (2020-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.16   |
 | 4.15 (2020-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.15   |
 | 4.14 (2019-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.14   |
 | 4.13 (2019-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.13   |
