@@ -4,13 +4,13 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 
 | Date                 | News |
 |----------------------|------|
+| September 29th, 2020 | [Groovy 3.0.6](http://groovy-lang.org/changelogs/changelog-3.0.6.html) support is available in the latest snapshot builds |
 | August 23rd, 2020    | [Groovy 3.0.5](http://groovy-lang.org/changelogs/changelog-3.0.5.html), [Groovy 2.5.13](http://groovy-lang.org/changelogs/changelog-2.5.13.html) and [Groovy 2.4.20](http://groovy-lang.org/changelogs/changelog-2.4.20.html) support is available in the latest snapshot builds |
 | July 10th, 2020      | Snapshot builds for [Eclipse 2020-09](https://www.eclipse.org/eclipse/news/4.17/) are now available |
 | June 30th, 2020      | _Groovy-Eclipse 3.8.0 released_! [[3.8.0 Release Notes]] |
 | May 21st, 2020       | [Groovy 3.0.4](http://groovy-lang.org/changelogs/changelog-3.0.4.html) and [Groovy 2.5.12](http://groovy-lang.org/changelogs/changelog-2.5.12.html) support is available in the latest snapshot builds |
 | April 10th, 2020     | Snapshot builds for [Eclipse 2020-06](https://www.eclipse.org/eclipse/news/4.16/) are now available |
-| April 10th, 2020     | [Groovy 3.0.3](http://groovy-lang.org/changelogs/changelog-3.0.3.html) support is available in the latest snapshot builds |
-| April 10th, 2020     | [Groovy 2.5.11](http://groovy-lang.org/changelogs/changelog-2.5.11.html) support is available in the latest snapshot builds |
+| April 10th, 2020     | [Groovy 3.0.3](http://groovy-lang.org/changelogs/changelog-3.0.3.html) and [Groovy 2.5.11](http://groovy-lang.org/changelogs/changelog-2.5.11.html) support is available in the latest snapshot builds |
 | March 31st, 2020     | _Groovy-Eclipse 3.7.0 released_! [[3.7.0 Release Notes]] |
 | March 8th, 2020      | [Groovy 3.0.2](http://groovy-lang.org/changelogs/changelog-3.0.2.html) support is available in the latest snapshot builds |
 | March 6th, 2020      | [Groovy 2.5.10](http://groovy-lang.org/changelogs/changelog-2.5.10.html) support is available in the latest snapshot builds |
