@@ -31,6 +31,7 @@ The patch is found on disk in these directories:
 - jdt-patch/e415
 - jdt-patch/e416
 - jdt-patch/e417
+- jdt-patch/e418
 
 Directory names indicate the target version of Eclipse.
 
@@ -61,7 +62,6 @@ Besides patching eclipse JDT we also patch Groovyc.
 ### Plugins
 
 These numbered bundles patch different versions of Groovy:
-- org.codehaus.groovy24
 - org.codehaus.groovy25
 - org.codehaus.groovy30
 
@@ -76,6 +76,5 @@ Changes in these plugins are sensitive because they could change the behavior of
 ### Features
 
 For each 'org.codehaus.groovyXX' plugin there is a corresponding eclipse feature:
-- Feature-org.codehaus.groovy24.feature
 - Feature-org.codehaus.groovy25.feature
 - Feature-org.codehaus.groovy30.feature
