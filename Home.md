@@ -81,8 +81,6 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 | 4.4 (Luna)                       | https://dist.springsource.org/release/GRECLIPSE/e4.4    |
 | 4.3j8 (Kepler with Java 8 patch) | https://dist.springsource.org/release/GRECLIPSE/e4.3-j8 |
 | 4.3 (Kepler)                     | https://dist.springsource.org/release/GRECLIPSE/e4.3    |
-| 4.2 and 3.8 (Juno)               | https://dist.springsource.org/release/GRECLIPSE/e4.2    |
-| 3.7 (Indigo)                     | https://dist.springsource.org/release/GRECLIPSE/e3.7    |
 
 Or, you can choose to install a development build, see below for more update sites. In general, our development builds are quite stable.
 
