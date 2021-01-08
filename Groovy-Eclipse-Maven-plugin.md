@@ -55,7 +55,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>3.0.6-01</version>
+            <version>3.0.7-02</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -75,7 +75,7 @@ Remember that you still need to specify a Groovy artifact as a build dependency 
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy</artifactId>
     <classifier>indy</classifier>
-    <version>3.0.6</version>
+    <version>3.0.7</version>
   </dependency>
   ...
 </dependencies>
@@ -195,7 +195,7 @@ Whether or not the Groovy-Eclipse compiler plugin for Maven is appropriate for y
 <dependency>
   <groupId>org.projectlombok</groupId>
   <artifactId>lombok</artifactId>
-  <version>1.18.12</version>
+  <version>1.18.16</version>
 </dependency>
 ```
 

@@ -4,6 +4,7 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 
 | Date                 | News |
 |----------------------|------|
+| January 8th, 2021    | Snapshot builds for [Eclipse 2021-03](https://www.eclipse.org/eclipse/news/4.19/) are now available |
 | December 31st, 2020  | _Groovy-Eclipse 4.0.0 released_! [[4.0.0 Release Notes]] |
 | December 22nd, 2020  | [Groovy 4.0.0-alpha-2](http://groovy-lang.org/changelogs/changelog-4.0.0-alpha-2.html) support is available in the latest snapshot builds |
 | December 3rd, 2020   | [Groovy 3.0.7](http://groovy-lang.org/changelogs/changelog-3.0.7.html), [Groovy 2.5.14](http://groovy-lang.org/changelogs/changelog-2.5.14.html) and [Groovy 2.4.21](http://groovy-lang.org/changelogs/changelog-2.4.21.html) support is available in the latest snapshot builds |
@@ -93,6 +94,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
+| 4.19 (2021-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.19  |
 | 4.18 (2020-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.18  |
 | 4.17 (2020-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.17  |
 | 4.16 (2020-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.16  |
