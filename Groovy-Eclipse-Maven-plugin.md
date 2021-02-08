@@ -1,33 +1,13 @@
 Groovy-Eclipse provides a compiler adapter plugin for Maven, making it is possible to co-locate and compile your Groovy and Java sources using the Groovy-Eclipse batch compiler.
 
-Current version of the `groovy-eclipse-compiler` adapter: [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion)
+Current version of the `groovy-eclipse-compiler` adapter: ![](https://img.shields.io/maven-central/v/org.codehaus.groovy/groovy-eclipse-compiler)
 
-Current version of the `groovy-eclipse-batch` compiler:   [ ![Download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion)
+Current version of the `groovy-eclipse-batch` compiler:   ![](https://img.shields.io/maven-central/v/org.codehaus.groovy/groovy-eclipse-batch)
 
 
 ## How to use the compiler plugin - Setting up the POM
 
 Complete POM examples can be found in the [groovy-eclipse-compiler-tests](https://github.com/groovy/groovy-eclipse/tree/master/extras/groovy-eclipse-compiler-tests/src/it) project.
-
-<!--Many versions of the compiler plugins are available from Maven Central. To enable retrieval of the newest batch compiler and compiler adapter artifacts, add a plugin repository for Groovy's Maven Bintray:
-
-```xml
-<pluginRepositories>
-  <pluginRepository>
-    <id>bintray</id>
-    <name>Groovy Bintray</name>
-    <url>https://dl.bintray.com/groovy/maven</url>
-    <releases>
-      <updatePolicy>never</updatePolicy>
-    </releases>
-    <snapshots>
-      <enabled>false</enabled>
-    </snapshots>
-  </pluginRepository>
-  ...
-</pluginRepositories>
-```
--->
 
 In the build plugin section, change the compiler used by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/). Like the [javac ant task](http://ant.apache.org/manual/Tasks/javac.html), the `maven-compiler-plugin` does not actually compile, but rather delegates the compilation to a different artifact (in our case, the `groovy-eclipse-batch` artifact):
 

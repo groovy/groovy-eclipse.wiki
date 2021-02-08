@@ -55,10 +55,10 @@ Once you have a compatible Eclipse installed, then [![Drag to your running Eclip
 
 ## Maven Artifacts
 
-Maven [[compiler adapters|Groovy-Eclipse-Maven-plugin]]:
+Maven [[compiler plugins|Groovy-Eclipse-Maven-plugin]]:
 
-- [groovy-eclipse-batch](https://bintray.com/groovy/maven/groovy-eclipse-batch)  [ ![download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-batch/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-batch/_latestVersion)
-- [groovy-eclipse-compiler](https://bintray.com/groovy/maven/groovy-eclipse-compiler)  [ ![download](https://api.bintray.com/packages/groovy/maven/groovy-eclipse-compiler/images/download.svg) ](https://bintray.com/groovy/maven/groovy-eclipse-compiler/_latestVersion)
+- [groovy-eclipse-batch](https://search.maven.org/artifact/org.codehaus.groovy/groovy-eclipse-batch)  ![](https://img.shields.io/maven-central/v/org.codehaus.groovy/groovy-eclipse-batch)
+- [groovy-eclipse-compiler](https://search.maven.org/artifact/org.codehaus.groovy/groovy-eclipse-compiler)  ![](https://img.shields.io/maven-central/v/org.codehaus.groovy/groovy-eclipse-compiler)
 
 
 ## Releases
