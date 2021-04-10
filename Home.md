@@ -4,6 +4,7 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 
 | Date                 | News |
 |----------------------|------|
+| April 10th, 2021     | Snapshot builds for [Eclipse 2021-06](https://www.eclipse.org/eclipse/news/4.20/) are now available |
 | March 31st, 2021     | _Groovy-Eclipse 4.1.0 released_! [[4.1.0 Release Notes]] |
 | January 8th, 2021    | Snapshot builds for [Eclipse 2021-03](https://www.eclipse.org/eclipse/news/4.19/) are now available |
 | December 31st, 2020  | _Groovy-Eclipse 4.0.0 released_! [[4.0.0 Release Notes]] |
@@ -34,7 +35,6 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 | December 29th, 2018  | _Groovy-Eclipse 3.2.0 released_! [[3.2.0 Release Notes]] |
 | October 28th, 2018   | Snapshot builds for [Eclipse 2018-12](https://www.eclipse.org/eclipse/news/4.10/) are now available |
 | October 22nd, 2018   | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
-| August 28th, 2018    | Snapshot builds for [Eclipse 2018-09](https://www.eclipse.org/eclipse/news/4.9/) are now available |
 
 
 ## How to Install
@@ -95,6 +95,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
+| 4.20 (2021-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.20  |
 | 4.19 (2021-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.19  |
 | 4.18 (2020-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.18  |
 | 4.17 (2020-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.17  |
