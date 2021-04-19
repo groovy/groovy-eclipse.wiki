@@ -35,7 +35,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>3.0.7-02</version>
+            <version>3.0.8-01</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -55,7 +55,7 @@ Remember that you still need to specify a Groovy artifact as a build dependency 
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy</artifactId>
     <classifier>indy</classifier>
-    <version>3.0.7</version>
+    <version>3.0.8</version>
   </dependency>
   ...
 </dependencies>
