@@ -1,9 +1,12 @@
 This project provides Eclipse and Maven support for the [Apache Groovy](http://groovy-lang.org) programming language.
 
+Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif) ](https://www.paypal.com/donate?hosted_button_id=PJP34LVHEZRBY)
+
 ## News
 
 | Date                 | News |
 |----------------------|------|
+| June 30th, 2021      | _Groovy-Eclipse 4.2.0 released_! [[4.2.0 Release Notes]] |
 | April 19th, 2021     | [Groovy 3.0.8](http://groovy-lang.org/changelogs/changelog-3.0.8.html) support is available in the latest snapshot builds |
 | April 16th, 2021     | [Groovy 4.0.0-alpha-3](http://groovy-lang.org/changelogs/changelog-4.0.0-alpha-3.html) support is available in the latest snapshot builds |
 | April 10th, 2021     | Snapshot builds for [Eclipse 2021-06](https://www.eclipse.org/eclipse/news/4.20/) are now available |
@@ -32,16 +35,11 @@ This project provides Eclipse and Maven support for the [Apache Groovy](http://g
 | July 15th, 2019      | Snapshot builds for [Eclipse 2019-09](https://www.eclipse.org/eclipse/news/4.13/) are now available |
 | June 29th, 2019      | _Groovy-Eclipse 3.4.0 released_! [[3.4.0 Release Notes]] |
 | April 12th, 2019     | Snapshot builds for [Eclipse 2019-06](https://www.eclipse.org/eclipse/news/4.12/) are now available |
-| March 29th, 2019     | _Groovy-Eclipse 3.3.0 released_! [[3.3.0 Release Notes]] |
-| January 19th, 2019   | Snapshot builds for [Eclipse 2019-03](https://www.eclipse.org/eclipse/news/4.11/) are now available |
-| December 29th, 2018  | _Groovy-Eclipse 3.2.0 released_! [[3.2.0 Release Notes]] |
-| October 28th, 2018   | Snapshot builds for [Eclipse 2018-12](https://www.eclipse.org/eclipse/news/4.10/) are now available |
-| October 22nd, 2018   | _Groovy-Eclipse 3.1.0 released_! [[3.1.0 Release Notes]] |
 
 
 ## How to Install
 
-Start with a compatible version of Eclipse (available from https://eclipse.org/downloads/packages). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Java EE Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
+Start with a compatible version of Eclipse (available from https://eclipse.org/downloads/packages). Since **Groovy-Eclipse relies on the Eclipse Java Development Tools** (JDT), almost any flavor of Eclipse that includes the JDT will be compatible.  This includes the Eclipse IDE for Java Developers, Eclipse IDE for Enterprise Java and Web Developers, Eclipse IDE for Eclipse Committers, etc.  Flavors such as Eclipse IDE for C/C++ or PHP Developers are not compatible without the addition of the JDT feature.
 
 _The install directory must be writable by the current user_. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like `C:\Program Files\`. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
 
@@ -69,6 +67,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level                    | Release Update Site                                     |
 |----------------------------------|---------------------------------------------------------|
+| 4.20 (2021-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.20   |
 | 4.19 (2021-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.19   |
 | 4.18 (2020-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.18   |
 | 4.17 (2020-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.17   |

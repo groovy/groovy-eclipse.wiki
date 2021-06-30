@@ -1,9 +1,125 @@
+- [3.3.0](#330)
 - [3.2.0](#320)
 - [3.1.0](#310)
 - [3.0.0](#300)
 - [2.9.2](#292)
 - [2.9.1](#291)
 - [2.9.0](#290)
+
+# 3.3.0
+
+Greclipse 3.3.0 was released on March 29th 2019.
+
+## New and Noteworthy
+
+### Support for new versions of Groovy
+- Groovy 2.5.6
+- Groovy 3.0a4 *new*
+
+![Groovy 3 examples](images/3.3.0/parrot-parser-support.png)
+
+The new Parrot Parser is disabled by default in Groovy 3.  To enable it, add `-Dgroovy.antlr4=true` to your *eclipse.ini* file after the `-vmargs` line or add a compiler config script to your project with `configuration.pluginFactory = org.codehaus.groovy.control.ParserPluginFactory.antlr4(configuration)`.  Please note that parser recovery is not implemented for the Parrot Parser, so your editing experience may be sub-par in this mode.
+
+### Support for new version of Eclipse
+- Eclipse 4.11 (2019-03)
+
+![empty workspace](images/3.3.0/empty-workspace.png)
+
+### Security of build process and external references
+
+References in metadata and maven builds have been changed to https where possible.
+
+### Preference dialogs
+
+![Groovy prefs panel](images/3.3.0/prefs-panel-groovy.png)
+
+![Editor prefs panel](images/3.3.0/prefs-panel-editor.png)
+
+![Project Compiler prefs panel](images/3.3.0/prefs-panel-project-compiler.png)
+
+![Worksapce Compiler prefs panel](images/3.3.0/prefs-panel-compiler.png)
+
+### Content Assist and Quick Fixes
+- closures within closures
+- filtering for new accessor methods
+- quick fixes for correcting modifier issues
+- `@groovy.transform.NamedParam` on constructors
+
+### Call Hierarchy and Find Occurrences
+- constructor and methods with default parameter(s)
+- anonymous inner class constructor calls
+- `@groovy.lang.Newify` constructor calls
+
+### Type Inferencing and Syntax Highlighting
+- Closure-specific methods and properties
+- extension methods used in type that implements Iterable, etc.
+- Spock test method with data table
+- private field of super type
+- bounded generics as method return type
+- category method pointer
+- overloaded property setter
+- missing properties that look like method references
+
+
+## Resolved Issues
+
+- [413](https://github.com/groovy/groovy-eclipse/issues/413): Add support for Groovy 3.0
+- [611](https://github.com/groovy/groovy-eclipse/issues/611): Add quick fixes for fixing modifiers when attempting to reduce visibility of override method
+- [612](https://github.com/groovy/groovy-eclipse/issues/612): Add quick fix for attempt to override final method
+- [637](https://github.com/groovy/groovy-eclipse/issues/637): Add @NamedParam support for constructors
+- [721](https://github.com/groovy/groovy-eclipse/issues/721): Want a way to disable "combining closures with only one statement into one line"
+- [723](https://github.com/groovy/groovy-eclipse/issues/723): Improper constructor name on Groovy class after copy-and-paste
+- [742](https://github.com/groovy/groovy-eclipse/issues/742): Add support for Eclipse 4.11
+- [773](https://github.com/groovy/groovy-eclipse/issues/773): Default parameters: wrong Call Hiearchy results found for method call
+- [775](https://github.com/groovy/groovy-eclipse/issues/775): Default parameters: constructor call not found by Call Hierarchy
+- [776](https://github.com/groovy/groovy-eclipse/issues/776): Default parameters: wrong signature considered when invoking Call Hierarchy from a method/constructor call omitting optional parameters
+- [784](https://github.com/groovy/groovy-eclipse/issues/784): Missing reference to setter when in with { }
+- [786](https://github.com/groovy/groovy-eclipse/issues/786): DSLD: missing content assist proposals for isThisType pointcut
+- [787](https://github.com/groovy/groovy-eclipse/issues/787): Outer references proposed before self references in Code Assist within 'with' closure
+- [788](https://github.com/groovy/groovy-eclipse/issues/788): No references found for members of Groovy class referenced within 'with' closure
+- [789](https://github.com/groovy/groovy-eclipse/issues/789): No code assist for 'super(' and 'this('
+- [790](https://github.com/groovy/groovy-eclipse/issues/790): Constructor with defaulted parameter is interfering with breakpoint location
+- [792](https://github.com/groovy/groovy-eclipse/issues/792): the 'org.codehaus.groovy.eclipse.codeassist.completion' plug-in and throw a runtime exception when type "0."
+- [796](https://github.com/groovy/groovy-eclipse/issues/796): Call Hierarchy and Find References support for @Newify constructor call expressions
+- [797](https://github.com/groovy/groovy-eclipse/issues/797): Call Hierarchy and Find References support for @Newify(Type) constructor call expressions
+- [798](https://github.com/groovy/groovy-eclipse/issues/798): Call Hierarchy and Find References support for anonymous inner constructor call expressions
+- [801](https://github.com/groovy/groovy-eclipse/issues/801): Type inferencing of overloaded property setter
+- [802](https://github.com/groovy/groovy-eclipse/issues/802): Type inferencing of missing properties that look like method references
+- [803](https://github.com/groovy/groovy-eclipse/issues/803): Missing field completion in nested with closure
+- [804](https://github.com/groovy/groovy-eclipse/issues/804): Type inferencing of category method pointer
+- [805](https://github.com/groovy/groovy-eclipse/issues/805): Add support for Groovy 2.5.6
+- [808](https://github.com/groovy/groovy-eclipse/issues/808): ArrayIndexOutOfBoundsException using content assist
+- [809](https://github.com/groovy/groovy-eclipse/issues/809): Fix type inferencing for Closure-specific methods and properties
+- [810](https://github.com/groovy/groovy-eclipse/issues/810): Fix type inferencing for extension methods used in type that implements Iterable, etc.
+- [812](https://github.com/groovy/groovy-eclipse/issues/812): Fix type inferencing for Spock test method with data table
+- [815](https://github.com/groovy/groovy-eclipse/issues/815): Fix type inferencing for private field of super type
+- [825](https://github.com/groovy/groovy-eclipse/issues/825): Fix type inferencing for bounded generics as method return type
+- [826](https://github.com/groovy/groovy-eclipse/issues/826): ArrayIndexOutOfBoundsException - Type Inference
+- [827](https://github.com/groovy/groovy-eclipse/issues/827): Fix code select for method call with named and positional arguments
+- [836](https://github.com/groovy/groovy-eclipse/issues/836): Fix type inferencing for indirect static method under CompileStatic
+- [837](https://github.com/groovy/groovy-eclipse/issues/837): Content assist missing proposals for indirect static members
+- [840](https://github.com/groovy/groovy-eclipse/issues/840): Fix organize imports for indirect static-star imports
+- [850](https://github.com/groovy/groovy-eclipse/issues/850): Infinite compile time and tons of errors
+- [851](https://github.com/groovy/groovy-eclipse/issues/851): System ClassLoader getting closed by the GroovyParser.clearCache()
+- [862](https://github.com/groovy/groovy-eclipse/issues/862): Improve code assist in field declaration
+
+
+## Update Sites
+
+Use one of the following update sites depending on your version of Eclipse:
+- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.11
+- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.10
+- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.9
+- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.8
+- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.7
+
+Archives of these update sites are also available:
+- [org.codehaus.groovy-3.3.0.xx-201903290242-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.11/org.codehaus.groovy-3.3.0.xx-201903290242-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903290056-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.10/org.codehaus.groovy-3.3.0.xx-201903290056-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903282310-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.9/org.codehaus.groovy-3.3.0.xx-201903282310-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903282124-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.8/org.codehaus.groovy-3.3.0.xx-201903282124-e48-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903281935-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.7/org.codehaus.groovy-3.3.0.xx-201903281935-e47-RELEASE-updatesite.zip)
+
 
 
 # 3.2.0
