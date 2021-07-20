@@ -6,35 +6,36 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| July 20th, 2021      | Snapshot builds for [Eclipse 2021-09](https://www.eclipse.org/eclipse/news/4.21) are now available |
 | June 30th, 2021      | _Groovy-Eclipse 4.2.0 released_! [[4.2.0 Release Notes]] |
 | April 19th, 2021     | [Groovy 3.0.8](http://groovy-lang.org/changelogs/changelog-3.0.8.html) support is available in the latest snapshot builds |
 | April 16th, 2021     | [Groovy 4.0.0-alpha-3](http://groovy-lang.org/changelogs/changelog-4.0.0-alpha-3.html) support is available in the latest snapshot builds |
-| April 10th, 2021     | Snapshot builds for [Eclipse 2021-06](https://www.eclipse.org/eclipse/news/4.20/) are now available |
+| April 10th, 2021     | Snapshot builds for [Eclipse 2021-06](https://www.eclipse.org/eclipse/news/4.20) are now available |
 | March 31st, 2021     | _Groovy-Eclipse 4.1.0 released_! [[4.1.0 Release Notes]] |
-| January 8th, 2021    | Snapshot builds for [Eclipse 2021-03](https://www.eclipse.org/eclipse/news/4.19/) are now available |
+| January 8th, 2021    | Snapshot builds for [Eclipse 2021-03](https://www.eclipse.org/eclipse/news/4.19) are now available |
 | December 31st, 2020  | _Groovy-Eclipse 4.0.0 released_! [[4.0.0 Release Notes]] |
 | December 22nd, 2020  | [Groovy 4.0.0-alpha-2](http://groovy-lang.org/changelogs/changelog-4.0.0-alpha-2.html) support is available in the latest snapshot builds |
 | December 3rd, 2020   | [Groovy 3.0.7](http://groovy-lang.org/changelogs/changelog-3.0.7.html), [Groovy 2.5.14](http://groovy-lang.org/changelogs/changelog-2.5.14.html) and [Groovy 2.4.21](http://groovy-lang.org/changelogs/changelog-2.4.21.html) support is available in the latest snapshot builds |
-| October 9th, 2020    | Snapshot builds for [Eclipse 2020-12](https://www.eclipse.org/eclipse/news/4.18/) are now available |
+| October 9th, 2020    | Snapshot builds for [Eclipse 2020-12](https://www.eclipse.org/eclipse/news/4.18) are now available |
 | September 30th, 2020 | _Groovy-Eclipse 3.9.0 released_! [[3.9.0 Release Notes]] |
 | September 29th, 2020 | [Groovy 3.0.6](http://groovy-lang.org/changelogs/changelog-3.0.6.html) support is available in the latest snapshot builds |
 | August 23rd, 2020    | [Groovy 3.0.5](http://groovy-lang.org/changelogs/changelog-3.0.5.html), [Groovy 2.5.13](http://groovy-lang.org/changelogs/changelog-2.5.13.html) and [Groovy 2.4.20](http://groovy-lang.org/changelogs/changelog-2.4.20.html) support is available in the latest snapshot builds |
-| July 10th, 2020      | Snapshot builds for [Eclipse 2020-09](https://www.eclipse.org/eclipse/news/4.17/) are now available |
+| July 10th, 2020      | Snapshot builds for [Eclipse 2020-09](https://www.eclipse.org/eclipse/news/4.17) are now available |
 | June 30th, 2020      | _Groovy-Eclipse 3.8.0 released_! [[3.8.0 Release Notes]] |
 | May 21st, 2020       | [Groovy 3.0.4](http://groovy-lang.org/changelogs/changelog-3.0.4.html) and [Groovy 2.5.12](http://groovy-lang.org/changelogs/changelog-2.5.12.html) support is available in the latest snapshot builds |
-| April 10th, 2020     | Snapshot builds for [Eclipse 2020-06](https://www.eclipse.org/eclipse/news/4.16/) are now available |
+| April 10th, 2020     | Snapshot builds for [Eclipse 2020-06](https://www.eclipse.org/eclipse/news/4.16) are now available |
 | April 10th, 2020     | [Groovy 3.0.3](http://groovy-lang.org/changelogs/changelog-3.0.3.html) and [Groovy 2.5.11](http://groovy-lang.org/changelogs/changelog-2.5.11.html) support is available in the latest snapshot builds |
 | March 31st, 2020     | _Groovy-Eclipse 3.7.0 released_! [[3.7.0 Release Notes]] |
 | March 8th, 2020      | [Groovy 3.0.2](http://groovy-lang.org/changelogs/changelog-3.0.2.html) support is available in the latest snapshot builds |
 | February 17th, 2020  | [Groovy 3.0.1](http://groovy-lang.org/changelogs/changelog-3.0.1.html) support is available in the latest snapshot builds |
 | February 10th, 2020  | [Groovy 3.0.0](http://groovy-lang.org/changelogs/changelog-3.0.0.html) support is available in the latest snapshot builds |
-| January 10th, 2020   | Snapshot builds for [Eclipse 2020-03](https://www.eclipse.org/eclipse/news/4.15/) are now available |
+| January 10th, 2020   | Snapshot builds for [Eclipse 2020-03](https://www.eclipse.org/eclipse/news/4.15) are now available |
 | December 31st, 2019  | _Groovy-Eclipse 3.6.0 released_! [[3.6.0 Release Notes]] |
-| October 12th, 2019   | Snapshot builds for [Eclipse 2019-12](https://www.eclipse.org/eclipse/news/4.14/) are now available |
+| October 12th, 2019   | Snapshot builds for [Eclipse 2019-12](https://www.eclipse.org/eclipse/news/4.14) are now available |
 | September 29th, 2019 | _Groovy-Eclipse 3.5.0 released_! [[3.5.0 Release Notes]] |
-| July 15th, 2019      | Snapshot builds for [Eclipse 2019-09](https://www.eclipse.org/eclipse/news/4.13/) are now available |
+| July 15th, 2019      | Snapshot builds for [Eclipse 2019-09](https://www.eclipse.org/eclipse/news/4.13) are now available |
 | June 29th, 2019      | _Groovy-Eclipse 3.4.0 released_! [[3.4.0 Release Notes]] |
-| April 12th, 2019     | Snapshot builds for [Eclipse 2019-06](https://www.eclipse.org/eclipse/news/4.12/) are now available |
+| April 12th, 2019     | Snapshot builds for [Eclipse 2019-06](https://www.eclipse.org/eclipse/news/4.12) are now available |
 
 
 ## How to Install
@@ -43,7 +44,9 @@ Start with a compatible version of Eclipse (available from https://eclipse.org/d
 
 _The install directory must be writable by the current user_. Groovy-Eclipse cannot be installed into a shared install. This includes protected directories on windows like `C:\Program Files\`. For more information [Eclipse Bug 395516](https://bugs.eclipse.org/bugs/show_bug.cgi?id=395516).
 
-Once you have a compatible Eclipse installed, then [![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.png)](https://marketplace.eclipse.org/marketplace-client-intro?mpc_install=321859 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client") or follow these steps:
+_The tooling is matched to the JDT version you have installed._ Therefore, it is best to disable any update sites that will update your eclipse release.  Go to _Window > Preferences > Install/Update > Available Software Sites_ and uncheck any entry named "Latest Eclipse ... Release".
+
+Once you have a compatible Eclipse installed, then [ ![Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client](https://marketplace.eclipse.org/sites/all/themes/solstice/public/images/marketplace/btn-install.svg) ](https://marketplace.eclipse.org/marketplace-client-intro?mpc_install=321859 "Drag to your running Eclipse* workspace. *Requires Eclipse Marketplace Client") or follow these steps:
 
 1. Go to _Help > Install New Software..._
 1. Click on _Add..._
@@ -96,6 +99,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
+| 4.21 (2021-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.21  |
 | 4.20 (2021-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.20  |
 | 4.19 (2021-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.19  |
 | 4.18 (2020-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.18  |
@@ -116,4 +120,4 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 - [Groovy-Eclipse development bootstrapping](https://github.com/groovy/groovy-eclipse/blob/master/docs/Getting-Started-with-Groovy-Eclipse-Source-Code.md)
 - Overview of [[Groovy-Eclipse architecture|Groovy Eclipse Architecture]]
 - The [Bamboo CI Server for Groovy-Eclipse](https://build.spring.io/browse/GRECLIPSE)
-- How to [[Build the Maven Batch Compiler|Building Maven Batch Compiler]]
+- How to [[Build the Maven artifacts|Building Maven Batch Compiler]]
