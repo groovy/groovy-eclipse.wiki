@@ -55,7 +55,7 @@ Remember that you still need to specify a Groovy artifact as a build dependency 
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy</artifactId>
     <classifier>indy</classifier>
-    <version>3.0.8</version>
+    <version>3.0.9</version>
   </dependency>
   ...
 </dependencies>
@@ -175,7 +175,7 @@ Whether or not the Groovy-Eclipse compiler plugin for Maven is appropriate for y
 <dependency>
   <groupId>org.projectlombok</groupId>
   <artifactId>lombok</artifactId>
-  <version>1.18.16</version>
+  <version>1.18.20</version>
 </dependency>
 ```
 
