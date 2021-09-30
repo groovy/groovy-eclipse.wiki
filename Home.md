@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| September 30th, 2021 | _Groovy-Eclipse 4.3.0 released_! [[4.3.0 Release Notes]] |
 | September 6th, 2021  | [Groovy 4.0b1](http://groovy-lang.org/changelogs/changelog-4.0.0-beta-1.html), [Groovy 3.0.9](http://groovy-lang.org/changelogs/changelog-3.0.9.html) and [Groovy 2.5.15](http://groovy-lang.org/changelogs/changelog-2.5.15.html) support is available in the latest snapshot builds |
 | July 20th, 2021      | Snapshot builds for [Eclipse 2021-09](https://www.eclipse.org/eclipse/news/4.21) are now available |
 | June 30th, 2021      | _Groovy-Eclipse 4.2.0 released_! [[4.2.0 Release Notes]] |
@@ -34,9 +35,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | December 31st, 2019  | _Groovy-Eclipse 3.6.0 released_! [[3.6.0 Release Notes]] |
 | October 12th, 2019   | Snapshot builds for [Eclipse 2019-12](https://www.eclipse.org/eclipse/news/4.14) are now available |
 | September 29th, 2019 | _Groovy-Eclipse 3.5.0 released_! [[3.5.0 Release Notes]] |
-| July 15th, 2019      | Snapshot builds for [Eclipse 2019-09](https://www.eclipse.org/eclipse/news/4.13) are now available |
-| June 29th, 2019      | _Groovy-Eclipse 3.4.0 released_! [[3.4.0 Release Notes]] |
-| April 12th, 2019     | Snapshot builds for [Eclipse 2019-06](https://www.eclipse.org/eclipse/news/4.12) are now available |
 
 
 ## How to Install
@@ -71,6 +69,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Level                    | Release Update Site                                     |
 |----------------------------------|---------------------------------------------------------|
+| 4.21 (2021-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.21   |
 | 4.20 (2021-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.20   |
 | 4.19 (2021-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.19   |
 | 4.18 (2020-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.18   |
