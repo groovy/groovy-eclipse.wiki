@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| November 27th, 2021  | [Groovy 4.0rc1](http://groovy-lang.org/changelogs/changelog-4.0.0-rc-1.html) support is available in the latest snapshot builds |
 | November 6th, 2021   | [Groovy 4.0b2](http://groovy-lang.org/changelogs/changelog-4.0.0-beta-2.html) support is available in the latest snapshot builds |
 | October 1st, 2021    | Snapshot builds for [Eclipse 2021-12](https://www.eclipse.org/eclipse/news/4.22) are now available |
 | September 30th, 2021 | _Groovy-Eclipse 4.3.0 released_! [[4.3.0 Release Notes]] |
