@@ -62,8 +62,8 @@ Once you have a compatible Eclipse installed, then [ ![Drag to your running Ecli
 
 Maven [[compiler plugins|Groovy-Eclipse-Maven-plugin]]:
 
-- [groovy-eclipse-batch](https://search.maven.org/artifact/org.codehaus.groovy/groovy-eclipse-batch)  ![](https://img.shields.io/maven-central/v/org.codehaus.groovy/groovy-eclipse-batch)
-- [groovy-eclipse-compiler](https://search.maven.org/artifact/org.codehaus.groovy/groovy-eclipse-compiler)  ![](https://img.shields.io/maven-central/v/org.codehaus.groovy/groovy-eclipse-compiler)
+- [groovy-eclipse-batch](https://groovy.jfrog.io/ui/native/plugins-release-local/org/codehaus/groovy/groovy-eclipse-batch)  ![](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fgroovy.jfrog.io%2Fartifactory%2Fplugins-release%2Forg%2Fcodehaus%2Fgroovy%2Fgroovy-eclipse-batch%2Fmaven-metadata.xml)
+- [groovy-eclipse-compiler](https://groovy.jfrog.io/ui/native/plugins-release-local/org/codehaus/groovy/groovy-eclipse-compiler)  ![](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fgroovy.jfrog.io%2Fartifactory%2Fplugins-release%2Forg%2Fcodehaus%2Fgroovy%2Fgroovy-eclipse-compiler%2Fmaven-metadata.xml)
 
 
 ## Releases

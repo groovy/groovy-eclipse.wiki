@@ -9,6 +9,18 @@ Current version of the `groovy-eclipse-batch` compiler:   ![](https://img.shield
 
 Complete POM examples can be found in the [groovy-eclipse-compiler-tests](https://github.com/groovy/groovy-eclipse/tree/master/extras/groovy-eclipse-compiler-tests/src/it) project.
 
+Many versions of the compiler plugins are available from Maven Central. To enable retrieval of the newest batch compiler and compiler adapter artifacts, add a plugin repository for Groovy's Artifactory:
+
+```xml
+<pluginRepositories>
+  <pluginRepository>
+    <id>groovy-plugins-release</id>
+    <url>https://groovy.jfrog.io/artifactory/plugins-release</url>
+  </pluginRepository>
+  ...
+</pluginRepositories>
+```
+
 In the build plugin section, change the compiler used by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/). Like the [javac ant task](http://ant.apache.org/manual/Tasks/javac.html), the `maven-compiler-plugin` does not actually compile, but rather delegates the compilation to a different artifact (in our case, the `groovy-eclipse-batch` artifact):
 
 ```xml
@@ -30,12 +42,12 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>3.7.0</version>
+            <version>3.7.1</version>
           </dependency>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>3.0.8-01</version>
+            <version>3.0.9-03</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -88,7 +100,7 @@ If your project has no Java files and you don't want to add an empty file in `sr
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>3.7.0</version>
+    <version>3.7.1</version>
     <extensions>true</extensions>
   </plugin>
   ...
