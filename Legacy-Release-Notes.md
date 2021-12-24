@@ -1,3 +1,4 @@
+- [3.5.0](#350)
 - [3.4.0](#340)
 - [3.3.0](#330)
 - [3.2.0](#320)
@@ -6,6 +7,256 @@
 - [2.9.2](#292)
 - [2.9.1](#291)
 - [2.9.0](#290)
+
+
+# 3.5.0
+
+Greclipse 3.5.0 was released on September 29th 2019.
+
+## New and Noteworthy
+
+### Support for new versions of Groovy
+- Groovy 2.5.8
+- Groovy 3.0b3
+
+The new Parrot Parser is disabled by default in Groovy 3.  To enable it, add `-Dgroovy.antlr4=true` to your *eclipse.ini* file after the `-vmargs` line or add a compiler config script to your project with `configuration.pluginFactory = org.codehaus.groovy.control.ParserPluginFactory.antlr4(configuration)`.  Please note that parser recovery is not implemented for the Parrot Parser, so your editing experience may be sub-par in this mode.
+
+### Support for new version of Eclipse
+- Eclipse 4.13 (2019-09)
+
+*Note:* Support for Eclipse 4.7 (Oxygen) has been dropped.
+
+### Groovy Libraries classpath container
+
+Issues with javadoc and sources attchment have been fixed for jars within the Groovy Libraries classpath container.  Javadoc links for the built-in Groovy and Ivy libraries have been fixed so included javadoc is used.  Sources and/or Javadoc jars will be properly attached to main jars for `${user.home}/.groovy/lib` items:
+
+![](images/3.5.0/user-libs.png)
+
+Before | After
+-------|------
+![](images/3.5.0/classpath-container-old.png) | ![](images/3.5.0/classpath-container-new.png)
+
+### Groovy Editor
+
+#### Code Minings
+
+Added in Eclipse 4.8 (Photon), Editor Code Minings (aka Inline Annotations) is the answer to VS Code's CodeLens.  This feature has been moved from prototype status to fully available and configurable.  Support for displaying references, implementations and parameter names is available.  Additional Code Minings can be added using the standard Eclipse API.
+
+![](https://user-images.githubusercontent.com/18193802/60391132-4807c800-9aad-11e9-8d71-17fb52c5d566.png)
+
+![](https://user-images.githubusercontent.com/18193802/60391130-3a524280-9aad-11e9-92d1-cb79fbc317b7.png)
+
+![](https://user-images.githubusercontent.com/18193802/60391139-666dc380-9aad-11e9-8038-706dcd1b449b.png)
+
+![](https://user-images.githubusercontent.com/18193802/60400516-68319880-9b3a-11e9-9419-b1a0cc227104.png)
+
+#### Global AST Transforms
+
+Sources opened in the Groovy Editor will now have global transforms applied (except `Spock`).  Previously, only `Grab` and `AstBuilder` were executed by default and a system property could be set to include others.  Now, like local transforms, global transforms are applied to give the most accurate representation of the AST.
+
+The `Spock` transform is still excluded until some issues with the value recorder AST re-writes in the expect block can be addressed.
+
+#### Outline View
+
+Removing a field (or other element) using the Outline View no longer causes issues in the Groovy Editor when using Windows line endings (`\r\n`).
+
+### Content Assist and Quick Fixes
+
+- Code hover for fields and methods with wildcard generics
+
+Before | After
+-------|------
+![](https://user-images.githubusercontent.com/18193802/65791064-90736800-e126-11e9-8086-87e0fc13f04a.png) | ![image](https://user-images.githubusercontent.com/18193802/65791393-3fb03f00-e127-11e9-9070-c586248690ca.png)
+
+- Code hover for Groovy property with generics referenced from Java source
+
+![](https://user-images.githubusercontent.com/18193802/60626097-4e4cbb80-9daf-11e9-8f79-4d3af0d10040.png)
+
+- Code hover for `java.lang.Object` anonymous inner classes
+
+![](https://user-images.githubusercontent.com/18193802/65083099-3f68b480-d96d-11e9-81e3-9f2cf9e0d336.png)
+
+- Content assist for static method as object expression
+
+![](https://user-images.githubusercontent.com/18193802/65536539-3d50a980-dec9-11e9-89dd-4e57f40ab68f.png)
+
+- Content assist for type arguments and parameters (aka generics)
+
+Before | After
+-------|------
+![](https://user-images.githubusercontent.com/18193802/64036687-67f15180-cb19-11e9-9d23-8fec17370cd1.png) | ![](https://user-images.githubusercontent.com/18193802/64041509-4007eb00-cb25-11e9-9f38-100f9bfa32af.png)
+![](https://user-images.githubusercontent.com/18193802/64036696-6de73280-cb19-11e9-862b-354dd1b50467.png) | ![](https://user-images.githubusercontent.com/18193802/64041512-439b7200-cb25-11e9-9674-70a3abd28978.png)
+![](https://user-images.githubusercontent.com/18193802/64036785-9c650d80-cb19-11e9-9951-0560172f4588.png) | ![](https://user-images.githubusercontent.com/18193802/64041517-472ef900-cb25-11e9-9637-bf7b1e38ae7e.png)
+
+- Organize Imports removes inner class imports for qualified references
+
+```groovy
+// will be removed by Ctrl+Shift+O
+import java.util.Map.Entry
+
+void meth(Map.Entry entry) {
+  ...
+}
+```
+
+- Convert to method creates valid syntax for no-param closure with arrow
+
+### Call Hierarchy and Find Occurrences
+
+Call Hierarchy (Ctrl+Alt+H), Find References (Ctrl+Shift+G), etc. for Groovy properties produce more accurate matches for bean-style (idiomatic), direct-field and accessor-method uses under static compilation.  Previously some of these kinds of references were marked as potential matches, which can be confusing and hampers refactorings like rename.
+
+```groovy
+class Pogo {
+  Number number
+}
+```
+
+```groovy
+class Groovy {
+  @groovy.transform.CompileStatic
+  void meth(Pogo pogo) {
+    pogo.number
+    pogo.@number
+    pogo.number = 0
+    pogo.getNumber()
+    pogo.setNumber(42)
+  }
+}
+```
+
+```java
+public class Java {
+  public void meth(Pogo pogo) {
+    Number n = pogo.getNumber();
+    pogo.setNumber(42);
+  }
+}
+```
+
+### Java Interoperability / Joint Compilation
+
+Compatibility has been improved for annotation attribute default and static final field initial values.
+
+- handle default initializers (primitive with no value expression)
+- handle character literals/casts
+- handle negative number literals
+
+```groovy
+interface Groovy {
+  int ZERO
+  char SPACE = ' '
+  long LOWER_BOUND = -1
+}
+```
+
+### Type Inferencing and Syntax Highlighting
+- Fully-qualified constructor call expression
+- Fully-qualified static method call expression
+- Anonymous inner class within a closure expression
+- Anonymous inner class in default argument expression
+- Anonymous inner class assigned to dynamic-typed local variable
+
+![](https://user-images.githubusercontent.com/18193802/65083061-28c25d80-d96d-11e9-8fbe-f3e5eb79cb44.png)
+
+- Anonymous inner with object initializer and further nested anonymous types
+- Source reference to meta-annotation (`@AnnotationCollector`)
+- Import alias of inner class used in method overloads
+- Static import alias under static compilation (#962)
+
+#### Traits
+
+- Fix type inferencing of public trait method called from implementing class
+
+Before | After
+-------|------
+![](https://user-images.githubusercontent.com/18193802/65792488-7f782600-e129-11e9-9c54-4ceb6e4ff855.png) | ![](https://user-images.githubusercontent.com/18193802/65535480-1c875480-dec7-11e9-93eb-a47987133767.png)
+
+- Fix type inferencing and syntax highlighting for super call in trait
+
+Before | After
+-------|------
+![](https://user-images.githubusercontent.com/18193802/65442983-d2cd3a00-ddf2-11e9-9cd5-77740a4cc434.png) | ![](https://user-images.githubusercontent.com/18193802/65448800-41b09000-ddff-11e9-90d5-5068efed8d22.png)
+
+- Fix type inferencing and syntax highlighting for trait property references
+
+Before | After
+-------|------
+![](https://user-images.githubusercontent.com/18193802/65438230-bfb66c00-ddea-11e9-8aa1-26d21ae2d29c.png) | ![](https://user-images.githubusercontent.com/18193802/65439644-22a90280-dded-11e9-9af9-b9226c7bd191.png)
+![](https://user-images.githubusercontent.com/18193802/65393227-c211bb00-dd43-11e9-84ac-7111e753ba5d.png) | ![](https://user-images.githubusercontent.com/18193802/65794771-7f2e5980-e12e-11e9-9508-0c70ca256622.png)
+
+- Fix type inferencing and syntax highlighting for super trait method and property references
+
+Before
+
+![](https://user-images.githubusercontent.com/18193802/64984964-782f5d80-d889-11e9-868c-5f51cfeb149c.png)
+
+After
+
+![](https://user-images.githubusercontent.com/18193802/65394301-98f82700-dd51-11e9-83b4-43debd25e7ae.png)
+
+![](https://user-images.githubusercontent.com/18193802/65394304-a9a89d00-dd51-11e9-862b-e24ff23a94f7.png)
+
+![](https://user-images.githubusercontent.com/18193802/65394306-add4ba80-dd51-11e9-9a3f-ee30d492a0d7.png)
+
+![](https://user-images.githubusercontent.com/18193802/65462489-89ddab80-de1b-11e9-8d1b-f26542b86cb0.png)
+
+
+## Resolved Issues
+- [642](https://github.com/groovy/groovy-eclipse/issues/642): Can new Code Mining or Inline Annotations editor features be leveraged or exposed to DSLD
+- [814](https://github.com/groovy/groovy-eclipse/issues/814): Remove system-property-based filtering of global AST transforms
+- [901](https://github.com/groovy/groovy-eclipse/issues/901): Scripts that match project filters generate problem markers for compiler errors in Problems view
+- [913](https://github.com/groovy/groovy-eclipse/issues/913): Leverage some Java code minings in the Groovy editor
+- [918](https://github.com/groovy/groovy-eclipse/issues/918): Add support for Eclipse 4.13
+- [919](https://github.com/groovy/groovy-eclipse/issues/919): Enable code minings for references, implementations and method parameters
+- [920](https://github.com/groovy/groovy-eclipse/issues/920): Fix code hover for fields and methods with wildcard generics
+- [921](https://github.com/groovy/groovy-eclipse/issues/921): Improve code hover for Groovy property with generics referenced from Java source
+- [923](https://github.com/groovy/groovy-eclipse/issues/923): Organize Imports fails to remove inner class import for qualified reference
+- [924](https://github.com/groovy/groovy-eclipse/issues/924): Fix support for anonymous inner class in default argument expression
+- [925](https://github.com/groovy/groovy-eclipse/issues/925): Add support for Groovy 3.0b2
+- [926](https://github.com/groovy/groovy-eclipse/issues/926): Fix support for anon. inner with object initializer and further nested anon. types
+- [927](https://github.com/groovy/groovy-eclipse/issues/927): Fix type inferencing and syntax highlighting for anon. inner in with block
+- [929](https://github.com/groovy/groovy-eclipse/issues/929): Fix syntax coloring for fully-qualified constructor call expression
+- [930](https://github.com/groovy/groovy-eclipse/issues/930): Fix syntax coloring for fully-qualified static method call expression
+- [931](https://github.com/groovy/groovy-eclipse/issues/931): NPE happens in Java Builder with enabled annotation-based analysis and groovy
+- [933](https://github.com/groovy/groovy-eclipse/issues/933): Add support for Groovy 2.5.8
+- [934](https://github.com/groovy/groovy-eclipse/issues/934): Add support for Groovy 3.0b3
+- [935](https://github.com/groovy/groovy-eclipse/issues/935): Search for references: potential matches?
+- [937](https://github.com/groovy/groovy-eclipse/issues/937): SC: search for references of Groovy property as part of path expression finds 1 exact and 1 potential match for same location
+- [939](https://github.com/groovy/groovy-eclipse/issues/939): Code select and find references on implicit-this field or property in closure fails
+- [940](https://github.com/groovy/groovy-eclipse/issues/940): Exception in phase 'semantic analysis' in source unit 'builder_transform.dsld' zip file closed during DSLD scripts refresh
+- [942](https://github.com/groovy/groovy-eclipse/issues/942): Sources and/or Javadoc jars not attached to main jars for ${user.home}/.groovy/lib items
+- [943](https://github.com/groovy/groovy-eclipse/issues/943): Outline View not updated after field removal from the Outline View itself
+- [944](https://github.com/groovy/groovy-eclipse/issues/944): Editor contents disappear after removing field from the Outline View
+- [945](https://github.com/groovy/groovy-eclipse/issues/945): Convert to method creates invalid syntax for no-param closure with arrow
+- [946](https://github.com/groovy/groovy-eclipse/issues/946): Missing code assist in static method calling another static method
+- [949](https://github.com/groovy/groovy-eclipse/issues/949): Improve completion proposals for type arguments and parameters (aka generics)
+- [950](https://github.com/groovy/groovy-eclipse/issues/950): Source reference to meta-annotation causes errors in editor
+- [951](https://github.com/groovy/groovy-eclipse/issues/951): Import alias of inner class and method overloads can cause type inferencing breakdown
+- [953](https://github.com/groovy/groovy-eclipse/issues/953): Fix type inferencing and syntax highlighting for super trait method and property references
+- [954](https://github.com/groovy/groovy-eclipse/issues/954): Fix type inferencing for anon. inner class assigned to dynamic-typed local variable
+- [956](https://github.com/groovy/groovy-eclipse/issues/956): Fix type inferencing of public trait method called from implementing class
+- [957](https://github.com/groovy/groovy-eclipse/issues/957): Meta-annotation attributes cause errors in compiler/editor
+- [960](https://github.com/groovy/groovy-eclipse/issues/960): Fix type inferencing and syntax highlighting for trait property references
+- [961](https://github.com/groovy/groovy-eclipse/issues/961): Fix type inferencing and syntax highlighting for super call in trait
+- [962](https://github.com/groovy/groovy-eclipse/issues/962): Fix syntax highlighting for static import alias under static compilation
+
+
+## Update Sites
+Use one of the following update sites depending on your version of Eclipse:
+- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.13
+- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.12
+- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.11
+- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.10
+- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.9
+- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.8
+
+Archives of these update sites are also available:
+- [org.codehaus.groovy-3.5.0.v201909291620-e1909-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.13/org.codehaus.groovy-3.5.0.v201909291620-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291613-e1906-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.12/org.codehaus.groovy-3.5.0.v201909291613-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291608-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.11/org.codehaus.groovy-3.5.0.v201909291608-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291557-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.10/org.codehaus.groovy-3.5.0.v201909291557-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291548-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.9/org.codehaus.groovy-3.5.0.v201909291548-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291357-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.8/org.codehaus.groovy-3.5.0.v201909291357-e48-RELEASE-updatesite.zip)
 
 
 # 3.4.0
