@@ -6,6 +6,8 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| January 28th, 2022   | [Groovy 4.0.0](http://groovy-lang.org/changelogs/changelog-4.0.0.html) support is available in the latest snapshot builds |
+| January 8th, 2022    | Snapshot builds for [Eclipse 2022-03](https://www.eclipse.org/eclipse/news/4.23) are now available |
 | December 31st, 2021  | _Groovy-Eclipse 4.4.0 released_! [[4.4.0 Release Notes]] |
 | December 24th, 2021  | [Groovy 4.0rc2](http://groovy-lang.org/changelogs/changelog-4.0.0-rc-2.html) support is available in the latest snapshot builds |
 | November 27th, 2021  | [Groovy 4.0rc1](http://groovy-lang.org/changelogs/changelog-4.0.0-rc-1.html) support is available in the latest snapshot builds |
@@ -103,6 +105,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
+| 4.23 (2022-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.23  |
 | 4.22 (2021-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.22  |
 | 4.21 (2021-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.21  |
 | 4.20 (2021-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.20  |
