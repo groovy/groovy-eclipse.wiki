@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| April 11th, 2022     | Snapshot builds for [Eclipse 2022-06](https://www.eclipse.org/eclipse/news/4.24) are now available |
 | March 31st, 2022     | _Groovy-Eclipse 4.5.0 released_! [[4.5.0 Release Notes]] |
 | March 6th, 2022      | [Groovy 4.0.1](http://groovy-lang.org/changelogs/changelog-4.0.1.html), [Groovy 3.0.10](http://groovy-lang.org/changelogs/changelog-3.0.10.html) and [Groovy 2.5.16](http://groovy-lang.org/changelogs/changelog-2.5.16.html) support is available in the latest snapshot builds |
 | January 28th, 2022   | [Groovy 4.0.0](http://groovy-lang.org/changelogs/changelog-4.0.0.html) support is available in the latest snapshot builds |
@@ -40,8 +41,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | March 8th, 2020      | [Groovy 3.0.2](http://groovy-lang.org/changelogs/changelog-3.0.2.html) support is available in the latest snapshot builds |
 | February 17th, 2020  | [Groovy 3.0.1](http://groovy-lang.org/changelogs/changelog-3.0.1.html) support is available in the latest snapshot builds |
 | February 10th, 2020  | [Groovy 3.0.0](http://groovy-lang.org/changelogs/changelog-3.0.0.html) support is available in the latest snapshot builds |
-| January 10th, 2020   | Snapshot builds for [Eclipse 2020-03](https://www.eclipse.org/eclipse/news/4.15) are now available |
-| December 31st, 2019  | _Groovy-Eclipse 3.6.0 released_! [[3.6.0 Release Notes]] |
 
 
 ## How to Install
@@ -108,6 +107,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Level                    | Snapshot Update Site                                    |
 |----------------------------------|---------------------------------------------------------|
+| 4.24 (2022-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.24  |
 | 4.23 (2022-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.23  |
 | 4.22 (2021-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.22  |
 | 4.21 (2021-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.21  |
