@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| Jult 21st, 2022      | [Groovy 4.0.4](http://groovy-lang.org/changelogs/changelog-4.0.4.html), [Groovy 3.0.12](http://groovy-lang.org/changelogs/changelog-3.0.12.html) and [Groovy 2.5.18](http://groovy-lang.org/changelogs/changelog-2.5.18.html) support is available in the latest snapshot builds |
 | July 12th, 2022      | Snapshot builds for [Eclipse 2022-09](https://www.eclipse.org/eclipse/news/4.25) are now available |
 | June 30th, 2022      | _Groovy-Eclipse 4.6.0 released_! [[4.6.0 Release Notes]] |
 | June 1st, 2022       | [Groovy 4.0.3](http://groovy-lang.org/changelogs/changelog-4.0.3.html), [Groovy 3.0.11](http://groovy-lang.org/changelogs/changelog-3.0.11.html) and [Groovy 2.5.17](http://groovy-lang.org/changelogs/changelog-2.5.17.html) support is available in the latest snapshot builds |
@@ -37,14 +38,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | September 29th, 2020 | [Groovy 3.0.6](http://groovy-lang.org/changelogs/changelog-3.0.6.html) support is available in the latest snapshot builds |
 | August 23rd, 2020    | [Groovy 3.0.5](http://groovy-lang.org/changelogs/changelog-3.0.5.html), [Groovy 2.5.13](http://groovy-lang.org/changelogs/changelog-2.5.13.html) and [Groovy 2.4.20](http://groovy-lang.org/changelogs/changelog-2.4.20.html) support is available in the latest snapshot builds |
 | July 10th, 2020      | Snapshot builds for [Eclipse 2020-09](https://www.eclipse.org/eclipse/news/4.17) are now available |
-| June 30th, 2020      | _Groovy-Eclipse 3.8.0 released_! [[3.8.0 Release Notes]] |
-| May 21st, 2020       | [Groovy 3.0.4](http://groovy-lang.org/changelogs/changelog-3.0.4.html) and [Groovy 2.5.12](http://groovy-lang.org/changelogs/changelog-2.5.12.html) support is available in the latest snapshot builds |
-| April 10th, 2020     | Snapshot builds for [Eclipse 2020-06](https://www.eclipse.org/eclipse/news/4.16) are now available |
-| April 10th, 2020     | [Groovy 3.0.3](http://groovy-lang.org/changelogs/changelog-3.0.3.html) and [Groovy 2.5.11](http://groovy-lang.org/changelogs/changelog-2.5.11.html) support is available in the latest snapshot builds |
-| March 31st, 2020     | _Groovy-Eclipse 3.7.0 released_! [[3.7.0 Release Notes]] |
-| March 8th, 2020      | [Groovy 3.0.2](http://groovy-lang.org/changelogs/changelog-3.0.2.html) support is available in the latest snapshot builds |
-| February 17th, 2020  | [Groovy 3.0.1](http://groovy-lang.org/changelogs/changelog-3.0.1.html) support is available in the latest snapshot builds |
-| February 10th, 2020  | [Groovy 3.0.0](http://groovy-lang.org/changelogs/changelog-3.0.0.html) support is available in the latest snapshot builds |
 
 
 ## How to Install
