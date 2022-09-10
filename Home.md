@@ -6,7 +6,9 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
-| Jult 21st, 2022      | [Groovy 4.0.4](http://groovy-lang.org/changelogs/changelog-4.0.4.html), [Groovy 3.0.12](http://groovy-lang.org/changelogs/changelog-3.0.12.html) and [Groovy 2.5.18](http://groovy-lang.org/changelogs/changelog-2.5.18.html) support is available in the latest snapshot builds |
+| September 15th, 2022 | [Groovy 3.0.13](http://groovy-lang.org/changelogs/changelog-3.0.13.html) support is available in the latest snapshot builds |
+| September 9th, 2022  | [Groovy 4.0.5](http://groovy-lang.org/changelogs/changelog-4.0.5.html) support is available in the latest snapshot builds |
+| July 21st, 2022      | [Groovy 4.0.4](http://groovy-lang.org/changelogs/changelog-4.0.4.html), [Groovy 3.0.12](http://groovy-lang.org/changelogs/changelog-3.0.12.html) and [Groovy 2.5.18](http://groovy-lang.org/changelogs/changelog-2.5.18.html) support is available in the latest snapshot builds |
 | July 12th, 2022      | Snapshot builds for [Eclipse 2022-09](https://www.eclipse.org/eclipse/news/4.25) are now available |
 | June 30th, 2022      | _Groovy-Eclipse 4.6.0 released_! [[4.6.0 Release Notes]] |
 | June 1st, 2022       | [Groovy 4.0.3](http://groovy-lang.org/changelogs/changelog-4.0.3.html), [Groovy 3.0.11](http://groovy-lang.org/changelogs/changelog-3.0.11.html) and [Groovy 2.5.17](http://groovy-lang.org/changelogs/changelog-2.5.17.html) support is available in the latest snapshot builds |
