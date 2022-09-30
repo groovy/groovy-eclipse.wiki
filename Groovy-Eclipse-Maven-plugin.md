@@ -187,7 +187,7 @@ Whether or not the Groovy-Eclipse compiler plugin for Maven is appropriate for y
 <dependency>
   <groupId>org.projectlombok</groupId>
   <artifactId>lombok</artifactId>
-  <version>1.18.22</version>
+  <version>1.18.24</version>
 </dependency>
 ```
 
@@ -209,4 +209,4 @@ Also, the following configuration needs to be added to the `maven-compiler-plugi
 
 If you are going to be working with your maven project inside of Eclipse, it is strongly recommended that you use [m2eclipse](http://eclipse.org/m2e). And to use your Groovy projects with m2eclipse, you will need to install the Groovy-Eclipse configurator for m2e. This feature is available on all Groovy-Eclipse update sites. Just go to your Eclipse update manager and add the Groovy-Eclipse update sites (if you haven't done so already). Select the _Groovy-Eclipse M2E integration_ feature.
 
-The Groovy-Eclipse configurator for m2eclipse is not compatible with AspectJ or Scala (citation needed). So you cannot use a joint AspectJ/Groovy/Scala project in Eclipse. These languages must be isolated into separate sub-projects.
+The Groovy-Eclipse configurator for m2eclipse is not compatible with AspectJ or Scala (citation needed). So you cannot use a joint AspectJ/Groovy/Scala project in Eclipse. These languages must be isolated into separate projects.
