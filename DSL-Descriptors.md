@@ -69,7 +69,7 @@ The `accept` style of connecting a pointcut to a contribution group is still ava
 
 ## `namedParams` and `optionalParams`
 
-A `method` contribution now recognizes three kinds of parameters: regular, named and optional. Regular and named parameters appear in content assist, and optional does not. Named and optional parameters are inserted with the argument name prefixed.
+A `method` contribution now recognizes three kinds of parameters: regular (aka positional), named and optional. Regular and named parameters appear in content assist; optional do not. Named and optional parameters are inserted with the parameter name prefixed.
 
 Here is an example:
 
@@ -80,7 +80,7 @@ method name: 'meth',
        optionalParams: [fifth: 'foo.Optional', sizth: 'foo.OtherOptional']
 ```
 
-Note that this new feature deprecates the `useNamedArgs` parameter.
+_Note_: This new feature replaces the (now deprecated) `useNamedArgs` parameter.
 
 ## New pointcuts
 
