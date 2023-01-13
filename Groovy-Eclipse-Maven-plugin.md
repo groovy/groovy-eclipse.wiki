@@ -28,8 +28,9 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
     ...
     <plugins>
       <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.8.1</version><!-- 3.6.2 is the minimum -->
+        <version>3.10.1</version><!-- 3.6.2 is the minimum -->
         <configuration>
           <compilerId>groovy-eclipse-compiler</compilerId>
           <compilerArguments>
@@ -42,12 +43,12 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>3.7.1</version>
+            <version>3.8.0</version>
           </dependency>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>3.0.10-02</version>
+            <version>4.0.7-02</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -64,10 +65,9 @@ Remember that you still need to specify a Groovy artifact as a build dependency 
 <dependencies>
   ...
   <dependency>
-    <groupId>org.codehaus.groovy</groupId>
+    <groupId>org.apache.groovy</groupId>
     <artifactId>groovy</artifactId>
-    <classifier>indy</classifier>
-    <version>3.0.10</version>
+    <version>4.0.7</version>
   </dependency>
   ...
 </dependencies>
@@ -100,7 +100,7 @@ If your project has no Java files and you don't want to add an empty file in `sr
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>3.7.1</version>
+    <version>3.8.0</version>
     <extensions>true</extensions>
   </plugin>
   ...
@@ -121,7 +121,7 @@ The `build-helper-maven-plugin` allows you to do things like adding extra source
   <plugin>
     <groupId>org.codehaus.mojo</groupId>
     <artifactId>build-helper-maven-plugin</artifactId>
-    <version>1.12</version>
+    <version>3.3.0</version>
     <executions>
       <execution>
         <id>add-source</id>
