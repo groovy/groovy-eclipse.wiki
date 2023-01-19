@@ -134,7 +134,6 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 ## Developer Resources
 
 - Source code hosted on [GitHub](https://github.com/groovy/groovy-eclipse)
-- [Groovy-Eclipse development bootstrapping](https://github.com/groovy/groovy-eclipse/blob/master/docs/Getting-Started-with-Groovy-Eclipse-Source-Code.md)
-- Overview of [[Groovy-Eclipse architecture|Groovy Eclipse Architecture]]
-- The [Bamboo CI Server for Groovy-Eclipse](https://build.spring.io/browse/GRECLIPSE)
 - How to [[Build the Maven artifacts|Building Maven Batch Compiler]]
+- Overview of [[Groovy-Eclipse architecture|Groovy Eclipse Architecture]]
+- [Groovy-Eclipse development bootstrapping](https://github.com/groovy/groovy-eclipse/blob/master/docs/Getting-Started-with-Groovy-Eclipse-Source-Code.md)

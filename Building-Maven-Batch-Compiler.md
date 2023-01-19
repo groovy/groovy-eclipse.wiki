@@ -35,7 +35,7 @@ Version numbers for `groovy-eclipse-batch` artifacts use a -01, -02, etc. suffix
 
 When a new Groovy version comes out, first the Groovy Eclipse Compiler itself has to be updated. We assume this has already been done.
 
-Now, to change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 2.5.14) and replace them with the new one (e.g. 2.5.15).
+Now, to change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 2.5.21) and replace them with the new one (e.g. 2.5.22).
 
 These places need changing:
   - groovy-eclipse-batch-builder/build.properties (1 reference)

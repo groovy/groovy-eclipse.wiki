@@ -57,7 +57,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
 </build>
 ```
 
-This will allow Groovy files to be compiled. The `groovy-eclipse-compiler` recognizes most `<configuration>` elements supported by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/compile-mojo.html). And `groovy-eclipse-batch` supports many [compiler arguments](https://help.eclipse.org/oxygen/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftask-using_batch_compiler.htm) in addition to `indy` and `configScript`.
+This will allow Groovy files to be compiled. The `groovy-eclipse-compiler` recognizes most `<configuration>` elements supported by the [maven-compiler-plugin](http://maven.apache.org/plugins/maven-compiler-plugin/compile-mojo.html). And `groovy-eclipse-batch` supports many [compiler arguments](https://help.eclipse.org/latest/index.jsp?topic=%2Forg.eclipse.jdt.doc.user%2Ftasks%2Ftask-using_batch_compiler.htm) in addition to `indy` and `configScript`.
 
 Remember that you still need to specify a Groovy artifact as a build dependency in addition to the `maven-compiler-plugin` dependency. The Groovy dependency version should match the compiler version. Something like this:
 
