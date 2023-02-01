@@ -142,26 +142,26 @@ The new Parrot Parser is disabled by default for Groovy 3.  To enable it, add `-
 
 ## Update Sites
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.17
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.16
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.15
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.14
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.13
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.12
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.11
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.17
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.16
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.15
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.14
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.9
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.9.0.v202009301344-e2009-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.17/org.codehaus.groovy-3.9.0.v202009301344-e2009-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301404-e2006-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.16/org.codehaus.groovy-3.9.0.v202009301404-e2006-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301418-e2003-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.15/org.codehaus.groovy-3.9.0.v202009301418-e2003-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301430-e1912-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.14/org.codehaus.groovy-3.9.0.v202009301430-e1912-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301450-e1909-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.13/org.codehaus.groovy-3.9.0.v202009301450-e1909-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301500-e1906-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.12/org.codehaus.groovy-3.9.0.v202009301500-e1906-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301514-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.11/org.codehaus.groovy-3.9.0.v202009301514-e1903-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301524-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.10/org.codehaus.groovy-3.9.0.v202009301524-e1812-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.9.0.v202009301529-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.9.0/e4.9/org.codehaus.groovy-3.9.0.v202009301529-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301344-e2009-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.17/org.codehaus.groovy-3.9.0.v202009301344-e2009-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301404-e2006-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.16/org.codehaus.groovy-3.9.0.v202009301404-e2006-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301418-e2003-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.15/org.codehaus.groovy-3.9.0.v202009301418-e2003-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301430-e1912-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.14/org.codehaus.groovy-3.9.0.v202009301430-e1912-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301450-e1909-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.13/org.codehaus.groovy-3.9.0.v202009301450-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301500-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.12/org.codehaus.groovy-3.9.0.v202009301500-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301514-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.11/org.codehaus.groovy-3.9.0.v202009301514-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301524-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.10/org.codehaus.groovy-3.9.0.v202009301524-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.9.0.v202009301529-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.9.0/e4.9/org.codehaus.groovy-3.9.0.v202009301529-e1809-RELEASE-updatesite.zip)
 
 
 # 3.8.0
@@ -421,24 +421,24 @@ As of Eclipse 4.16, [Java 14 is supported](https://www.eclipse.org/eclipse/news/
 
 ## Update Sites
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.16
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.15
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.14
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.13
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.12
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.11
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.16
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.15
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.14
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.9
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.8.0.v202006301451-e2006-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.16/org.codehaus.groovy-3.8.0.v202006301451-e2006-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.8.0.v202006301444-e2003-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.15/org.codehaus.groovy-3.8.0.v202006301444-e2003-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.8.0.v202006301437-e1912-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.14/org.codehaus.groovy-3.8.0.v202006301437-e1912-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.8.0.v202006301431-e1909-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.13/org.codehaus.groovy-3.8.0.v202006301431-e1909-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.8.0.v202006301425-e1906-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.12/org.codehaus.groovy-3.8.0.v202006301425-e1906-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.8.0.v202006301415-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.11/org.codehaus.groovy-3.8.0.v202006301415-e1903-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.8.0.v202006301407-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.10/org.codehaus.groovy-3.8.0.v202006301407-e1812-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.8.0.v202006301333-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.8.0/e4.9/org.codehaus.groovy-3.8.0.v202006301333-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301451-e2006-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.16/org.codehaus.groovy-3.8.0.v202006301451-e2006-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301444-e2003-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.15/org.codehaus.groovy-3.8.0.v202006301444-e2003-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301437-e1912-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.14/org.codehaus.groovy-3.8.0.v202006301437-e1912-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301431-e1909-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.13/org.codehaus.groovy-3.8.0.v202006301431-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301425-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.12/org.codehaus.groovy-3.8.0.v202006301425-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301415-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.11/org.codehaus.groovy-3.8.0.v202006301415-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301407-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.10/org.codehaus.groovy-3.8.0.v202006301407-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.8.0.v202006301333-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.8.0/e4.9/org.codehaus.groovy-3.8.0.v202006301333-e1809-RELEASE-updatesite.zip)
 
 
 # 3.7.0
@@ -667,22 +667,22 @@ The new Parrot Parser is disabled by default in Groovy 3.  To enable it, add `-D
 
 ## Update Sites
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.15
-- https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.14
-- https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.13
-- https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.12
-- https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.11
-- https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.15
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.14
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.9
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.7.0.v202003311247-e2003-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.15/org.codehaus.groovy-3.7.0.v202003311247-e2003-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.7.0.v202003311305-e1912-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.14/org.codehaus.groovy-3.7.0.v202003311305-e1912-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.7.0.v202003311308-e1909-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.13/org.codehaus.groovy-3.7.0.v202003311308-e1909-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.7.0.v202003311314-e1906-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.12/org.codehaus.groovy-3.7.0.v202003311314-e1906-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.7.0.v202003311319-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.11/org.codehaus.groovy-3.7.0.v202003311319-e1903-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.7.0.v202003311329-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.10/org.codehaus.groovy-3.7.0.v202003311329-e1812-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.7.0.v202003311333-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.7.0/e4.9/org.codehaus.groovy-3.7.0.v202003311333-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.7.0.v202003311247-e2003-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.15/org.codehaus.groovy-3.7.0.v202003311247-e2003-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.7.0.v202003311305-e1912-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.14/org.codehaus.groovy-3.7.0.v202003311305-e1912-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.7.0.v202003311308-e1909-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.13/org.codehaus.groovy-3.7.0.v202003311308-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.7.0.v202003311314-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.12/org.codehaus.groovy-3.7.0.v202003311314-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.7.0.v202003311319-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.11/org.codehaus.groovy-3.7.0.v202003311319-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.7.0.v202003311329-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.10/org.codehaus.groovy-3.7.0.v202003311329-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.7.0.v202003311333-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.7.0/e4.9/org.codehaus.groovy-3.7.0.v202003311333-e1809-RELEASE-updatesite.zip)
 
 
 # 3.6.0
@@ -846,20 +846,20 @@ Before | After
 
 ## Update Sites
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.14
-- https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.13
-- https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.12
-- https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.11
-- https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.14
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.9
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.6.0.v201912311228-e1912-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.14/org.codehaus.groovy-3.6.0.v201912311228-e1912-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.6.0.v201912311228-e1909-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.13/org.codehaus.groovy-3.6.0.v201912311228-e1909-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.6.0.v201912311227-e1906-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.12/org.codehaus.groovy-3.6.0.v201912311227-e1906-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.6.0.v201912311223-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.11/org.codehaus.groovy-3.6.0.v201912311223-e1903-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.6.0.v201912311222-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.10/org.codehaus.groovy-3.6.0.v201912311222-e1812-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.6.0.v201912311210-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.6.0/e4.9/org.codehaus.groovy-3.6.0.v201912311210-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.6.0.v201912311228-e1912-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.14/org.codehaus.groovy-3.6.0.v201912311228-e1912-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.6.0.v201912311228-e1909-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.13/org.codehaus.groovy-3.6.0.v201912311228-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.6.0.v201912311227-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.12/org.codehaus.groovy-3.6.0.v201912311227-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.6.0.v201912311223-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.11/org.codehaus.groovy-3.6.0.v201912311223-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.6.0.v201912311222-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.10/org.codehaus.groovy-3.6.0.v201912311222-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.6.0.v201912311210-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.6.0/e4.9/org.codehaus.groovy-3.6.0.v201912311210-e1809-RELEASE-updatesite.zip)
 
 
 # 3.5.0
@@ -1096,20 +1096,20 @@ After
 
 ## Update Sites
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.13
-- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.12
-- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.11
-- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.9
-- https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.8
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.8
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.5.0.v201909291620-e1909-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.13/org.codehaus.groovy-3.5.0.v201909291620-e1909-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.5.0.v201909291613-e1906-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.12/org.codehaus.groovy-3.5.0.v201909291613-e1906-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.5.0.v201909291608-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.11/org.codehaus.groovy-3.5.0.v201909291608-e1903-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.5.0.v201909291557-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.10/org.codehaus.groovy-3.5.0.v201909291557-e1812-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.5.0.v201909291548-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.9/org.codehaus.groovy-3.5.0.v201909291548-e1809-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.5.0.v201909291357-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.5.0/e4.8/org.codehaus.groovy-3.5.0.v201909291357-e48-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291620-e1909-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.13/org.codehaus.groovy-3.5.0.v201909291620-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291613-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.12/org.codehaus.groovy-3.5.0.v201909291613-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291608-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.11/org.codehaus.groovy-3.5.0.v201909291608-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291557-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.10/org.codehaus.groovy-3.5.0.v201909291557-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291548-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.9/org.codehaus.groovy-3.5.0.v201909291548-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.5.0.v201909291357-e48-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.5.0/e4.8/org.codehaus.groovy-3.5.0.v201909291357-e48-RELEASE-updatesite.zip)
 
 
 # 3.4.0
@@ -1298,20 +1298,20 @@ Before (does not include `@`):
 ## Update Sites
 
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.12
-- https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.11
-- https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.9
-- https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.8
-- https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.7
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.8
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.7
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.4.0.v201906292136-e1906-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.12/org.codehaus.groovy-3.4.0.v201906292136-e1906-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.4.0.v201906292038-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.11/org.codehaus.groovy-3.4.0.v201906292038-e1903-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.4.0.v201906291946-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.10/org.codehaus.groovy-3.4.0.v201906291946-e1812-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.4.0.v201906291851-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.9/org.codehaus.groovy-3.4.0.v201906291851-e1809-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.4.0.v201906291646-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.8/org.codehaus.groovy-3.4.0.v201906291646-e48-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.4.0.v201906291455-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.4.0/e4.7/org.codehaus.groovy-3.4.0.v201906291455-e47-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.4.0.v201906292136-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.12/org.codehaus.groovy-3.4.0.v201906292136-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.4.0.v201906292038-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.11/org.codehaus.groovy-3.4.0.v201906292038-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.4.0.v201906291946-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.10/org.codehaus.groovy-3.4.0.v201906291946-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.4.0.v201906291851-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.9/org.codehaus.groovy-3.4.0.v201906291851-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.4.0.v201906291646-e48-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.8/org.codehaus.groovy-3.4.0.v201906291646-e48-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.4.0.v201906291455-e47-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.4.0/e4.7/org.codehaus.groovy-3.4.0.v201906291455-e47-RELEASE-updatesite.zip)
 
 
 
@@ -1416,18 +1416,18 @@ References in metadata and maven builds have been changed to https where possibl
 ## Update Sites
 
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.11
-- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.9
-- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.8
-- https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.7
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.8
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.7
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.3.0.xx-201903290242-e1903-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.11/org.codehaus.groovy-3.3.0.xx-201903290242-e1903-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.3.0.xx-201903290056-e1812-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.10/org.codehaus.groovy-3.3.0.xx-201903290056-e1812-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.3.0.xx-201903282310-e1809-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.9/org.codehaus.groovy-3.3.0.xx-201903282310-e1809-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.3.0.xx-201903282124-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.8/org.codehaus.groovy-3.3.0.xx-201903282124-e48-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.3.0.xx-201903281935-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.3.0/e4.7/org.codehaus.groovy-3.3.0.xx-201903281935-e47-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903290242-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.11/org.codehaus.groovy-3.3.0.xx-201903290242-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903290056-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.10/org.codehaus.groovy-3.3.0.xx-201903290056-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903282310-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.9/org.codehaus.groovy-3.3.0.xx-201903282310-e1809-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903282124-e48-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.8/org.codehaus.groovy-3.3.0.xx-201903282124-e48-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.3.0.xx-201903281935-e47-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.3.0/e4.7/org.codehaus.groovy-3.3.0.xx-201903281935-e47-RELEASE-updatesite.zip)
 
 
 
@@ -1592,16 +1592,16 @@ step over or out of if/else or try/catch...
 ## Update Sites
 
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.10
-- https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.9
-- https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.8
-- https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.7
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.8
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.7
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.2.0.xx-201812291959-e2018-12-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.10/org.codehaus.groovy-3.2.0.xx-201812291959-e2018-12-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.2.0.xx-201812291956-e49-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.9/org.codehaus.groovy-3.2.0.xx-201812291956-e49-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.2.0.xx-201812291815-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.8/org.codehaus.groovy-3.2.0.xx-201812291815-e48-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.2.0.xx-201812291804-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.2.0/e4.7/org.codehaus.groovy-3.2.0.xx-201812291804-e47-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.2.0.xx-201812291959-e2018-12-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.10/org.codehaus.groovy-3.2.0.xx-201812291959-e2018-12-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.2.0.xx-201812291956-e49-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.9/org.codehaus.groovy-3.2.0.xx-201812291956-e49-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.2.0.xx-201812291815-e48-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.8/org.codehaus.groovy-3.2.0.xx-201812291815-e48-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.2.0.xx-201812291804-e47-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.2.0/e4.7/org.codehaus.groovy-3.2.0.xx-201812291804-e47-RELEASE-updatesite.zip)
 
 
 
@@ -1754,14 +1754,14 @@ Previous:
 ## Update Sites
 
 Use one of the following update sites depending on your version of Eclipse:
-- https://dist.springsource.org/release/GRECLIPSE/3.1.0/e4.9
-- https://dist.springsource.org/release/GRECLIPSE/3.1.0/e4.8
-- https://dist.springsource.org/release/GRECLIPSE/3.1.0/e4.7
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.1.0/e4.9
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.1.0/e4.8
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.1.0/e4.7
 
 Archives of these update sites are also available:
-- [org.codehaus.groovy-3.1.0.xx-201810221923-e49-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.1.0/e4.9/org.codehaus.groovy-3.1.0.xx-201810221923-e49-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.1.0.xx-201810221859-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.1.0/e4.8/org.codehaus.groovy-3.1.0.xx-201810221859-e48-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.1.0.xx-201810221704-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.1.0/e4.7/org.codehaus.groovy-3.1.0.xx-201810221704-e47-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.1.0.xx-201810221923-e49-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.1.0/e4.9/org.codehaus.groovy-3.1.0.xx-201810221923-e49-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.1.0.xx-201810221859-e48-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.1.0/e4.8/org.codehaus.groovy-3.1.0.xx-201810221859-e48-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.1.0.xx-201810221704-e47-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.1.0/e4.7/org.codehaus.groovy-3.1.0.xx-201810221704-e47-RELEASE-updatesite.zip)
 
 
 
@@ -2106,13 +2106,13 @@ Content assist for ternary operator expressions (`? :`) has been improved to all
 
 Use one of the following update sites depending on your version of Eclipse:
 
-- https://dist.springsource.org/release/GRECLIPSE/3.0.0/e4.8
-- https://dist.springsource.org/release/GRECLIPSE/3.0.0/e4.7
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.0.0/e4.8
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.0.0/e4.7
 
 Archives of these update sites are also available:
 
-- [org.codehaus.groovy-3.0.0.xx-201808011942-e48-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.0.0/e4.8/org.codehaus.groovy-3.0.0.xx-201808011942-e48-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-3.0.0.xx-201808021626-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/3.0.0/e4.7/org.codehaus.groovy-3.0.0.xx-201808021626-e47-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.0.0.xx-201808011942-e48-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.0.0/e4.8/org.codehaus.groovy-3.0.0.xx-201808011942-e48-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-3.0.0.xx-201808021626-e47-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/3.0.0/e4.7/org.codehaus.groovy-3.0.0.xx-201808021626-e47-RELEASE-updatesite.zip)
 
 
 
@@ -2499,23 +2499,22 @@ Built-in templates for use blocks, JUnit 4, and GContracts have been added.  Dup
 
 Use one of the following update sites depending on your version of Eclipse:
 
-- https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.7
-- https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.6
-- https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.5
-- https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.4
-- https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3j8 (includes the [Java 8 patch for Eclipse Kepler](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
-- https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.7
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.6
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.5
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.4
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.3j8 (includes the [Java 8 patch for Eclipse Kepler](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.3
 
 Archives of these update sites are also available:
 
-- [org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.7/org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-2.9.2.xx-201801051705-e46-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.6/org.codehaus.groovy-2.9.2.xx-201801051705-e46-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.5/org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.4/org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-2.9.2.xx-201801060157-e43j8-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3-j8/org.codehaus.groovy-2.9.2.xx-201801060157-e43j8-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-2.9.2.xx-201801081619-e43-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.3/org.codehaus.groovy-2.9.2.xx-201801081619-e43-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-2.9.2.xx-201801081821-e42-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e4.2/org.codehaus.groovy-2.9.2.xx-201801081821-e42-RELEASE-updatesite.zip)
-- [org.codehaus.groovy-2.9.2.xx-201801082102-e37-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.2/e3.7/org.codehaus.groovy-2.9.2.xx-201801082102-e37-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.7/org.codehaus.groovy-2.9.2.xx-201801041714-e47-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801051705-e46-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.6/org.codehaus.groovy-2.9.2.xx-201801051705-e46-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.5/org.codehaus.groovy-2.9.2.xx-201801052009-e45-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.4/org.codehaus.groovy-2.9.2.xx-201801052226-e44-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801081619-e43-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.3/org.codehaus.groovy-2.9.2.xx-201801081619-e43-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801081821-e42-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e4.2/org.codehaus.groovy-2.9.2.xx-201801081821-e42-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-2.9.2.xx-201801082102-e37-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.2/e3.7/org.codehaus.groovy-2.9.2.xx-201801082102-e37-RELEASE-updatesite.zip)
 
 
 
@@ -2545,8 +2544,7 @@ Groovy 2.0 and 2.2 compiler can be installed separately from the release update 
 ### Java 8 Support
 
 Groovy Eclipse is now compatible with Java 8. To use Java 8 and Groovy together you need to use the Groovy 2.3
-compiler on Eclipse 4.4. If you really must you can also use Eclipse 4.3 and install Groovy Eclipse from
-the 'e43-j8' update-site.
+compiler on Eclipse 4.4.
 
 ### Extended map support
 
@@ -2602,17 +2600,15 @@ Some annoying problems with classpath and incremental builds were resolved.
 
 Use one of the following update sites depending on your version of Eclipse:
 
- - https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.4
- - https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.3
- - https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.3-j8 (Includes the [Java 8 Patch for Eclipse 4.3](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
+ - https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.1/e4.4
+ - https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.1/e4.3
 
 Zipped archives of these update sites are also available: 
 
- - [org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.4/org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.1.xx-201411061342-e43j8-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.3-j8/org.codehaus.groovy-2.9.1.xx-201411061342-e43j8-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.3/org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.1.xx-201411061336-e42-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.1/e4.2/org.codehaus.groovy-2.9.1.xx-201411061336-e42-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.1.xx-201411061404-e37-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.1/e3.7/org.codehaus.groovy-2.9.1.xx-201411061404-e37-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.1/e4.4/org.codehaus.groovy-2.9.1.xx-201411061335-e44-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.1/e4.3/org.codehaus.groovy-2.9.1.xx-201411061336-e43-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.1.xx-201411061336-e42-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.1/e4.2/org.codehaus.groovy-2.9.1.xx-201411061336-e42-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.1.xx-201411061404-e37-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.1/e3.7/org.codehaus.groovy-2.9.1.xx-201411061404-e37-RELEASE-updatesite.zip)
 
 
 
@@ -2642,8 +2638,7 @@ Groovy 2.0 and 2.2 compiler can be installed separately from the release update 
 ### Java 8 Support
 
 Groovy Eclipse is now compatible with Java 8. To use Java 8 and Groovy together you need to use the Groovy 2.3
-compiler on Eclipse 4.4. If you really must you can also use Eclipse 4.3 and install Groovy Eclipse from
-the 'e43-j8' update-site.
+compiler on Eclipse 4.4.
 
 ### Traits
 
@@ -2681,14 +2676,12 @@ Now:
 
 Use one of the following update sites depending on your version of Eclipse:
 
- - https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4
- - https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3
- - https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3-j8 (Includes the [Java 8 Patch for Eclipse 4.3](https://wiki.eclipse.org/JDT/Eclipse_Java_8_Support_For_Kepler))
+ - https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.0/e4.4
+ - https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.0/e4.3
 
 Zipped archives of these update sites are also available: 
 
- - [org.codehaus.groovy-2.9.0.xx-201407142235-e44-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.4/org.codehaus.groovy-2.9.0.xx-201407142235-e44-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.0.xx-201407142111-e43j8-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3-j8/org.codehaus.groovy-2.9.0.xx-201407142111-e43j8-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.0.xx-201407142051-e43-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.3/org.codehaus.groovy-2.9.0.xx-201407142051-e43-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.0.xx-201407142131-e42-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.0/e4.2/org.codehaus.groovy-2.9.0.xx-201407142131-e42-RELEASE-updatesite.zip)
- - [org.codehaus.groovy-2.9.0.xx-201407151439-e37-RELEASE-updatesite.zip](https://dist.springsource.org/release/GRECLIPSE/2.9.0/e3.7/org.codehaus.groovy-2.9.0.xx-201407151439-e37-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.0.xx-201407142235-e44-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.0/e4.4/org.codehaus.groovy-2.9.0.xx-201407142235-e44-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.0.xx-201407142051-e43-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.0/e4.3/org.codehaus.groovy-2.9.0.xx-201407142051-e43-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.0.xx-201407142131-e42-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.0/e4.2/org.codehaus.groovy-2.9.0.xx-201407142131-e42-RELEASE-updatesite.zip)
+ - [org.codehaus.groovy-2.9.0.xx-201407151439-e37-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/2.9.0/e3.7/org.codehaus.groovy-2.9.0.xx-201407151439-e37-RELEASE-updatesite.zip)

@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| January 19th, 2023   | [Groovy 4.0.8](http://groovy-lang.org/changelogs/changelog-4.0.8.html) and [Groovy 2.5.21](http://groovy-lang.org/changelogs/changelog-2.5.21.html) support is available in the latest snapshot builds |
 | January 7th, 2023    | Snapshot builds for [Eclipse 2023-03](https://www.eclipse.org/eclipse/news/4.27) are now available |
 | December 31st, 2022  | _Groovy-Eclipse 4.8.0 released_! [[4.8.0 Release Notes]] |
 | December 21st, 2022  | [Groovy 4.0.7](http://groovy-lang.org/changelogs/changelog-4.0.7.html), [Groovy 3.0.14](http://groovy-lang.org/changelogs/changelog-3.0.14.html) and [Groovy 2.5.20](http://groovy-lang.org/changelogs/changelog-2.5.20.html) support is available in the latest snapshot builds |
@@ -69,66 +70,49 @@ Maven [[compiler plugins|Groovy-Eclipse-Maven-plugin]]:
 - [groovy-eclipse-compiler](https://groovy.jfrog.io/ui/native/plugins-release-local/org/codehaus/groovy/groovy-eclipse-compiler)  ![](https://img.shields.io/maven-metadata/v?metadataUrl=https%3A%2F%2Fgroovy.jfrog.io%2Fartifactory%2Fplugins-release%2Forg%2Fcodehaus%2Fgroovy%2Fgroovy-eclipse-compiler%2Fmaven-metadata.xml)
 
 
-## Releases
-
-The latest Groovy-Eclipse release is available from the following Eclipse update sites. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
-
-| Eclipse Level                    | Release Update Site                                     |
-|----------------------------------|---------------------------------------------------------|
-| 4.26 (2022-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.26   |
-| 4.25 (2022-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.25   |
-| 4.24 (2022-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.24   |
-| 4.23 (2022-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.23   |
-| 4.22 (2021-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.22   |
-| 4.21 (2021-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.21   |
-| 4.20 (2021-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.20   |
-| 4.19 (2021-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.19   |
-| 4.18 (2020-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.18   |
-| 4.17 (2020-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.17   |
-| 4.16 (2020-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.16   |
-| 4.15 (2020-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.15   |
-| 4.14 (2019-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.14   |
-| 4.13 (2019-09)                   | https://dist.springsource.org/release/GRECLIPSE/e4.13   |
-| 4.12 (2019-06)                   | https://dist.springsource.org/release/GRECLIPSE/e4.12   |
-| 4.11 (2019-03)                   | https://dist.springsource.org/release/GRECLIPSE/e4.11   |
-| 4.10 (2018-12)                   | https://dist.springsource.org/release/GRECLIPSE/e4.10   |
-| 4.9 (2018-09)                    | https://dist.springsource.org/release/GRECLIPSE/e4.9    |
-| 4.8 (Photon)                     | https://dist.springsource.org/release/GRECLIPSE/e4.8    |
-| 4.7 (Oxygen)                     | https://dist.springsource.org/release/GRECLIPSE/e4.7    |
-| 4.6 (Neon)                       | https://dist.springsource.org/release/GRECLIPSE/e4.6    |
-| 4.5 (Mars)                       | https://dist.springsource.org/release/GRECLIPSE/e4.5    |
-| 4.4 (Luna)                       | https://dist.springsource.org/release/GRECLIPSE/e4.4    |
-| 4.3j8 (Kepler with Java 8 patch) | https://dist.springsource.org/release/GRECLIPSE/e4.3-j8 |
-| 4.3 (Kepler)                     | https://dist.springsource.org/release/GRECLIPSE/e4.3    |
-
-Or, you can choose to install a development build, see below for more update sites. In general, our development builds are quite stable.
-
-
 ## Snapshots
 
 Use one of these update sites to install the very latest Groovy-Eclipse fixes and features. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
 
-| Eclipse Level                    | Snapshot Update Site                                    |
-|----------------------------------|---------------------------------------------------------|
-| 4.27 (2023-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.27  |
-| 4.26 (2022-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.26  |
-| 4.25 (2022-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.25  |
-| 4.24 (2022-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.24  |
-| 4.23 (2022-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.23  |
-| 4.22 (2021-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.22  |
-| 4.21 (2021-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.21  |
-| 4.20 (2021-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.20  |
-| 4.19 (2021-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.19  |
-| 4.18 (2020-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.18  |
-| 4.17 (2020-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.17  |
-| 4.16 (2020-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.16  |
-| 4.15 (2020-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.15  |
-| 4.14 (2019-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.14  |
-| 4.13 (2019-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.13  |
-| 4.12 (2019-06)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.12  |
-| 4.11 (2019-03)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.11  |
-| 4.10 (2018-12)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.10  |
-| 4.9  (2018-09)                   | https://dist.springsource.org/snapshot/GRECLIPSE/e4.9   |
+| Eclipse Version                  | Snapshot Update Site                                        |
+|----------------------------------|-------------------------------------------------------------|
+| 4.27 (2023-03)                   | https://groovy.jfrog.io/artifactory/plugins-shapshot/e4.27  |
+| 4.26 (2022-12)                   | https://groovy.jfrog.io/artifactory/plugins-shapshot/e4.26  |
+| 4.25 (2022-09)                   | https://groovy.jfrog.io/artifactory/plugins-shapshot/e4.25  |
+
+
+## Releases
+
+The latest Groovy-Eclipse release is available from the following Eclipse update sites. To install, point your Eclipse update manager to the update site appropriate for your Eclipse version.
+
+| Eclipse Version                  | Release Update Site                                         |
+|----------------------------------|-------------------------------------------------------------|
+| 4.26 (2022-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.26   |
+| 4.25 (2022-09)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.25   |
+| 4.24 (2022-06)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.24   |
+| 4.23 (2022-03)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.23   |
+| 4.22 (2021-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.22   |
+| 4.21 (2021-09)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.21   |
+| 4.20 (2021-06)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.20   |
+| 4.19 (2021-03)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.19   |
+| 4.18 (2020-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.18   |
+| 4.17 (2020-09)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.17   |
+| 4.16 (2020-06)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.16   |
+| 4.15 (2020-03)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.15   |
+| 4.14 (2019-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.14   |
+| 4.13 (2019-09)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.13   |
+| 4.12 (2019-06)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.12   |
+| 4.11 (2019-03)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.11   |
+| 4.10 (2018-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.10   |
+| 4.9 (2018-09)                    | https://groovy.jfrog.io/artifactory/plugins-release/e4.9    |
+| 4.8 (Photon)                     | https://groovy.jfrog.io/artifactory/plugins-release/e4.8    |
+| 4.7 (Oxygen)                     | https://groovy.jfrog.io/artifactory/plugins-release/e4.7    |
+| 4.6 (Neon)                       | https://groovy.jfrog.io/artifactory/plugins-release/e4.6    |
+| 4.5 (Mars)                       | https://groovy.jfrog.io/artifactory/plugins-release/e4.5    |
+| 4.4 (Luna)                       | https://groovy.jfrog.io/artifactory/plugins-release/e4.4    |
+| 4.3 (Kepler)                     | https://groovy.jfrog.io/artifactory/plugins-release/e4.3    |
+
+Update site archives are also available for Eclipse 3.5 - 4.2 (which cannot handle newer https protocols).
 
 
 ## Developer Resources
