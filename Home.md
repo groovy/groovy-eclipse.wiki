@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| March 9th, 2023      | [Groovy 4.0.10](http://groovy-lang.org/changelogs/changelog-4.0.10.html) and [Groovy 3.0.16](http://groovy-lang.org/changelogs/changelog-3.0.16.html) support is available in the latest snapshot builds |
 | February 6th, 2023   | [Groovy 4.0.9](http://groovy-lang.org/changelogs/changelog-4.0.9.html) and [Groovy 3.0.15](http://groovy-lang.org/changelogs/changelog-3.0.15.html) support is available in the latest snapshot builds |
 | January 19th, 2023   | [Groovy 4.0.8](http://groovy-lang.org/changelogs/changelog-4.0.8.html) and [Groovy 2.5.21](http://groovy-lang.org/changelogs/changelog-2.5.21.html) support is available in the latest snapshot builds |
 | January 7th, 2023    | Snapshot builds for [Eclipse 2023-03](https://www.eclipse.org/eclipse/news/4.27) are now available |
