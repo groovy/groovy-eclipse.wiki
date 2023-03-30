@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| March 31st, 2023     | _Groovy-Eclipse 4.9.0 released_! [[4.9.0 Release Notes]] |
 | March 28th, 2023     | [Groovy 4.0.11](http://groovy-lang.org/changelogs/changelog-4.0.11.html), [Groovy 3.0.17](http://groovy-lang.org/changelogs/changelog-3.0.17.html) and [Groovy 2.5.22](http://groovy-lang.org/changelogs/changelog-2.5.22.html) support is available in the latest snapshot builds |
 | March 9th, 2023      | [Groovy 4.0.10](http://groovy-lang.org/changelogs/changelog-4.0.10.html) and [Groovy 3.0.16](http://groovy-lang.org/changelogs/changelog-3.0.16.html) support is available in the latest snapshot builds |
 | February 6th, 2023   | [Groovy 4.0.9](http://groovy-lang.org/changelogs/changelog-4.0.9.html) and [Groovy 3.0.15](http://groovy-lang.org/changelogs/changelog-3.0.15.html) support is available in the latest snapshot builds |
@@ -42,9 +43,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | April 10th, 2021     | Snapshot builds for [Eclipse 2021-06](https://www.eclipse.org/eclipse/news/4.20) are now available |
 | March 31st, 2021     | _Groovy-Eclipse 4.1.0 released_! [[4.1.0 Release Notes]] |
 | January 8th, 2021    | Snapshot builds for [Eclipse 2021-03](https://www.eclipse.org/eclipse/news/4.19) are now available |
-| December 31st, 2020  | _Groovy-Eclipse 4.0.0 released_! [[4.0.0 Release Notes]] |
-| December 22nd, 2020  | [Groovy 4.0.0-alpha-2](http://groovy-lang.org/changelogs/changelog-4.0.0-alpha-2.html) support is available in the latest snapshot builds |
-| December 3rd, 2020   | [Groovy 3.0.7](http://groovy-lang.org/changelogs/changelog-3.0.7.html), [Groovy 2.5.14](http://groovy-lang.org/changelogs/changelog-2.5.14.html) and [Groovy 2.4.21](http://groovy-lang.org/changelogs/changelog-2.4.21.html) support is available in the latest snapshot builds |
 
 
 ## How to Install
@@ -90,6 +88,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Version                  | Release Update Site                                         |
 |----------------------------------|-------------------------------------------------------------|
+| 4.27 (2023-03)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.27   |
 | 4.26 (2022-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.26   |
 | 4.25 (2022-09)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.25   |
 | 4.24 (2022-06)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.24   |
@@ -115,7 +114,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 | 4.4 (Luna)                       | https://groovy.jfrog.io/artifactory/plugins-release/e4.4    |
 | 4.3 (Kepler)                     | https://groovy.jfrog.io/artifactory/plugins-release/e4.3    |
 
-Update site archives are also available for Eclipse 3.5 - 4.2 (which cannot handle newer https protocols).
+Update site archives are also available for Eclipse 3.5 - 4.2 (which cannot handle newer `https` protocols).
 
 
 ## Developer Resources

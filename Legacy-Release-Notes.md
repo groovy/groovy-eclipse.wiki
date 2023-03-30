@@ -1,3 +1,4 @@
+- [4.0.0](#400)
 - [3.9.0](#390)
 - [3.8.0](#380)
 - [3.7.0](#370)
@@ -11,6 +12,261 @@
 - [2.9.2](#292)
 - [2.9.1](#291)
 - [2.9.0](#290)
+
+
+# 4.0.0
+
+Greclipse 4.0.0 was released on December 31st 2020.
+
+## New and Noteworthy
+
+### Support for new versions of Groovy
+- Groovy 4.0a2 *new*
+- Groovy 3.0.7
+- Groovy 2.5.14
+
+*Note:* Support for Groovy 2.4 has been dropped.
+
+The new antlr4-based Parrot Parser is disabled by default for Groovy 3+.  To enable it, add `-Dgroovy.antlr4=true` to your *eclipse.ini* file after the `-vmargs` line or add a compiler config script to your project with `configuration.pluginFactory = org.codehaus.groovy.control.ParserPluginFactory.antlr4()`.  Please note that parser recovery is not implemented for the Parrot Parser, so your editing experience may be sub-par in this mode.
+
+### Support for new version of Eclipse
+- Eclipse 4.18 (2020-12)
+
+### Support for Java 15
+
+As of Eclipse 4.18, [Java 15 is supported](https://www.eclipse.org/eclipse/news/4.17/jdt.php#Java15).  It can be combined with Groovy 3 (or greater).
+
+*Note:* Support for Java 7 (and below) has been dropped.
+
+### Groovy AST Viewer
+
+Toolbar buttons for focusing on part of the tree have been restored.  Linking with the active editor has been fixed.  Labels have been made more consistent.  And "has" methods are now shown like "is" properties.
+
+  ![](https://user-images.githubusercontent.com/18193802/103106172-da345200-45f8-11eb-8d27-53989d6889e8.png)
+
+  ![](https://user-images.githubusercontent.com/18193802/97926382-a5a6c700-1d28-11eb-8d66-318d42cf260b.png)
+
+  ![](https://user-images.githubusercontent.com/18193802/97926756-4ac19f80-1d29-11eb-9bfd-58671a928322.png)
+
+### Compiler Fixes
+
+- backport bug fixes
+
+  [GROOVY-9855](https://github.com/groovy/groovy-eclipse/commit/7ff963816d2e5b577eb84dc2a3bf9566602a20b0)
+  [GROOVY-9860](https://github.com/groovy/groovy-eclipse/commit/807f93f94a1254489d138f9c09c9358478c32282)
+  [GROOVY-9863](https://github.com/groovy/groovy-eclipse/commit/84aa1def4f06d5b07c675d55e415ebb1fc339da1)
+  [GROOVY-9076](https://github.com/groovy/groovy-eclipse/commit/29f00a5c77638f5201241e0089df850b4ffe264c)
+  [GROOVY-9373](https://github.com/groovy/groovy-eclipse/commit/6ae52cf684dcb67b2c35428d66409da6f9a7c3cb)
+  [GROOVY-9791](https://github.com/groovy/groovy-eclipse/commit/5200dce753ee25410608c8e78656854f0a876a68)
+  [GROOVY-6882](https://github.com/groovy/groovy-eclipse/commit/745d01fab4d7a57a2afce573cd7b07dcdb8a1312)
+  [GROOVY-6882](https://github.com/groovy/groovy-eclipse/commit/e37db10a4cd0db179545dcc20c6c23e6d6839b58)
+  [GROOVY-9825](https://github.com/groovy/groovy-eclipse/commit/6187e12acf4c91283cadac8a92b14bfa36a16a59)
+  [GROOVY-9821](https://github.com/groovy/groovy-eclipse/commit/31c63d21edfd3825c9c6138f8526bc7981e696e6)
+  [GROOVY-9821](https://github.com/groovy/groovy-eclipse/commit/01a76c6087251c1d43977e3b97b832383b3918a1)
+  [GROOVY-9822](https://github.com/groovy/groovy-eclipse/commit/789df425dac715cd5f94eeb3f96ffeae8daabcb5)
+  [GROOVY-9816](https://github.com/groovy/groovy-eclipse/commit/568b3ae5be9ecb85c7cf43bb5bd973cb60ea1880)
+  [GROOVY-9803](https://github.com/groovy/groovy-eclipse/commit/465f3e0f2e93bb3bddbb39b3e7635b08cde77c49)
+  [GROOVY-9799](https://github.com/groovy/groovy-eclipse/commit/c9f17482beb1311da1264bb0a7f64f00be428b8b)
+  [GROOVY-9786](https://github.com/groovy/groovy-eclipse/commit/af3c944a0810301a6487d1a2c130941d9ce352af)
+  [GROOVY-9771](https://github.com/groovy/groovy-eclipse/commit/116dc8044ddbdd423a70a16325aea5c453df1caf)
+  [GROOVY-9763](https://github.com/groovy/groovy-eclipse/commit/632e2bd60de006c401c300820ffbedef6b671564)
+  [GROOVY-9762](https://github.com/groovy/groovy-eclipse/commit/9ddae89520d921f900e5c9b27b55a3d84933bbf5)
+  [GROOVY-9769](https://github.com/groovy/groovy-eclipse/commit/b141d4e8d3205246d2d05e525b96a9d07e340e70)
+
+- preview features enabled
+
+  When preview features are enabled in the compiler options, expression evaluation works normally -- no incompatible class file version errors -- even when Eclipse is run in JVM without preview features enabled.
+
+- annotation attribute string concat
+
+  ![](https://user-images.githubusercontent.com/18193802/103106519-d8b85900-45fb-11eb-969c-8a28eece5906.png)
+
+- closure expression used as annotation attribute value for `Class<? extends SAMType>`
+
+  ![](https://user-images.githubusercontent.com/18193802/99889276-1569ec80-2c19-11eb-9b41-5e3f43018019.png)
+
+- `@CompileStatic` errors for compare equals and compare to null
+
+  ![](https://user-images.githubusercontent.com/138868/101269224-c3040080-37c0-11eb-83e0-b045ed902565.png)
+
+  ![](https://user-images.githubusercontent.com/138868/101269242-0494ab80-37c1-11eb-9742-eb5524fd462b.png)
+
+### Content Assist
+
+- code hover for type disjunction
+
+  ![](https://user-images.githubusercontent.com/18193802/95516935-acd6f100-0985-11eb-848b-54f193a162d1.png)
+
+- code hover for static method with type parameter(s) in class with type parameter(s)
+
+  ![](https://user-images.githubusercontent.com/18193802/99010177-17dc9000-250f-11eb-9d50-b8d753c6a309.png)
+
+- code hover for single-character identifier at start of script
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/95507319-ddfbf500-0976-11eb-8d16-75302ecb909d.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/95494315-59ec4200-0963-11eb-94d5-a90ea52ea6d4.png)
+
+- invalid method references
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98717619-eae37e00-2352-11eb-9a39-bdf973ebddc7.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98710482-4f99db00-2349-11eb-8db7-193f3271b773.png)
+
+- organize imports for inner class of super class
+
+  ```groovy
+  package p
+  import p.A.B
+  
+  abstract class A {
+    protected static class B {
+    }
+  }
+  
+  class C extends A {
+    def m(B b) {
+    }
+  }
+  ```
+  Ctrl+Shift+O now removes the spurious import statement.
+
+- Quick Assist "Add Import" (Ctrl+Shift+M) fixed for script outside of project source folder
+
+- Quick Assist "Convert Accessor call to Property read/write" (Ctrl+Shift+,) fixed for script outside of project source folder
+
+### Syntax Highlighting and Type Inferencing
+
+- class that indirectly implements `Map`
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98064442-f0533c80-1e17-11eb-972a-556e9fd100e5.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98046929-b3278400-1df0-11eb-8b04-7f19fa53d7fd.png)
+
+- static reference to extension method
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98873464-1000eb00-243e-11eb-863e-111bf942e7ab.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98719790-cd63e380-2355-11eb-9901-ec954db2670d.png)
+
+- method references as method call arguments
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99310355-875cc300-2820-11eb-80e6-a395f97cd1ab.png)
+  ![](https://user-images.githubusercontent.com/18193802/99320349-0fe35f80-2831-11eb-80cf-4356f1113f88.png)
+  ![](https://user-images.githubusercontent.com/18193802/100907876-7783e680-3490-11eb-87f9-d802015a457a.png)
+  ![](https://user-images.githubusercontent.com/18193802/101220564-8367d800-364b-11eb-8857-e3310b5608d9.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99303288-42339380-2816-11eb-8209-29fc57566d7d.png)
+  ![](https://user-images.githubusercontent.com/18193802/98951026-58acb880-24bf-11eb-8ab2-25e07777f204.png)
+
+- expression lambda expression
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99329557-1cbd7e80-2844-11eb-98da-d61af8f246ff.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99320457-4ae59300-2831-11eb-81e3-3da2a1073962.png)
+
+- generic method assignment
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99594941-7e532980-29b9-11eb-9a87-e51a54c52617.png)
+  ![](https://user-images.githubusercontent.com/18193802/99586484-6d9cb680-29ad-11eb-8b81-bf06571faec4.png)
+  ![](https://user-images.githubusercontent.com/18193802/99612165-ad2dc780-29da-11eb-953b-b846066dd23f.png)
+  ![](https://user-images.githubusercontent.com/18193802/100918749-81144b00-349e-11eb-95ca-74e112da3fc8.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99421975-96954c80-28c4-11eb-8b4d-f5107cc5944d.png)
+  ![](https://user-images.githubusercontent.com/18193802/99422011-a57bff00-28c4-11eb-8687-7b0ac2cdd386.png)
+
+- switch case closure parameter
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/103107402-8aa75380-4603-11eb-8ed8-3dc632313967.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/103107382-52a01080-4603-11eb-93f6-cee1e43fe213.png)
+
+- `@AutoImplement` code block
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99201508-f084fd80-2770-11eb-8ca6-b31a555d600e.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/99196741-f7514780-2753-11eb-8218-9a78e1ac8d62.png)
+
+- `@BaseScript` references
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98373591-1689ff80-2005-11eb-84ef-8cfd575ae811.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/98373501-f22e2300-2004-11eb-8389-50a2a0299bad.png)
+
+
+## Resolved Issues
+- [1161](https://github.com/groovy/groovy-eclipse/issues/1161): Add support for Eclipse 4.18 (2020-12)
+- [1162](https://github.com/groovy/groovy-eclipse/issues/1162): Add support for Java 15
+- [1167](https://github.com/groovy/groovy-eclipse/issues/1167): JDK 14 + preview-features not working correctly
+- [1169](https://github.com/groovy/groovy-eclipse/issues/1169): Fix code hover for single-character identifier at start of script
+- [1170](https://github.com/groovy/groovy-eclipse/issues/1170): Fix code hover for type disjunction
+- [1184](https://github.com/groovy/groovy-eclipse/issues/1184): Fix organize imports for inner class of super class
+- [1186](https://github.com/groovy/groovy-eclipse/issues/1186): Groovy AST Viewer unlinks from active editor when other views gain focus
+- [1187](https://github.com/groovy/groovy-eclipse/issues/1187): Groovy AST Viewer displays inconsistent labels and types
+- [1189](https://github.com/groovy/groovy-eclipse/issues/1189): Fix type inferencing for class that indirectly implements Map
+- [1190](https://github.com/groovy/groovy-eclipse/issues/1190): Hover help/intellisense broken with @BaseScript
+- [1191](https://github.com/groovy/groovy-eclipse/issues/1191): SC: invalid method reference produces NPE
+- [1192](https://github.com/groovy/groovy-eclipse/issues/1192): Fix type inferencing, syntax highlighting, code navigation and content assist for static reference to extension method
+- [1194](https://github.com/groovy/groovy-eclipse/issues/1194): Fix type inferencing and syntax highlighting for method references as method call arguments
+- [1195](https://github.com/groovy/groovy-eclipse/issues/1195): Fix code hover for static method with type parameter(s) in class with type parameter(s)
+- [1197](https://github.com/groovy/groovy-eclipse/issues/1197): Fix type inferencing, syntax highlighting and code navigation for AutoImplement code block
+- [1198](https://github.com/groovy/groovy-eclipse/issues/1198): Fix type inferencing for expression lambda expression
+- [1199](https://github.com/groovy/groovy-eclipse/issues/1199): Fix type inferencing for generic method assignment
+- [1200](https://github.com/groovy/groovy-eclipse/issues/1200): Convert accessor call to property name fails for file not on build path
+- [1201](https://github.com/groovy/groovy-eclipse/issues/1201): JDT error when closure expression used as annotation attribute value for Class<? extends SAMType>
+- [1202](https://github.com/groovy/groovy-eclipse/issues/1202): Provide shading for extra lambda stack frame in debugger
+- [1205](https://github.com/groovy/groovy-eclipse/issues/1205): Add support for Groovy 2.5.14
+- [1206](https://github.com/groovy/groovy-eclipse/issues/1206): Add support for Groovy 3.0.7
+- [1209](https://github.com/groovy/groovy-eclipse/issues/1209): CompileStatic: Spurious errors on equals method shown in eclipse editor and not in Problems
+- [1211](https://github.com/groovy/groovy-eclipse/issues/1211): Add support for Groovy 4.0.0-alpha-2
+- [1212](https://github.com/groovy/groovy-eclipse/issues/1212): Add import for selection fails for file not on build path
+
+
+## Update Sites
+Use one of the following update sites depending on your version of Eclipse:
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.18
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.17
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.16
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.15
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.14
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.9
+
+Archives of these update sites are also available:
+- [org.codehaus.groovy-4.0.0.v202012311456-e2012-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.18/org.codehaus.groovy-4.0.0.v202012311456-e2012-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311505-e2009-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.17/org.codehaus.groovy-4.0.0.v202012311505-e2009-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311520-e2006-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.16/org.codehaus.groovy-4.0.0.v202012311520-e2006-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311536-e2003-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.15/org.codehaus.groovy-4.0.0.v202012311536-e2003-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311551-e1912-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.14/org.codehaus.groovy-4.0.0.v202012311551-e1912-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311604-e1909-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.13/org.codehaus.groovy-4.0.0.v202012311604-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311622-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.12/org.codehaus.groovy-4.0.0.v202012311622-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311634-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.11/org.codehaus.groovy-4.0.0.v202012311634-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311639-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.10/org.codehaus.groovy-4.0.0.v202012311639-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.0.0.v202012311647-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.0.0/e4.9/org.codehaus.groovy-4.0.0.v202012311647-e1809-RELEASE-updatesite.zip)
+
 
 
 # 3.9.0
