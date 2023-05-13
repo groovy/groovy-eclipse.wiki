@@ -22,16 +22,6 @@ The patch consists of a 'feature' bundle and two 'plugin' bundles. The patch is 
 Care should be taken to compile / test / install always the right version of the patch according to the host eclipse version.
 
 The patch is found on disk in these directories:
-- jdt-patch/e49
-- jdt-patch/e410
-- jdt-patch/e411
-- jdt-patch/e412
-- jdt-patch/e413
-- jdt-patch/e414
-- jdt-patch/e415
-- jdt-patch/e416
-- jdt-patch/e417
-- jdt-patch/e418
 - jdt-patch/e419
 - jdt-patch/e420
 - jdt-patch/e421
@@ -41,6 +31,7 @@ The patch is found on disk in these directories:
 - jdt-patch/e425
 - jdt-patch/e426
 - jdt-patch/e427
+- jdt-patch/e428
 
 Directory names indicate the target version of Eclipse.
 
@@ -71,9 +62,9 @@ Besides patching eclipse JDT we also patch Groovyc.
 ### Plugins
 
 These numbered bundles patch different versions of Groovy:
-- org.codehaus.groovy25
 - org.codehaus.groovy30
 - org.codehaus.groovy40
+- org.codehaus.groovy50
 
 Each one of these bundles contains a 'patch' of the Groovy runtime for a specific version of groovyc.
 
@@ -86,6 +77,6 @@ Changes in these plugins are sensitive because they could change the behavior of
 ### Features
 
 For each 'org.codehaus.groovyXX' plugin there is a corresponding eclipse feature:
-- Feature-org.codehaus.groovy25.feature
 - Feature-org.codehaus.groovy30.feature
 - Feature-org.codehaus.groovy40.feature
+- Feature-org.codehaus.groovy50.feature

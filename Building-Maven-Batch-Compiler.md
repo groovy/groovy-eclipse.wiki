@@ -7,8 +7,8 @@ The interesting components are in the `/extras` folder. There are several projec
 
   - **groovy-eclipse-batch-builder** : a set of ant scripts and configuration files used to build the `groovy-eclipse-batch` artifact; this artifact is an amalgamation of all jars required for compiling Groovy and Java code in Eclipse, including ecj (the Eclipse compiler for Java), the non-UI components of Groovy-Eclipse, the Groovy jars, and various required Eclipse bundles
   - **groovy-eclipse-compiler** : the compiler plugin itself
-  - **groovy-eclipse-compiler-tests** : integration tests for `groovy-eclipse-compiler`
-  - **groovy-eclipse-maven-tests** : a sample project that uses the groovy compiler plugin
+  - **groovy-eclipse-compiler-tests** : integration tests for `groovy-eclipse-compiler`/`groovy-eclipse-batch`
+  - **groovy-eclipse-maven-tests** : a sample project that uses the groovy compiler plugins
   - **groovy-eclipse-quickstart** : an archetype project for `groovy-eclipse-compiler`/`groovy-eclipse-batch`
   - **org.codehaus.groovy.m2eclipse** : an eclipse plugin that provides integration between Groovy-Eclipse and m2eclipse (the Maven tooling for Eclipse)
   - **Feature-org.codehaus.groovy.m2eclipse** : an eclipse feature that is required for building and releasing the `org.codehaus.groovy.m2eclipse` plugin
@@ -35,7 +35,7 @@ Version numbers for `groovy-eclipse-batch` artifacts use a -01, -02, etc. suffix
 
 When a new Groovy version comes out, first the Groovy Eclipse Compiler itself has to be updated. We assume this has already been done.
 
-Now, to change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 2.5.21) and replace them with the new one (e.g. 2.5.22).
+Now, to change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 3.0.17) and replace them with the new one (e.g. 3.0.18).
 
 These places need changing:
   - groovy-eclipse-batch-builder/build.properties (1 reference)
