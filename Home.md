@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| June 26th, 2023      | [Groovy 4.0.13](http://groovy-lang.org/changelogs/changelog-4.0.13.html) and [Groovy 3.0.18](http://groovy-lang.org/changelogs/changelog-3.0.18.html) support is available in the latest snapshot builds |
 | May 5th, 2023        | [Groovy 4.0.12](http://groovy-lang.org/changelogs/changelog-4.0.12.html) support is available in the latest snapshot builds |
 | April 7th, 2023      | Snapshot builds for [Eclipse 2023-06](https://www.eclipse.org/eclipse/news/4.28) are now available |
 | March 31st, 2023     | _Groovy-Eclipse 4.9.0 released_! [[4.9.0 Release Notes]] |
@@ -40,9 +41,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | September 6th, 2021  | [Groovy 4.0b1](http://groovy-lang.org/changelogs/changelog-4.0.0-beta-1.html), [Groovy 3.0.9](http://groovy-lang.org/changelogs/changelog-3.0.9.html) and [Groovy 2.5.15](http://groovy-lang.org/changelogs/changelog-2.5.15.html) support is available in the latest snapshot builds |
 | July 20th, 2021      | Snapshot builds for [Eclipse 2021-09](https://www.eclipse.org/eclipse/news/4.21) are now available |
 | June 30th, 2021      | _Groovy-Eclipse 4.2.0 released_! [[4.2.0 Release Notes]] |
-| April 19th, 2021     | [Groovy 3.0.8](http://groovy-lang.org/changelogs/changelog-3.0.8.html) support is available in the latest snapshot builds |
-| April 16th, 2021     | [Groovy 4.0.0-alpha-3](http://groovy-lang.org/changelogs/changelog-4.0.0-alpha-3.html) support is available in the latest snapshot builds |
-| April 10th, 2021     | Snapshot builds for [Eclipse 2021-06](https://www.eclipse.org/eclipse/news/4.20) are now available |
 
 
 ## How to Install
