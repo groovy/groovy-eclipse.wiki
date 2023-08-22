@@ -38,6 +38,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
             <configScript>config.groovy</configScript><!-- optional; supported by batch 2.4.13-02+ -->
           </compilerArguments>
           <failOnWarning>true</failOnWarning><!-- optional; supported by batch 2.5.8-02+ -->
+          <fork>true</fork><!-- optional; enables Parrot Parser by default for Groovy 3+ -->
         </configuration>
         <dependencies>
           <dependency>
@@ -48,7 +49,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-batch</artifactId>
-            <version>4.0.13-03</version>
+            <version>4.0.14-03</version>
           </dependency>
         </dependencies>
       </plugin>
@@ -67,7 +68,7 @@ Remember that you still need to specify a Groovy artifact as a build dependency 
   <dependency>
     <groupId>org.apache.groovy</groupId>
     <artifactId>groovy</artifactId>
-    <version>4.0.13</version>
+    <version>4.0.14</version>
   </dependency>
   ...
 </dependencies>
