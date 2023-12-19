@@ -6,6 +6,8 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| December 19th, 2023  | [Groovy 5.0a4](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-4.html), [Groovy 4.0.17](http://groovy-lang.org/changelogs/changelog-4.0.17.html) and [Groovy 3.0.20](http://groovy-lang.org/changelogs/changelog-3.0.20.html) support is available in the latest snapshot builds |
+| November 28th, 2023  | [Groovy 5.0a3](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-3.html) and [Groovy 4.0.16](http://groovy-lang.org/changelogs/changelog-4.0.16.html) support is available in the latest snapshot builds |
 | September 30th, 2023 | Snapshot builds for [Eclipse 2023-12](https://www.eclipse.org/eclipse/news/4.30) are now available |
 | September 29th, 2023 | _Groovy-Eclipse 5.1.0 released_! [[5.1.0 Release Notes]] |
 | September 13th, 2023 | [Groovy 5.0a2](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-2.html) and [Groovy 4.0.15](http://groovy-lang.org/changelogs/changelog-4.0.15.html) support is available in the latest snapshot builds |
@@ -39,11 +41,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | January 28th, 2022   | [Groovy 4.0.0](http://groovy-lang.org/changelogs/changelog-4.0.0.html) support is available in the latest snapshot builds |
 | January 8th, 2022    | Snapshot builds for [Eclipse 2022-03](https://www.eclipse.org/eclipse/news/4.23) are now available |
 | December 31st, 2021  | _Groovy-Eclipse 4.4.0 released_! [[4.4.0 Release Notes]] |
-| December 24th, 2021  | [Groovy 4.0rc2](http://groovy-lang.org/changelogs/changelog-4.0.0-rc-2.html) support is available in the latest snapshot builds |
-| November 27th, 2021  | [Groovy 4.0rc1](http://groovy-lang.org/changelogs/changelog-4.0.0-rc-1.html) support is available in the latest snapshot builds |
-| November 6th, 2021   | [Groovy 4.0b2](http://groovy-lang.org/changelogs/changelog-4.0.0-beta-2.html) support is available in the latest snapshot builds |
-| October 1st, 2021    | Snapshot builds for [Eclipse 2021-12](https://www.eclipse.org/eclipse/news/4.22) are now available |
-| September 30th, 2021 | _Groovy-Eclipse 4.3.0 released_! [[4.3.0 Release Notes]] |
 
 
 ## How to Install
