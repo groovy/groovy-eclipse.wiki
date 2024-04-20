@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| April 20th, 2024     | Snapshot builds for [Eclipse 2024-06](https://www.eclipse.org/eclipse/news/4.32) are now available |
 | April 6th, 2024      | [Groovy 5.0a8](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-8.html) and [Groovy 4.0.21](http://groovy-lang.org/changelogs/changelog-4.0.21.html) support is available in the latest snapshot builds |
 | March 31st, 2024     | _Groovy-Eclipse 5.3.0 released_! [[5.3.0 Release Notes]] |
 | March 12th, 2024     | [Groovy 5.0a7](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-7.html) and [Groovy 4.0.20](http://groovy-lang.org/changelogs/changelog-4.0.20.html) support is available in the latest snapshot builds |
@@ -41,8 +42,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | July 12th, 2022      | Snapshot builds for [Eclipse 2022-09](https://www.eclipse.org/eclipse/news/4.25) are now available |
 | June 30th, 2022      | _Groovy-Eclipse 4.6.0 released_! [[4.6.0 Release Notes]] |
 | June 1st, 2022       | [Groovy 4.0.3](http://groovy-lang.org/changelogs/changelog-4.0.3.html), [Groovy 3.0.11](http://groovy-lang.org/changelogs/changelog-3.0.11.html) and [Groovy 2.5.17](http://groovy-lang.org/changelogs/changelog-2.5.17.html) support is available in the latest snapshot builds |
-| April 19th, 2022     | [Groovy 4.0.2](http://groovy-lang.org/changelogs/changelog-4.0.2.html) support is available in the latest snapshot builds |
-| April 11th, 2022     | Snapshot builds for [Eclipse 2022-06](https://www.eclipse.org/eclipse/news/4.24) are now available |
 
 
 ## How to Install
@@ -77,13 +76,12 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Version                  | Snapshot Update Site                                        |
 |----------------------------------|-------------------------------------------------------------|
+| 4.32 (2024-06)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.32  |
 | 4.31 (2024-03)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.31  |
 | 4.30 (2023-12)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.30  |
 | 4.29 (2023-09)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.29  |
 | 4.28 (2023-06)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.28  |
 | 4.27 (2023-03)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.27  |
-| 4.26 (2022-12)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.26  |
-| 4.25 (2022-09)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.25  |
 
 
 ## Releases
