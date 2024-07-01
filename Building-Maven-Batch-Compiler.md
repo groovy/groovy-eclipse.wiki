@@ -35,7 +35,7 @@ Version numbers for `groovy-eclipse-batch` artifacts use a -01, -02, etc. suffix
 
 When a new Groovy version comes out, first the Groovy Eclipse Compiler itself has to be updated. We assume this has already been done.
 
-Now, to change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 3.0.17) and replace them with the new one (e.g. 3.0.18).
+Now, to change the Groovy version in the batch compiler artifact, the easiest way is to use text search to find references to the old version number (e.g. 3.0.21) and replace them with the new one (e.g. 3.0.22).
 
 These places need changing:
   - groovy-eclipse-batch-builder/build.properties (1 reference)
@@ -48,7 +48,7 @@ These places need changing:
 
 Open `groovy-eclipse-batch-builder/build.properties` follow the comments and change any values as needed. Make sure to point to a fresh copy of Eclipse that is the same version as the one you targeted in your workspace. This is not strictly necessary, but is safer.
 
-Make sure the eXX matches your target version of Eclipse and that it is the folder containing the `org.eclipse.jdt.core` project you have imported into your workspace. This is *crucial* to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
+Make sure the e4XX matches your target version of Eclipse and that it is the folder containing the `org.eclipse.jdt.core` project you have imported into your workspace. This is *crucial* to make sure you will be packaging the bundle you actually compiled rather than something old and possibly broken.
 
 Double-check your Groovy-Eclipse workspace. Perform a clean build. There should be no errors.
 
