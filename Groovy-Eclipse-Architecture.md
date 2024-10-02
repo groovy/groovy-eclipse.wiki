@@ -37,6 +37,7 @@ The patch is found on disk in these directories:
 - jdt-patch/e431
 - jdt-patch/e432
 - jdt-patch/e433
+- jdt-patch/e434
 
 Directory names indicate the target version of Eclipse.
 

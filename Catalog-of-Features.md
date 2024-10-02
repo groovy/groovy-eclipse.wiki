@@ -273,7 +273,9 @@ be removed automatically on save.
 
 
 ## System Properties that control Greclipse
+- `eclipse.groovy.debug`
 - Non-locking class loader (aka `greclipse.nonlocking`)
 - `greclipse.dsld.disabled`
 - `greclipse.includeServletInClasspathContainer`
 - `groovy.antlr4`
+- `ivy.message.logger.level`
