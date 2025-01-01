@@ -1,3 +1,4 @@
+- [4.7.0](#470)
 - [4.6.0](#460)
 - [4.5.0](#450)
 - [4.4.0](#440)
@@ -18,6 +19,163 @@
 - [2.9.2](#292)
 - [2.9.1](#291)
 - [2.9.0](#290)
+
+
+# 4.7.0
+
+Greclipse 4.7.0 was released on September 30th 2022.
+
+## New and Noteworthy
+
+### Support for new versions of Groovy
+- Groovy 4.0.5
+- Groovy 3.0.13
+- Groovy 2.5.19
+
+The new antlr4-based Parrot Parser is disabled by default.  To enable it, add `-Dgroovy.antlr4=true` to your *eclipse.ini* file after the `-vmargs` line or add a compiler config script to your project with `configuration.pluginFactory = org.codehaus.groovy.control.ParserPluginFactory.antlr4()`.  Please note that parser recovery is not implemented for the Parrot Parser, so your editing experience may be sub-par in this mode.
+
+### Support for new version of Eclipse
+- Eclipse 4.25 (2022-09)
+
+### Compiler Fixes
+
+- backport fixes and tests
+
+  [GROOVY-8136](https://github.com/groovy/groovy-eclipse/commit/fb0874177a0dfb8b4e76838ff57079fd282e4ed7)
+  [GROOVY-8965](https://github.com/groovy/groovy-eclipse/commit/5d64fb81cd25849e281465bf92d21685733525ba)
+  [GROOVY-8999](https://github.com/groovy/groovy-eclipse/commit/9cb4c71d7f9b030cb986666c6101c0c02cf4a919)
+  [GROOVY-9059](https://github.com/groovy/groovy-eclipse/commit/0d91486d5ad6034007e10dd619babe9420ceb4a2)
+  [GROOVY-9206](https://github.com/groovy/groovy-eclipse/commit/6d80c05befec9aa5a1863d4cdb4f5387c1823d41)
+  [GROOVY-9851](https://github.com/groovy/groovy-eclipse/commit/9cb4c71d7f9b030cb986666c6101c0c02cf4a919)
+  [GROOVY-9854](https://github.com/groovy/groovy-eclipse/commit/052c350575e0738e8c9495325c89c84224cf7c99)
+  [GROOVY-9871](https://github.com/groovy/groovy-eclipse/commit/1ff1120843360135c5b2d6432b5a4ec92f250c95)
+
+  [GROOVY-10180](https://github.com/groovy/groovy-eclipse/commit/5d64fb81cd25849e281465bf92d21685733525ba)
+  [GROOVY-10668](https://github.com/groovy/groovy-eclipse/commit/5d64fb81cd25849e281465bf92d21685733525ba)
+  [GROOVY-10688](https://github.com/groovy/groovy-eclipse/commit/b9b5c194f1b7695fb3bd9ea5c15b46c9a638ffcf)
+  [GROOVY-10698](https://github.com/groovy/groovy-eclipse/commit/df1d8f913cba400bb14088107cc52549989c7620)
+  [GROOVY-10699](https://github.com/groovy/groovy-eclipse/commit/8cf63f5f5a72c6850c7769fed9daf63bf4cf8cfc)
+  [GROOVY-10700](https://github.com/groovy/groovy-eclipse/commit/8cf63f5f5a72c6850c7769fed9daf63bf4cf8cfc)
+  [GROOVY-10701](https://github.com/groovy/groovy-eclipse/commit/8cf63f5f5a72c6850c7769fed9daf63bf4cf8cfc)
+  [GROOVY-10725](https://github.com/groovy/groovy-eclipse/commit/04c62e5227f89a20360ee8394f455f9676ad11c1)
+
+### Content Assist
+
+- *Refactor > Rename...* (Alt+Shift+R) for properties
+
+  Fixed rename for `@CompileStatic` references (to getter), static import of getter/setter and aliased references.
+
+- *Run As > Groovy Console* (or *Shell*) in Outline view
+
+  Groovy launch shortcuts no longer appear for elements such as imports and packages.
+
+- Alias imports show alias name in Outline view
+
+  ![](https://user-images.githubusercontent.com/18193802/191156525-353fd086-8e48-4111-972a-a1bfb9e767e6.png)
+
+- "import declarations" displayed after package in Outline view (when using `ImportCustomizer`)
+
+- Collapse region for import statements (when using `ImportCustomizer`)
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/190928158-16ce0227-b043-41bb-b6f1-df1c4242c104.png)
+
+  Previous:<br/>
+
+  ![](https://user-images.githubusercontent.com/18193802/190928175-f93badd6-3cdd-409c-aa07-b3588875cb59.png)
+
+- Organize Imports (Ctrl+Shift+O) for source unit in default package (when using `ImportCustomizer`)
+
+- Static imports selected from Outline view don't highlight "static " in editor
+
+- Static imports with an alias display proper first line in hover
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/192574972-0e9e108d-4802-4151-a243-c660fef57d53.png)
+
+  Previous:<br/>
+
+  ![](https://user-images.githubusercontent.com/18193802/191065119-a1ae9a3f-6702-4be6-b662-6dafc86ec9ef.png)
+
+### Syntax Highlighting and Type Inferencing
+
+- explicit-`this` reference to private static field
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/180621953-30f155d3-3def-4ef3-b648-ab8380466433.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/180621267-5451a3c1-2c71-4348-805b-103659b9c24e.png)
+
+- `super` method references
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/178787740-8b32f50a-9faa-4343-b757-c6fab0524212.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/178768289-928f495b-c948-4544-9b3e-c59e24ff6675.png)
+
+
+## Resolved Issues
+
+- [1377](https://github.com/groovy/groovy-eclipse/issues/1377): Add support for Eclipse 4.25 (2022-09)
+- [1378](https://github.com/groovy/groovy-eclipse/issues/1378): Fix syntax highlighting for `super` method references
+- [1379](https://github.com/groovy/groovy-eclipse/issues/1379): Add support for Groovy 2.5.18
+- [1380](https://github.com/groovy/groovy-eclipse/issues/1380): Add support for Groovy 3.0.12
+- [1381](https://github.com/groovy/groovy-eclipse/issues/1381): Add support for Groovy 4.0.4
+- [1382](https://github.com/groovy/groovy-eclipse/issues/1382): Fix syntax highlighting for explicit-`this` reference to private static field
+- [1385](https://github.com/groovy/groovy-eclipse/issues/1385): Compilation error when trying to assign `int` to `Serializable`
+- [1386](https://github.com/groovy/groovy-eclipse/issues/1386): Add support for Groovy 4.0.5
+- [1387](https://github.com/groovy/groovy-eclipse/issues/1387): Compiler `targetDirectory` is not canonicalized
+- [1389](https://github.com/groovy/groovy-eclipse/issues/1389): Add support for Groovy 3.0.13
+- [1391](https://github.com/groovy/groovy-eclipse/issues/1391): Several issues with import statements
+- [1393](https://github.com/groovy/groovy-eclipse/issues/1393): Run As Groovy Console or Shell appear in Outline view
+- [1395](https://github.com/groovy/groovy-eclipse/issues/1395): Add support for Groovy 2.5.19
+- [1396](https://github.com/groovy/groovy-eclipse/issues/1396): Rename property refactoring produces invalid code in `@CompileStatic`
+- [1398](https://github.com/groovy/groovy-eclipse/issues/1398): Rename refactor on static member should not impact aliased references
+
+
+
+## Update Sites
+
+Use one of the following update sites depending on your version of Eclipse:
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.25
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.24
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.23
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.22
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.21
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.20
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.19
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.18
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.17
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.16
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.15
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.14
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.9
+
+Archives of these update sites are also available:
+- [org.codehaus.groovy-4.7.0.v202209301526-e2209-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.25/org.codehaus.groovy-4.7.0.v202209301526-e2209-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301529-e2206-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.24/org.codehaus.groovy-4.7.0.v202209301529-e2206-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301532-e2203-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.23/org.codehaus.groovy-4.7.0.v202209301532-e2203-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301535-e2112-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.22/org.codehaus.groovy-4.7.0.v202209301535-e2112-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301538-e2109-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.21/org.codehaus.groovy-4.7.0.v202209301538-e2109-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301541-e2106-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.20/org.codehaus.groovy-4.7.0.v202209301541-e2106-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301543-e2103-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.19/org.codehaus.groovy-4.7.0.v202209301543-e2103-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301546-e2012-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.18/org.codehaus.groovy-4.7.0.v202209301546-e2012-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301548-e2009-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.17/org.codehaus.groovy-4.7.0.v202209301548-e2009-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301551-e2006-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.16/org.codehaus.groovy-4.7.0.v202209301551-e2006-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301553-e2003-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.15/org.codehaus.groovy-4.7.0.v202209301553-e2003-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301555-e1912-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.14/org.codehaus.groovy-4.7.0.v202209301555-e1912-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301557-e1909-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.13/org.codehaus.groovy-4.7.0.v202209301557-e1909-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301600-e1906-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.12/org.codehaus.groovy-4.7.0.v202209301600-e1906-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301602-e1903-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.11/org.codehaus.groovy-4.7.0.v202209301602-e1903-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301604-e1812-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.10/org.codehaus.groovy-4.7.0.v202209301604-e1812-RELEASE-updatesite.zip)
+- [org.codehaus.groovy-4.7.0.v202209301606-e1809-RELEASE-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.7.0/e4.9/org.codehaus.groovy-4.7.0.v202209301606-e1809-RELEASE-updatesite.zip)
+
 
 
 # 4.6.0
