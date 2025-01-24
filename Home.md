@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| January 24th, 2025   | [Groovy 5.0a12](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-12.html) and [Groovy 4.0.25](http://groovy-lang.org/changelogs/changelog-4.0.25.html) support is available in the latest snapshot builds |
 | December 31st, 2024  | _Groovy-Eclipse 5.6.0 released_! [[5.6.0 Release Notes]] |
 | November 6th, 2024   | [Groovy 5.0a11](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-11.html), [Groovy 4.0.24](http://groovy-lang.org/changelogs/changelog-4.0.24.html) and [Groovy 3.0.23](http://groovy-lang.org/changelogs/changelog-3.0.23.html) support is available in the latest snapshot builds |
 | October 2nd, 2024    | Snapshot builds for [Eclipse 2024-12](https://www.eclipse.org/eclipse/news/4.34) are now available |
@@ -37,8 +38,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | March 28th, 2023     | [Groovy 4.0.11](http://groovy-lang.org/changelogs/changelog-4.0.11.html), [Groovy 3.0.17](http://groovy-lang.org/changelogs/changelog-3.0.17.html) and [Groovy 2.5.22](http://groovy-lang.org/changelogs/changelog-2.5.22.html) support is available in the latest snapshot builds |
 | March 9th, 2023      | [Groovy 4.0.10](http://groovy-lang.org/changelogs/changelog-4.0.10.html) and [Groovy 3.0.16](http://groovy-lang.org/changelogs/changelog-3.0.16.html) support is available in the latest snapshot builds |
 | February 6th, 2023   | [Groovy 4.0.9](http://groovy-lang.org/changelogs/changelog-4.0.9.html) and [Groovy 3.0.15](http://groovy-lang.org/changelogs/changelog-3.0.15.html) support is available in the latest snapshot builds |
-| January 19th, 2023   | [Groovy 4.0.8](http://groovy-lang.org/changelogs/changelog-4.0.8.html) and [Groovy 2.5.21](http://groovy-lang.org/changelogs/changelog-2.5.21.html) support is available in the latest snapshot builds |
-| January 7th, 2023    | Snapshot builds for [Eclipse 2023-03](https://www.eclipse.org/eclipse/news/4.27) are now available |
 
 
 ## How to Install
