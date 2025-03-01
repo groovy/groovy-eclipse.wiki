@@ -6,6 +6,8 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| March 1st, 2025      | [Groovy 4.0.26](http://groovy-lang.org/changelogs/changelog-4.0.26.html) and [Groovy 3.0.24](http://groovy-lang.org/changelogs/changelog-3.0.24.html) support is available in the latest snapshot builds |
+| January 25th, 2025   | Snapshot builds for [Eclipse 2025-03](https://www.eclipse.org/eclipse/news/4.35) are now available |
 | January 24th, 2025   | [Groovy 5.0a12](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-12.html) and [Groovy 4.0.25](http://groovy-lang.org/changelogs/changelog-4.0.25.html) support is available in the latest snapshot builds |
 | December 31st, 2024  | _Groovy-Eclipse 5.6.0 released_! [[5.6.0 Release Notes]] |
 | November 6th, 2024   | [Groovy 5.0a11](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-11.html), [Groovy 4.0.24](http://groovy-lang.org/changelogs/changelog-4.0.24.html) and [Groovy 3.0.23](http://groovy-lang.org/changelogs/changelog-3.0.23.html) support is available in the latest snapshot builds |
@@ -72,6 +74,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Version                  | Snapshot Update Site                                        |
 |----------------------------------|-------------------------------------------------------------|
+| 4.35 (2025-03)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.35  |
 | 4.34 (2024-12)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.34  |
 | 4.33 (2024-09)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.33  |
 | 4.32 (2024-06)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.32  |
