@@ -1,3 +1,4 @@
+- [4.9.0](#490)
 - [4.8.0](#480)
 - [4.7.0](#470)
 - [4.6.0](#460)
@@ -20,6 +21,184 @@
 - [2.9.2](#292)
 - [2.9.1](#291)
 - [2.9.0](#290)
+
+
+# 4.9.0
+
+Greclipse 4.9.0 was released on March 31st 2023.
+
+## New and Noteworthy
+
+### Support for new versions of Groovy
+- Groovy 4.0.11
+- Groovy 3.0.17
+- Groovy 2.5.22
+
+  :clipboard: The new antlr4-based Parrot Parser is disabled by default.  To enable it, add `-Dgroovy.antlr4=true` to your *eclipse.ini* file after the `-vmargs` line or add a compiler config script to your project with `configuration.pluginFactory = org.codehaus.groovy.control.ParserPluginFactory.antlr4()`.  Please note that parser recovery is not implemented for the Parrot Parser, so your editing experience may be sub-par in this mode.
+
+### Support for new version of Eclipse
+- Eclipse 4.27 (2023-03)
+
+### Compiler Fixes
+
+- backport fixes and tests
+
+  [GROOVY-8136](https://github.com/groovy/groovy-eclipse/commit/23162ac04016df600b43440d7009b24223df2813)
+  [GROOVY-8499](https://github.com/groovy/groovy-eclipse/commit/17ad59d844bb6c7171cb9a6e5b453db7c888e8d5)
+  [GROOVY-9059](https://github.com/groovy/groovy-eclipse/commit/229952946ed30bf244d318d837ff23b85fafac48)
+  [GROOVY-10887](https://github.com/groovy/groovy-eclipse/commit/285dd3160a446fd19c7cc2242b3beb0734e973df)
+  [GROOVY-10890](https://github.com/groovy/groovy-eclipse/commit/46b3df58327c1fe916bd58910fead1a8f2c9787d)
+  [GROOVY-10894](https://github.com/groovy/groovy-eclipse/commit/5d936fabf20da5718e8da407a1a18dacdf575539)
+  [GROOVY-10897](https://github.com/groovy/groovy-eclipse/commit/b24f7be81724997fe735f61125a3d8eb31501d1c)
+  [GROOVY-10904](https://github.com/groovy/groovy-eclipse/commit/4ec9a81a0195b1b967add4daf1aff21b49ce6d39)
+  [GROOVY-10933](https://github.com/groovy/groovy-eclipse/commit/984dc4f89f8f1a6b96a2bea2638ecc7afd4493c8)
+  [GROOVY-10939](https://github.com/groovy/groovy-eclipse/commit/24282becba3adb1ad774c846ab42a1f864c6d489)
+
+
+### Content Assist
+
+- Search for method that includes type parameter
+
+- Search for read or write references finds correct property accessor matches
+
+- DSLDs: Ordering on enclosingCallName/enclosingCallDeclaringType pointcut binding
+
+- Quick Assist "Replace method call with property expression" includes qualifier for super class setter
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/218893231-0963fbf8-de18-4df0-b59b-34eefccfd841.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/218879420-c567b922-466d-4e00-8bba-9bb151e82d29.png)
+
+- Quick Assist "Replace method call with property expression" includes qualifier for setter-based property with parameter name clash
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/218893293-def08cbf-f806-486a-a8c4-527ae460d38c.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/218881551-2183dcc2-9006-4aca-a164-e5c9743d30d4.png)
+
+### Syntax Highlighting and Type Inferencing
+
+- deprecated local variable declaration
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/211658068-0ceeca3b-a2b4-478c-8e0b-b5ea61bbc5d5.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/211576430-ee25ecfa-23b0-4e53-a894-ffacf6eed605.png)
+
+- closure params in presence of named arguments
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/216784742-0a8c59f3-3d21-4958-9e50-b46ae13f30c7.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/216779001-c22866bd-088b-437f-9997-a52923132cb5.png)
+
+- `def`, `var` and `final` in multi-declaration expression
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/211379297-1056b6ea-70ae-4b0f-8738-987ea76ef437.png)
+
+- `def` and `final` within gstring
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/212117189-17a30b1d-c157-4168-8eea-1b615295121a.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/212098294-b3c2e887-8d5f-484e-9b97-96b566d367a9.png)
+
+- `new` and`null` within gstring
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/211128844-fb9ba866-89ce-4176-880b-3e52c57bdff3.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/211043602-239a2c11-7e59-4cc4-8f4f-e383301d5af6.png)
+
+- outer class field vs. dynamic property
+
+  Current:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/228670523-de819254-1fd5-4634-9487-f4842f6f6cc2.png)
+
+  Previous:<br/>
+  ![](https://user-images.githubusercontent.com/18193802/228552201-81a3a458-7a47-4409-b95d-860078cde18d.png)
+
+
+## Resolved Issues
+
+- [1405](https://github.com/groovy/groovy-eclipse/issues/1405): Support for m2e 2.0.x (Eclipse 2022-09)
+- [1432](https://github.com/groovy/groovy-eclipse/issues/1432): Error compiling previously working project - NPE inside groovy compiler
+- [1433](https://github.com/groovy/groovy-eclipse/issues/1433): Fix syntax highlighting for `new` and`null` within gstring
+- [1434](https://github.com/groovy/groovy-eclipse/issues/1434): Add support for Eclipse 4.27 (2023-03)
+- [1435](https://github.com/groovy/groovy-eclipse/issues/1435): Fix code select for `def`, `var` and `final` in multi-declaration expression
+- [1438](https://github.com/groovy/groovy-eclipse/issues/1438): Fix syntax highlighting for deprecated local variable declaration
+- [1439](https://github.com/groovy/groovy-eclipse/issues/1439): Fix syntax highlighting for `def` and `final` within gstring
+- [1442](https://github.com/groovy/groovy-eclipse/issues/1442): Add support for Groovy 4.0.8
+- [1443](https://github.com/groovy/groovy-eclipse/issues/1443): Add support for Groovy 2.5.21
+- [1446](https://github.com/groovy/groovy-eclipse/issues/1446): Fix type inferencing for closure params in presence of named arguments
+- [1447](https://github.com/groovy/groovy-eclipse/issues/1447): Add support for Groovy 3.0.15
+- [1448](https://github.com/groovy/groovy-eclipse/issues/1448): Add support for Groovy 4.0.9
+- [1451](https://github.com/groovy/groovy-eclipse/issues/1451): DSLDs: Wrong ordering on enclosingCallName/enclosingCallDeclaringType pointcut binding
+- [1454](https://github.com/groovy/groovy-eclipse/issues/1454): Quick Assist "Replace method call with property expression" inserts wrong qualifier for super class setter
+- [1455](https://github.com/groovy/groovy-eclipse/issues/1455): Quick Assist "Replace method call with property expression" inserts wrong qualifier for setter-based property with parameter name clash
+- [1457](https://github.com/groovy/groovy-eclipse/issues/1457): Search for method that includes type parameter fails
+- [1458](https://github.com/groovy/groovy-eclipse/issues/1458): Search for read or write references finds incorrect property accessor matches
+- [1460](https://github.com/groovy/groovy-eclipse/issues/1460): Fix syntax highlighting for `class` within gstring
+- [1461](https://github.com/groovy/groovy-eclipse/issues/1461): Add support for Groovy 3.0.16
+- [1462](https://github.com/groovy/groovy-eclipse/issues/1462): Add support for Groovy 4.0.10
+- [1465](https://github.com/groovy/groovy-eclipse/issues/1465): Add support for Groovy 2.5.22
+- [1466](https://github.com/groovy/groovy-eclipse/issues/1466): Add support for Groovy 3.0.17
+- [1467](https://github.com/groovy/groovy-eclipse/issues/1467): Add support for Groovy 4.0.11
+- [1468](https://github.com/groovy/groovy-eclipse/issues/1468): Fix type inferencing and syntax highlighting for outer class field vs. dynamic property
+
+
+## Update Sites
+
+Use one of the following update sites depending on your version of Eclipse:
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.27
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.26
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.25
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.24
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.23
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.22
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.21
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.20
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.19
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.18
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.17
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.16
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.15
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.14
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.13
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.12
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.11
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.10
+- https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.9
+
+Archives of these update sites are also available:
+- [org.codehaus.groovy-4.9.0.v202303311542-e2303-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.27/org.codehaus.groovy-4.9.0.v202303311542-e2303-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311536-e2212-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.26/org.codehaus.groovy-4.9.0.v202303311536-e2212-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311531-e2209-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.25/org.codehaus.groovy-4.9.0.v202303311531-e2209-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311525-e2206-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.24/org.codehaus.groovy-4.9.0.v202303311525-e2206-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311520-e2203-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.23/org.codehaus.groovy-4.9.0.v202303311520-e2203-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311516-e2112-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.22/org.codehaus.groovy-4.9.0.v202303311516-e2112-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311512-e2109-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.21/org.codehaus.groovy-4.9.0.v202303311512-e2109-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311508-e2106-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.20/org.codehaus.groovy-4.9.0.v202303311508-e2106-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311503-e2103-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.19/org.codehaus.groovy-4.9.0.v202303311503-e2103-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311459-e2012-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.18/org.codehaus.groovy-4.9.0.v202303311459-e2012-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311453-e2009-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.17/org.codehaus.groovy-4.9.0.v202303311453-e2009-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311449-e2006-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.16/org.codehaus.groovy-4.9.0.v202303311449-e2006-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311443-e2003-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.15/org.codehaus.groovy-4.9.0.v202303311443-e2003-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311439-e1912-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.14/org.codehaus.groovy-4.9.0.v202303311439-e1912-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311434-e1909-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.13/org.codehaus.groovy-4.9.0.v202303311434-e1909-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311428-e1906-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.12/org.codehaus.groovy-4.9.0.v202303311428-e1906-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311422-e1903-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.11/org.codehaus.groovy-4.9.0.v202303311422-e1903-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311417-e1812-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.10/org.codehaus.groovy-4.9.0.v202303311417-e1812-updatesite.zip)
+- [org.codehaus.groovy-4.9.0.v202303311403-e1809-updatesite.zip](https://groovy.jfrog.io/artifactory/plugins-release/org/codehaus/groovy/groovy-eclipse-integration/4.9.0/e4.9/org.codehaus.groovy-4.9.0.v202303311403-e1809-updatesite.zip)
+
 
 
 # 4.8.0

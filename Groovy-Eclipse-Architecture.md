@@ -22,15 +22,6 @@ The patch consists of a 'feature' bundle and two 'plugin' bundles. The patch is 
 Care should be taken to compile / test / install always the right version of the patch according to the host eclipse version.
 
 The patch is found on disk in these directories:
-- jdt-patch/e419
-- jdt-patch/e420
-- jdt-patch/e421
-- jdt-patch/e422
-- jdt-patch/e423
-- jdt-patch/e424
-- jdt-patch/e425
-- jdt-patch/e426
-- jdt-patch/e427
 - jdt-patch/e428
 - jdt-patch/e429
 - jdt-patch/e430
@@ -38,6 +29,8 @@ The patch is found on disk in these directories:
 - jdt-patch/e432
 - jdt-patch/e433
 - jdt-patch/e434
+- jdt-patch/e435
+- jdt-patch/e436
 
 Directory names indicate the target version of Eclipse.
 
