@@ -30,7 +30,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.11.0</version><!-- 3.6.2 is the minimum -->
+        <version>3.14.0</version><!-- 3.6.2 is the minimum -->
         <configuration>
           <compilerId>groovy-eclipse-compiler</compilerId>
           <compilerArguments>
@@ -44,7 +44,7 @@ In the build plugin section, change the compiler used by the [maven-compiler-plu
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-eclipse-compiler</artifactId>
-            <version>3.9.0</version>
+            <version>3.9.1</version>
           </dependency>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
@@ -101,7 +101,7 @@ If your project has no Java files and you don't want to add an empty file in `sr
   <plugin>
     <groupId>org.codehaus.groovy</groupId>
     <artifactId>groovy-eclipse-compiler</artifactId>
-    <version>3.9.0</version>
+    <version>3.9.1</version>
     <extensions>true</extensions>
   </plugin>
   ...
