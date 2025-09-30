@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| September 30th, 2025 | _Groovy-Eclipse 5.9.0 released_! [[5.9.0 Release Notes]] |
 | September 8th, 2025  | [Groovy 5.0.1](http://groovy-lang.org/changelogs/changelog-5.0.1.html) support is available in the latest snapshot builds |
 | August 25th, 2025    | [Groovy 5.0.0](http://groovy-lang.org/changelogs/changelog-5.0.0.html) support is available in the latest snapshot builds |
 | August 4th, 2025     | [Groovy 5.0rc1](http://groovy-lang.org/changelogs/changelog-5.0.0-rc-1.html) support is available in the latest snapshot builds |
@@ -36,8 +37,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | December 31st, 2023  | _Groovy-Eclipse 5.2.0 released_! [[5.2.0 Release Notes]] |
 | December 19th, 2023  | [Groovy 5.0a4](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-4.html), [Groovy 4.0.17](http://groovy-lang.org/changelogs/changelog-4.0.17.html) and [Groovy 3.0.20](http://groovy-lang.org/changelogs/changelog-3.0.20.html) support is available in the latest snapshot builds |
 | November 28th, 2023  | [Groovy 5.0a3](http://groovy-lang.org/changelogs/changelog-5.0.0-alpha-3.html) and [Groovy 4.0.16](http://groovy-lang.org/changelogs/changelog-4.0.16.html) support is available in the latest snapshot builds |
-| September 30th, 2023 | Snapshot builds for [Eclipse 2023-12](https://www.eclipse.org/eclipse/news/4.30) are now available |
-| September 29th, 2023 | _Groovy-Eclipse 5.1.0 released_! [[5.1.0 Release Notes]] |
 
 
 ## How to Install
@@ -90,6 +89,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Version                  | Release Update Site                                         |
 |----------------------------------|-------------------------------------------------------------|
+| 4.37 (2025-09)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.37   |
 | 4.36 (2025-06)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.36   |
 | 4.35 (2025-03)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.35   |
 | 4.34 (2024-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.34   |
