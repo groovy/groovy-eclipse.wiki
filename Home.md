@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| January 6th, 2026    | Snapshot builds for [Eclipse 2026-03](https://www.eclipse.org/eclipse/news/4.39) are now available |
 | December 31st, 2025  | _Groovy-Eclipse 6.0.0 released!_ [[6.0.0 Release Notes]] |
 | December 1st, 2025   | [Groovy 5.0.3](http://groovy-lang.org/changelogs/changelog-5.0.3.html) support is available in the latest snapshot builds |
 | October 17th, 2025   | Snapshot builds for [Eclipse 2025-12](https://www.eclipse.org/eclipse/news/4.38) are now available |
@@ -57,6 +58,7 @@ Use one of these update sites to install the very latest Groovy-Eclipse fixes an
 
 | Eclipse Version                  | Snapshot Update Site                                        |
 |----------------------------------|-------------------------------------------------------------|
+| 4.39 (2026-03)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.39  |
 | 4.38 (2025-12)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.38  |
 | 4.37 (2025-09)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.37  |
 | 4.36 (2025-06)                   | https://groovy.jfrog.io/artifactory/plugins-snapshot/e4.36  |
