@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| March 31st, 2026     | _Groovy-Eclipse 6.1.0 released!_ [[6.1.0 Release Notes]] |
 | March 27th, 2026     | [Groovy 5.0.5](http://groovy-lang.org/changelogs/changelog-5.0.5.html) and [Groovy 4.0.31](http://groovy-lang.org/changelogs/changelog-4.0.31.html) support is available in the latest snapshot builds |
 | January 16th, 2026   | [Groovy 5.0.4](http://groovy-lang.org/changelogs/changelog-5.0.4.html) and [Groovy 4.0.30](http://groovy-lang.org/changelogs/changelog-4.0.30.html) support is available in the latest snapshot builds |
 | January 6th, 2026    | Snapshot builds for [Eclipse 2026-03](https://www.eclipse.org/eclipse/news/4.39) are now available |
@@ -22,7 +23,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | June 30th, 2025      | _Groovy-Eclipse 5.8.0 released!_ [[5.8.0 Release Notes]] |
 | May 26th, 2025       | [Groovy 5.0.0-beta1](http://groovy-lang.org/changelogs/changelog-5.0.0-beta-1.html), [Groovy 4.0.27](http://groovy-lang.org/changelogs/changelog-4.0.27.html) and [Groovy 3.0.25](http://groovy-lang.org/changelogs/changelog-3.0.25.html) support is available in the latest snapshot builds |
 | April 14th, 2025     | Snapshot builds for [Eclipse 2025-06](https://www.eclipse.org/eclipse/news/4.36) are now available |
-| March 31st, 2025     | _Groovy-Eclipse 5.7.0 released!_ [[5.7.0 Release Notes]] |
 
 
 ## How to Install
@@ -70,6 +70,7 @@ The latest Groovy-Eclipse release is available from the following Eclipse update
 
 | Eclipse Version                  | Release Update Site                                         |
 |----------------------------------|-------------------------------------------------------------|
+| 4.39 (2026-03)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.39   |
 | 4.38 (2025-12)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.38   |
 | 4.37 (2025-09)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.37   |
 | 4.36 (2025-06)                   | https://groovy.jfrog.io/artifactory/plugins-release/e4.36   |
