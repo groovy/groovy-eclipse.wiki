@@ -278,4 +278,5 @@ be removed automatically on save.
 - `greclipse.dsld.disabled`
 - `greclipse.includeServletInClasspathContainer`
 - `groovy.antlr4`
+- `groovy.val.enabled` (default enabled)
 - `ivy.message.logger.level`
