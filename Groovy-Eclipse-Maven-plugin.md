@@ -68,7 +68,7 @@ Remember that you still need to specify a Groovy artifact as a build dependency 
   <dependency>
     <groupId>org.apache.groovy</groupId>
     <artifactId>groovy</artifactId>
-    <version>5.0.6</version>
+    <version>5.0.8</version>
   </dependency>
   ...
 </dependencies>
