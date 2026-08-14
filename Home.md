@@ -6,6 +6,7 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| August 13th, 2026    | [Groovy 6.0.0-beta2](http://groovy-lang.org/changelogs/changelog-6.0.0-beta-2.html) and [Groovy 5.1.0](http://groovy-lang.org/changelogs/changelog-5.1.0.html) support is available in the latest snapshot builds |
 | August 7th, 2026     | [Groovy 6.0.0-beta1](http://groovy-lang.org/changelogs/changelog-6.0.0-beta-1.html) support is available in the latest snapshot builds |
 | July 31st, 2026      | [Groovy 5.0.8](http://groovy-lang.org/changelogs/changelog-5.0.8.html) and [Groovy 4.0.33](http://groovy-lang.org/changelogs/changelog-4.0.33.html) support is available in the latest snapshot builds |
 | July 6th, 2026       | Snapshot builds for [Eclipse 2026-09](https://www.eclipse.org/eclipse/news/4.41) are now available |

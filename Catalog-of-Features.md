@@ -276,7 +276,7 @@ be removed automatically on save.
 - `eclipse.groovy.debug`
 - Non-locking class loader (aka `greclipse.nonlocking`)
 - `greclipse.dsld.disabled`
-- `greclipse.includeServletInClasspathContainer`
-- `groovy.antlr4`
+- `groovy.antlr4` (default enabled)
+- `groovy.asttest.enable` (default enabled)
 - `groovy.val.enabled` (default enabled)
 - `ivy.message.logger.level`

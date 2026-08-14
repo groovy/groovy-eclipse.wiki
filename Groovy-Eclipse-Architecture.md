@@ -62,6 +62,7 @@ These numbered bundles patch different versions of Groovy:
 - org.codehaus.groovy30
 - org.codehaus.groovy40
 - org.codehaus.groovy50
+- org.codehaus.groovy51
 - org.codehaus.groovy60
 
 Each one of these bundles contains a 'patch' of the Groovy runtime for a specific version of groovyc.
