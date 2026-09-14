@@ -6,6 +6,8 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 
 | Date                 | News |
 |----------------------|------|
+| September 8th, 2026  | [Groovy 6.0.0-rc2](http://groovy-lang.org/changelogs/changelog-6.0.0-RC-2.html) and [Groovy 5.1.2](http://groovy-lang.org/changelogs/changelog-5.1.2.html) support is available in the latest snapshot builds |
+| August 24th, 2026    | [Groovy 6.0.0-rc1](http://groovy-lang.org/changelogs/changelog-6.0.0-RC-1.html) and [Groovy 5.1.1](http://groovy-lang.org/changelogs/changelog-5.1.1.html) support is available in the latest snapshot builds |
 | August 13th, 2026    | [Groovy 6.0.0-beta2](http://groovy-lang.org/changelogs/changelog-6.0.0-beta-2.html) and [Groovy 5.1.0](http://groovy-lang.org/changelogs/changelog-5.1.0.html) support is available in the latest snapshot builds |
 | August 7th, 2026     | [Groovy 6.0.0-beta1](http://groovy-lang.org/changelogs/changelog-6.0.0-beta-1.html) support is available in the latest snapshot builds |
 | July 31st, 2026      | [Groovy 5.0.8](http://groovy-lang.org/changelogs/changelog-5.0.8.html) and [Groovy 4.0.33](http://groovy-lang.org/changelogs/changelog-4.0.33.html) support is available in the latest snapshot builds |
@@ -23,8 +25,6 @@ Please consider supporting open-source software: [ ![Donate to Groovy-Eclipse](h
 | October 17th, 2025   | Snapshot builds for [Eclipse 2025-12](https://www.eclipse.org/eclipse/news/4.38) are now available |
 | October 15th, 2025   | [Groovy 5.0.2](http://groovy-lang.org/changelogs/changelog-5.0.2.html) and [Groovy 4.0.29](http://groovy-lang.org/changelogs/changelog-4.0.29.html) support is available in the latest snapshot builds |
 | September 30th, 2025 | _Groovy-Eclipse 5.9.0 released!_ [[5.9.0 Release Notes]] |
-| September 8th, 2025  | [Groovy 5.0.1](http://groovy-lang.org/changelogs/changelog-5.0.1.html) support is available in the latest snapshot builds |
-| August 25th, 2025    | [Groovy 5.0.0](http://groovy-lang.org/changelogs/changelog-5.0.0.html) support is available in the latest snapshot builds |
 
 
 ## How to Install

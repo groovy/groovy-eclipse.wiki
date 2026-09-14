@@ -79,4 +79,5 @@ For each 'org.codehaus.groovyXX' plugin there is a corresponding eclipse feature
 - Feature-org.codehaus.groovy30.feature
 - Feature-org.codehaus.groovy40.feature
 - Feature-org.codehaus.groovy50.feature
+- Feature-org.codehaus.groovy51.feature
 - Feature-org.codehaus.groovy60.feature
